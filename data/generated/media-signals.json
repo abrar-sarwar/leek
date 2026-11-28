@@ -7374,5 +7374,21 @@
     "domains": [
       "bing.com"
     ]
+  },
+  {
+    "date": "2026-11-28",
+    "feed": "google-news:GTA VI leak",
+    "count": 7,
+    "domains": [
+      "news.google.com"
+    ]
+  },
+  {
+    "date": "2026-11-28",
+    "feed": "bing-news:CyberLeek",
+    "count": 1,
+    "domains": [
+      "bing.com"
+    ]
   }
 ]

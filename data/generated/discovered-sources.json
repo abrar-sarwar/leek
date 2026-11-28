@@ -57478,5 +57478,168 @@
       "suggestedStatus": "unknown",
       "model": "rules-only"
     }
+  },
+  {
+    "id": "DISC-f63e3a8920",
+    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQbTBsTHNfZlgxQVFlcng0dGJBWHVXems1VkE2dFFiaW1rOWI0UnNLWTl0OFppU3luZUpaRXpiOHV2U2JnRllWb2IxVlFSRmxNa2hpOVRRVnRrTjlYYnRCWFl5LUkyeTllWl8zOVlaTkp3empweUdDZVg0LVN4eVctS0JSX1pRWklSUXNPQ2t6T1dxdTg3eW9MLWJZTEFZQ1BqSkRVUGxZVktQNFNzRUFncEp6QUpFMWpNRjUzR3RiT3FqTk1RakpKc0NIOVBqck1zUEc3cg?oc=5",
+    "title": "Unofficial 209 GB GTA 6 Windows repack reportedly surfaces just one week after console launch",
+    "publisher": "Notebookcheck",
+    "publishedAt": "2026-11-28T12:50:00.000Z",
+    "discoveredAt": "2026-11-28T19:43:20.223Z",
+    "feed": "google-news",
+    "query": "GTA VI leak",
+    "suggestedTier": 7,
+    "reviewStatus": "needs-analyst-review",
+    "classification": {
+      "entities": [],
+      "claims": [],
+      "suggestedStatus": "unknown",
+      "model": "rules-only"
+    }
+  },
+  {
+    "id": "DISC-f52820c6d9",
+    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBYVmhQNG5FQVFDQ20xcmVvTl9oMjQ1akRRaC1xTTViSmwxbThHM1MtNGlhUEJqRXRaOHRjR1d2Nl91S1BPZHVzMWczd193X1JJbFVTMENBQkhZMjAtbHBuNE1zRmRtRnVuU0dqMUdJbElYcTJSVVlMeC1aZw?oc=5",
+    "title": "GTA 6 PC Repack: 208.62 GB on Rutor, Unverified",
+    "publisher": "shattered.io",
+    "publishedAt": "2026-11-28T16:05:08.000Z",
+    "discoveredAt": "2026-11-28T19:43:20.223Z",
+    "feed": "google-news",
+    "query": "GTA VI leak",
+    "suggestedTier": 7,
+    "reviewStatus": "needs-analyst-review",
+    "classification": {
+      "entities": [],
+      "claims": [],
+      "suggestedStatus": "unknown",
+      "model": "rules-only"
+    }
+  },
+  {
+    "id": "DISC-489db547ee",
+    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOVHJadFZSU0x6NEtEMlhNQmNhSEp6eWhGeXprXzFXSFFNcXhCdFUxYkdtMFpVYUxBTUNNd0pKSWxxZlMyNUJEQjR3MmlENGxVeDBialF2clM5MlRsd19SbG1lVE1Dck5vcVQwQklkVTNrVjVzeDhsUklmOTJDVjJJX0hHYmJwN3BiLUpiaERHdGVFMjdyZzRZUkFqVThrbnZNREoxRXhtV21IdExFUndWYjF4bEhPVjc5SGIteA?oc=5",
+    "title": "Rockstar North Chief Was Praying GTA 6's Big Story Reveal Stayed Under Wraps Ahead of Launch",
+    "publisher": "IGN",
+    "publishedAt": "2026-11-26T14:40:52.000Z",
+    "discoveredAt": "2026-11-28T19:43:20.223Z",
+    "feed": "google-news",
+    "query": "GTA VI leak",
+    "suggestedTier": 7,
+    "reviewStatus": "needs-analyst-review",
+    "classification": {
+      "entities": [
+        "Rockstar Games"
+      ],
+      "claims": [
+        "LEEK-CLM-029"
+      ],
+      "suggestedStatus": "unknown",
+      "model": "rules-only"
+    }
+  },
+  {
+    "id": "DISC-4778e822da",
+    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNNmVoWXJRQkI4UjctUkpFVmJZYXdkaWNnNW1EUjFoNmpfWXh5UjQtYmVxNC03VmFFU3c5ZXVNTEJNU2QxWWZzdVcxVUJxa2FTSUYySEEwYmZ0TDdOcWhqVkhrSjUtdEVoc0JMV0pTMU1wdmlKOEFjT1JWUjY0UlRLX1N3dkRuVFJKa185Qnp1OWVDaUdHYU5FVlR3?oc=5",
+    "title": "GTA 6 Hits 39M PS5 Players, 683M Hours Logged",
+    "publisher": "shattered.io",
+    "publishedAt": "2026-11-25T15:26:28.000Z",
+    "discoveredAt": "2026-11-28T19:43:20.223Z",
+    "feed": "google-news",
+    "query": "GTA VI leak",
+    "suggestedTier": 7,
+    "reviewStatus": "needs-analyst-review",
+    "classification": {
+      "entities": [],
+      "claims": [],
+      "suggestedStatus": "unknown",
+      "model": "rules-only"
+    }
+  },
+  {
+    "id": "DISC-f58ab100d6",
+    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOLXZjaUhwRG1WMmE1ell5dHpXU3Vyb0JVMk5wbUVMNHR5MTB6aExJYW85S1Q4UE1YRXB4MXN3NFp2cWhiajhGR01FQkNZVnhrQnhVZWZMWTVSdGU2TzU2N0lLOFVyUXhZZnpLMkM1S0ZUX0psNExISTM0eUlodFYyTVJYckF6RTFKNXFNMA?oc=5",
+    "title": "Rockstar spent years making GTA VI. Its leaked Xbox build was running on PC within three days.",
+    "publisher": "Webcoda",
+    "publishedAt": "2026-11-28T07:06:20.000Z",
+    "discoveredAt": "2026-11-28T19:43:20.223Z",
+    "feed": "google-news",
+    "query": "GTA VI leak",
+    "suggestedTier": 7,
+    "reviewStatus": "needs-analyst-review",
+    "classification": {
+      "entities": [
+        "Rockstar Games"
+      ],
+      "claims": [
+        "LEEK-CLM-006"
+      ],
+      "category": "leak",
+      "suggestedStatus": "unknown",
+      "model": "rules-only",
+      "matchedEventId": "LEEK-EVT-021"
+    }
+  },
+  {
+    "id": "DISC-f8099a0df7",
+    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPVEdaazQ4YUJwa1M3Vlh5amw5VzdHQnVKS09ydV9yaG84RHZPUHVfRzdHUjZobEJ0YmJFemR4NHV3Z1pVb1d6dy1MdEU4MXV3dmZ1Tm5mNFhRb3JlVU5ycXpNM1hCZDVMckUwdjdWZUNWaEdmRDF2VGFaRjQ5d1dyeHBTVzdaNThqWkZBUQ?oc=5",
+    "title": "GTA 6 AI PC Port Race: BBC on Leaks and DMCA",
+    "publisher": "explainx.ai",
+    "publishedAt": "2026-11-28T00:00:00.000Z",
+    "discoveredAt": "2026-11-28T19:43:20.223Z",
+    "feed": "google-news",
+    "query": "GTA VI leak",
+    "suggestedTier": 7,
+    "reviewStatus": "needs-analyst-review",
+    "classification": {
+      "entities": [],
+      "claims": [
+        "LEEK-CLM-023"
+      ],
+      "category": "legal",
+      "suggestedStatus": "unknown",
+      "model": "rules-only"
+    }
+  },
+  {
+    "id": "DISC-2ec3b87d8a",
+    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNMjR4YnhTUGlRZ0NLQURremVYNTJ4azR5UmEzYzR2bTRtTkt0OWJUbHAxTGR2UW1oX00xWGwwV1RPZUx1N28taC1JbWllcnV0UUhGTGtWUml2WnotX1NhTlljcDZlQTRaRUZwQlhsdkJYMUtMT1pzUC1la1hYeTRFMUtwYmpnMFJHVnk4TVh4bG0xYTVLb2fSAZ4BQVVfeXFMTUJLZmVBX05NcDVXZXJsTnVVd1hIWVhGY1dqQ095Y3VqcFpPY29rMm5fR0FXQXFsXzRSSGkyVXBTZEwwSEhKRV92ZFlZcFhKODEtdWptZnFBWkMxMlUtUE1vV1U0LTBXd3BBR3hfWDZCMFdGWDZ5UUJfNldNVndVZEpXN0hXNU42eXl1T2RpSXM3b2V1TFF4QTEwbXBfOFE?oc=5",
+    "title": "Hacker Who Leaked 90 GTA VI Videos Sentenced to Seven Years",
+    "publisher": "Players",
+    "publishedAt": "2026-11-25T09:21:40.000Z",
+    "discoveredAt": "2026-11-28T19:43:20.223Z",
+    "feed": "google-news",
+    "query": "GTA VI leak",
+    "suggestedTier": 7,
+    "reviewStatus": "needs-analyst-review",
+    "classification": {
+      "entities": [],
+      "claims": [],
+      "category": "leak",
+      "suggestedStatus": "unknown",
+      "model": "rules-only"
+    }
+  },
+  {
+    "id": "DISC-f2caf7aeaa",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0b2edc6d634d80b5909e0221d77e8c&url=https%3a%2f%2fshiftdelete.net%2fen%2fgta-6-cyberleek-xbox-build-leak&c=12358788354456954820&mkt=en-us",
+    "title": "Cyberleek Claims GTA 6 Xbox Build Leak",
+    "publisher": "bing.com",
+    "publishedAt": "2026-11-20T06:55:00.000Z",
+    "discoveredAt": "2026-11-28T19:43:20.223Z",
+    "feed": "bing-news",
+    "query": "CyberLeek",
+    "suggestedTier": 7,
+    "reviewStatus": "needs-analyst-review",
+    "classification": {
+      "entities": [
+        "CyberLeek"
+      ],
+      "claims": [
+        "LEEK-CLM-006"
+      ],
+      "category": "leak",
+      "suggestedStatus": "unknown",
+      "model": "rules-only"
+    }
   }
 ]
