@@ -57884,5 +57884,190 @@
       "suggestedStatus": "unknown",
       "model": "rules-only"
     }
+  },
+  {
+    "id": "DISC-7d30b8c86f",
+    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQNVBueElzQ05nZGVkazVLSldOaEozTVNtcjRybkZnVEFhQ3FTYjU2U3JZVnFFRm9tc2xHTzZjWTZIOGtDS3lpa3hNdktYZEhuR3ViVjlvSXBVYWE3X1JndXk1Zld2dHNSNFNFVDBZV3plQTZ4djU5cEE2bWJqVkpaa3RWQXJIWElt?oc=5",
+    "title": "Unofficial 'GTA 6' PC port makes rapid progress",
+    "publisher": "Mashable SEA",
+    "publishedAt": "2026-11-28T19:29:31.000Z",
+    "discoveredAt": "2026-11-29T20:08:26.374Z",
+    "feed": "google-news",
+    "query": "CyberLeek",
+    "suggestedTier": 7,
+    "reviewStatus": "needs-analyst-review",
+    "classification": {
+      "entities": [],
+      "claims": [],
+      "suggestedStatus": "unknown",
+      "model": "rules-only"
+    }
+  },
+  {
+    "id": "DISC-6d679ce781",
+    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE91V05UajJKd1ZRRkV0VEVuTlVOeFI4REN4RldUdUpMSlFGNkEzbHU2b3Z2UFJDdXlXWkFueHhWN1FOSXJ3cTZSY0NZeWI3LW5FXzA3VTNOcW54MUlFZjVR?oc=5",
+    "title": "GTA 6 hacker released from custody on day of seven-year sentencing",
+    "publisher": "The Jerusalem Post",
+    "publishedAt": "2026-11-29T18:04:43.000Z",
+    "discoveredAt": "2026-11-29T20:08:26.374Z",
+    "feed": "google-news",
+    "query": "GTA VI leak",
+    "suggestedTier": 7,
+    "reviewStatus": "needs-analyst-review",
+    "classification": {
+      "entities": [],
+      "claims": [],
+      "suggestedStatus": "unknown",
+      "model": "rules-only"
+    }
+  },
+  {
+    "id": "DISC-c71ec1b683",
+    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBQUXFycmhiVVh2c09kdnA1d1ZyZnNmZjhONkdXbEptNjFycWttN3JqMmFERW9EaVlpSWlTYkF6dHgwWTdtSEVnTTktTDlvWllHdHhCTUFzelAwUThxaDJjX0ZZenoyOFE?oc=5",
+    "title": "GTA 6 Unofficial PC Ports Blocked as Claude AI Refuses to Assist Developers",
+    "publisher": "MP1st",
+    "publishedAt": "2026-11-29T18:16:18.000Z",
+    "discoveredAt": "2026-11-29T20:08:26.374Z",
+    "feed": "google-news",
+    "query": "GTA VI leak",
+    "suggestedTier": 7,
+    "reviewStatus": "needs-analyst-review",
+    "classification": {
+      "entities": [],
+      "claims": [],
+      "suggestedStatus": "unknown",
+      "model": "rules-only"
+    }
+  },
+  {
+    "id": "DISC-0304971331",
+    "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxONHpjV2dNYTRjX1M3TXp4MG1ESmVRdURucnNmM1IxMklTaTU0amRjN0xjWS15M0NrSXBGUDRwSW5NTkxuY2NKOWJEeng2anc1OEY3QVZKZGpCTHVtRTdkMF83b0xiSk41Y1JmSTIwb2RPbEdpdUMyUUk4RkVQVnZCMWdIVFJteWFldkU2SURZSHZLcE8tajZZci1iVXdRR2JvSmw4bkNqRkRmVndXMl9xQlFMTFctQlpUcjNQVVMxUWlBSDNJc2dMbmZpbHpWeUZLc21fLUVTQzd1Q3lDNUxJUW8xTlkzWVdWbmNVUy01RDhYNFctTVVTM2VnOA?oc=5",
+    "title": "Everything you need to know about unofficial GTA 6 PC ports — including how they're happening so fast, how Rockstar is dealing with them, and what this might mean for the official release",
+    "publisher": "TechRadar",
+    "publishedAt": "2026-11-28T11:00:00.000Z",
+    "discoveredAt": "2026-11-29T20:08:26.374Z",
+    "feed": "google-news",
+    "query": "GTA VI leak",
+    "suggestedTier": 7,
+    "reviewStatus": "needs-analyst-review",
+    "classification": {
+      "entities": [
+        "Rockstar Games"
+      ],
+      "claims": [],
+      "suggestedStatus": "unknown",
+      "model": "rules-only"
+    }
+  },
+  {
+    "id": "DISC-8ea76679a5",
+    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOb3lPaHlEbmlHYU1QV25FQ3dnSUllVmZoSFRtSS1oaEFwS2JGZEhXQnZ4T0VLUXh6NW5TeHJuZngydk9oN3Fpb3hhd1dZNTh3YnpZWnZ6cFQwWG01YjJ0MDB1cFF3dG5OemJRVG5LSVlhVHhydmkxZXZ1SXFiWTRSOHdNSkJXX1FGYVo0c3NwX2RaemYxMVVMMkVuWFhqOENlT2llclZZZnVWdjR6NjIwZnJNVk5tZ25GYTRtTkNZOFNKbUpaelcwbXhQc0hibl85akE?oc=5",
+    "title": "GTA 6 on PC is now running at 66 FPS in 4K with DLSS, a week after the Xbox build leaked",
+    "publisher": "TweakTown",
+    "publishedAt": "2026-11-26T13:30:03.000Z",
+    "discoveredAt": "2026-11-29T20:08:26.374Z",
+    "feed": "google-news",
+    "query": "GTA 6 leak",
+    "suggestedTier": 7,
+    "reviewStatus": "needs-analyst-review",
+    "classification": {
+      "entities": [],
+      "claims": [
+        "LEEK-CLM-006"
+      ],
+      "category": "leak",
+      "suggestedStatus": "unknown",
+      "model": "rules-only"
+    }
+  },
+  {
+    "id": "DISC-5882ad734e",
+    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5NOFFROFBFZ1RuV09IMllscUFvUjBYRlpxVng4SVBuUGg0R2R2MnpGbk4wU3hXdXpZdmNjVnBiVUQ5czg1Vzl6TzRsOXB1Ymw3ekRxa3gxWGFKQzRBczZZVy1sLTVSdw?oc=5",
+    "title": "Rockstar’s Rob Nelson was “praying” GTA 6’s early twist would not leak",
+    "publisher": "games.gg",
+    "publishedAt": "2026-11-27T17:22:09.000Z",
+    "discoveredAt": "2026-11-29T20:08:26.374Z",
+    "feed": "google-news",
+    "query": "GTA 6 leak",
+    "suggestedTier": 7,
+    "reviewStatus": "needs-analyst-review",
+    "classification": {
+      "entities": [
+        "Rockstar Games"
+      ],
+      "claims": [],
+      "category": "leak",
+      "suggestedStatus": "unknown",
+      "model": "rules-only"
+    }
+  },
+  {
+    "id": "DISC-0f4e71fc3c",
+    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOU1p6SVhKSEV2SldpMkJoTnFta2FSY01GS3JvRDdYb3VpMzdyQml6dTZ2QU9jMXJqWDEyckRBSHB0SU9KNGFhZGk2Z2xHcE1VVlBQcTFiOW9xSDJRSllSVmZlR3pBT1BBSkgzV2piN1NPaUNIRm83NnJiRjZTcnFuR2NEVFZVVmYxcEc3Y1FzWE1EZF9OdlpuRHFPT2hFb0ZHY29r?oc=5",
+    "title": "GTA 6 PC Port: Rockstar Shuts Down Leonida Project With DMCA Takedown",
+    "publisher": "MMOEXP",
+    "publishedAt": "2026-11-26T08:09:05.000Z",
+    "discoveredAt": "2026-11-29T20:08:26.374Z",
+    "feed": "google-news",
+    "query": "GTA 6 leak",
+    "suggestedTier": 7,
+    "reviewStatus": "needs-analyst-review",
+    "classification": {
+      "entities": [
+        "Rockstar Games"
+      ],
+      "claims": [
+        "LEEK-CLM-023"
+      ],
+      "category": "legal",
+      "suggestedStatus": "unknown",
+      "model": "rules-only"
+    }
+  },
+  {
+    "id": "DISC-a96a55b737",
+    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQTVNsdi1WMmFBOHFMcWpzYjZqUGl4TEh5Y010NnFjbzhCanZZOVJPTldfS2hlbWc2Z2NkODU4LUE4bWxxZ2gtWEdONkhQRkF4VTIxWHFua2Y1X2pGZkRPSFkxekx2U3VndkhCQ3Mxcm1CbVRsNXo0NXp0YldVOTZuLUlTYzBIejVwX1FyNWJWWXhMREZSN2FERFVfN29jUEdoZ2xfM0lXb2RsUlg5VmZIN0pveFRSc0xQRE9CNnliQ1lGSDNHWURWTzdzNA?oc=5",
+    "title": "GTA 6 Leaker Cashes Out $250,000 Meme Coin Hours Before Rockstar's Reveal",
+    "publisher": "TradingView",
+    "publishedAt": "2026-08-27T07:00:00.000Z",
+    "discoveredAt": "2026-11-29T20:08:26.374Z",
+    "feed": "google-news",
+    "query": "Rockstar CyberLeek",
+    "suggestedTier": 7,
+    "reviewStatus": "needs-analyst-review",
+    "classification": {
+      "entities": [
+        "Rockstar Games",
+        "$CYBERLEEK holders"
+      ],
+      "claims": [
+        "LEEK-CLM-015"
+      ],
+      "category": "cryptocurrency",
+      "suggestedStatus": "unknown",
+      "model": "rules-only",
+      "matchedEventId": "LEEK-EVT-030"
+    }
+  },
+  {
+    "id": "DISC-999d2dadcf",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0c8641892d4628b435550ab890d2cc&url=https%3a%2f%2fwww.msn.com%2fen-ca%2fnews%2fother%2fhacker-behind-5-million-gta-6-leak-walks-free-on-same-day-as-receiving-seven-year-prison-sentence%2far-AA2iuAId&c=9730538713946565957&mkt=en-us",
+    "title": "Hacker behind $5 million GTA 6 leak walks free on same day as receiving seven-year prison sentence",
+    "publisher": "bing.com",
+    "publishedAt": "2026-11-29T12:03:08.000Z",
+    "discoveredAt": "2026-11-29T20:08:26.374Z",
+    "feed": "bing-news",
+    "query": "GTA VI leak",
+    "suggestedTier": 7,
+    "reviewStatus": "needs-analyst-review",
+    "classification": {
+      "entities": [],
+      "claims": [
+        "LEEK-CLM-018"
+      ],
+      "category": "leak",
+      "suggestedStatus": "unknown",
+      "model": "rules-only"
+    }
   }
 ]
