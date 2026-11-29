@@ -57641,5 +57641,248 @@
       "suggestedStatus": "unknown",
       "model": "rules-only"
     }
+  },
+  {
+    "id": "DISC-5e630d46f5",
+    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPNUdGbHFtUW1WazJlci1TaFFRNXU1THZudG9yS2lwU3A2cG11WEFFZkJyVWt1ZGVvcG51UU41UW1XUTYwMEhjWVA2anVTRWhfMU1BTFFCYk9oMC1zWFRsbnV5eS1KcTdrazUxQjR0NEhmTzRxNUd5QVJjc3llUzQ5YXZ3bHJnVlZU?oc=5",
+    "title": "GTA 6 Launch Sales Hit $3.79B on Day One",
+    "publisher": "shattered.io",
+    "publishedAt": "2026-11-29T03:05:09.000Z",
+    "discoveredAt": "2026-11-29T06:23:18.604Z",
+    "feed": "google-news",
+    "query": "GTA VI leak",
+    "suggestedTier": 7,
+    "reviewStatus": "needs-analyst-review",
+    "classification": {
+      "entities": [],
+      "claims": [],
+      "suggestedStatus": "unknown",
+      "model": "rules-only"
+    }
+  },
+  {
+    "id": "DISC-82279536a9",
+    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1hdEl1cFRTSkF4LVZTUWxmRlR1eE9sMVoxQlBUclJlUTRLTlBWeVBMUXNjdDRaeE4yWDZCRFZEZW5tUS1JTzh2WjhMZnBScXdxcWFJb003UWx1VW41Z1NrdFNPU3FaOHRMTEcySEZOVW50dw?oc=5",
+    "title": "Take-Two takes down 3,007 GitHub repos linked to leaked GTA VI PC port",
+    "publisher": "Crypto Briefing",
+    "publishedAt": "2026-11-28T22:55:13.000Z",
+    "discoveredAt": "2026-11-29T06:23:18.604Z",
+    "feed": "google-news",
+    "query": "GTA VI leak",
+    "suggestedTier": 7,
+    "reviewStatus": "needs-analyst-review",
+    "classification": {
+      "entities": [
+        "Take-Two Interactive",
+        "Microsoft / GitHub"
+      ],
+      "claims": [
+        "LEEK-CLM-015"
+      ],
+      "category": "microsoft",
+      "suggestedStatus": "unknown",
+      "model": "rules-only"
+    }
+  },
+  {
+    "id": "DISC-9d57e82e4c",
+    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQNnRWTk9LT29Md2RLb2twNnpvb0lVT2lMZmZpQWRJZzF6Uk9aTnl2OWQyNHBmZXlkSWczNXpsRm1aZWE2dlFkYmxHQkNPMFBTYzE3VWg5dXh4TWFtTmN6TGR4NDczdHdHS2RwVC1Rc0s4REtGSExxZXpIa1hmVXdZR2dpLU90R2NMMUFfeExpbkp1aE1SSDNLVnpUWDVXMWhLUmhGcmk0RGJSMktPZW5kX3BzWFowb2xSR0tfQ2V6bTdRQQ?oc=5",
+    "title": "Insider hints GTA 6 story or map expansions could release alongside online mode",
+    "publisher": "Notebookcheck",
+    "publishedAt": "2026-11-29T02:59:00.000Z",
+    "discoveredAt": "2026-11-29T06:23:18.604Z",
+    "feed": "google-news",
+    "query": "GTA VI leak",
+    "suggestedTier": 7,
+    "reviewStatus": "needs-analyst-review",
+    "classification": {
+      "entities": [],
+      "claims": [
+        "LEEK-CLM-029"
+      ],
+      "category": "leak",
+      "suggestedStatus": "unknown",
+      "model": "rules-only"
+    }
+  },
+  {
+    "id": "DISC-1b85e44fba",
+    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOUjlHMks2WVc5OVR1bVJ1dVcwdHQtOW5lS09LLVExSmFGcTVhenVYWkFEN0NVY0tGLUIyYXpNUFJWYmR6MHppb0szQlRsQlhnQS1zLWV5d2lPelBiQk84cDNTM0pfTkJGSWF2V0lfa01nMEJWbEozcjhEWlI1N0EzNG4ySHc4VG5yb2phU1EzbmtJMmxCZWM4MUJYM1JRUQ?oc=5",
+    "title": "Gamers use Claude to port leaked GTA VI to PC amid Take-Two crackdown",
+    "publisher": "Crypto Briefing",
+    "publishedAt": "2026-11-28T22:57:20.000Z",
+    "discoveredAt": "2026-11-29T06:23:18.604Z",
+    "feed": "google-news",
+    "query": "GTA VI leak",
+    "suggestedTier": 7,
+    "reviewStatus": "needs-analyst-review",
+    "classification": {
+      "entities": [
+        "Take-Two Interactive"
+      ],
+      "claims": [
+        "LEEK-CLM-015"
+      ],
+      "category": "cryptocurrency",
+      "suggestedStatus": "unknown",
+      "model": "rules-only"
+    }
+  },
+  {
+    "id": "DISC-fffbac5c5b",
+    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNeEZtbklZcGJ4V3pkWUZ3VnN6MUtPOTlCZ0dYYUlxd2tCcTdVbUxjeklnc1d0bkpDaXpXaGNlRjQ1dGNfdHNJUnJVMXFJRFcxOC15dXlGbXdiQk1ET0JCMGFSQUoyT3VvMnpUeEZNczdkeG1sRDczSHFCYTFFSjc2Wm9DU2FRUHM3M1J0bWpxaDZ6Mm5fVW9TYldlQQ?oc=5",
+    "title": "Xbox GDK Leak: 3 GPU Vendors, 0 Verified GTA 6 PC Builds",
+    "publisher": "shattered.io",
+    "publishedAt": "2026-11-29T05:50:09.000Z",
+    "discoveredAt": "2026-11-29T06:23:18.604Z",
+    "feed": "google-news",
+    "query": "GTA VI leak",
+    "suggestedTier": 7,
+    "reviewStatus": "needs-analyst-review",
+    "classification": {
+      "entities": [],
+      "claims": [
+        "LEEK-CLM-006",
+        "LEEK-CLM-007"
+      ],
+      "category": "leak",
+      "suggestedStatus": "unknown",
+      "model": "rules-only"
+    }
+  },
+  {
+    "id": "DISC-ba0d809d29",
+    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9ma1c0RHl4UEt5Zk9zeXFmWlQ0SWtobHY0QTc5Wmc3ZnQtZW9SY1Rid0Q3QlpBUUhOdUxvdzRvMjExdXAxUkQxd2VZQWZhaWloOVJCaEo5YzY4QlZlWGtUUGhUbnVxclVORm93UU9nZ0NoRHVRdnlDUHR3aXg5VjA?oc=5",
+    "title": "GTA 6 PC Port at 60 FPS: Manifold Traders Put the Odds at 65 Percent",
+    "publisher": "shattered.io",
+    "publishedAt": "2026-11-28T15:20:08.000Z",
+    "discoveredAt": "2026-11-29T06:23:18.604Z",
+    "feed": "google-news",
+    "query": "GTA VI leak",
+    "suggestedTier": 7,
+    "reviewStatus": "needs-analyst-review",
+    "classification": {
+      "entities": [],
+      "claims": [],
+      "suggestedStatus": "unknown",
+      "model": "rules-only"
+    }
+  },
+  {
+    "id": "DISC-8ded5ba47b",
+    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPaURtSHVmT0lLcFJyQjdtd1FFRU5BclJZZ0xFaS1HV0psVWtiQ0Zsd1o0aEpEeGI2YldGVGhQRkdxUk8taGN5UmRKczdYZGYzMkJRVHFMeDV6NUFzNmZ5QldwcXowWGNSMERJZVJxTk9yOU5vbEZJaUZTLXExZHJFSFlYSm82Mkdq?oc=5",
+    "title": "GTA 6 PC Port Boots 3 Hours After Exe Leak, Looks Rough",
+    "publisher": "shattered.io",
+    "publishedAt": "2026-11-25T11:27:43.000Z",
+    "discoveredAt": "2026-11-29T06:23:18.604Z",
+    "feed": "google-news",
+    "query": "GTA VI leak",
+    "suggestedTier": 7,
+    "reviewStatus": "needs-analyst-review",
+    "classification": {
+      "entities": [],
+      "claims": [],
+      "category": "leak",
+      "suggestedStatus": "unknown",
+      "model": "rules-only"
+    }
+  },
+  {
+    "id": "DISC-68f2785990",
+    "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOOFVXb2ZXU2ZhUU1jWlc4NkdiYjZDZ21wUmNvNHZxRzJ2ci1pV2Y1YkZZeTdhT1JOWFN5aU5FX3BiRzVhYWo0WWs3Y1AyOTBpZC1HMGdvNmVQbmpJdlU2OXoxUF9keTljTVdHSTdlNFdobVV5SGl6QzU4VUY1YnJLUUw1TkVzQlRQVHRoRm9rbVhacXJpVkpYeTJjRTEtaTlxWW53NnAtMm9ZTGc3NGlUTmdxV0c4bmxxRUxtdVRpVG1JMlBrd2VOelFtTTRleDk1UlV2ejR6RVA0aW0zZlE?oc=5",
+    "title": "GitHub deletes post promoting PS5-to-PC project AnyPS5 days after axing 3,000 GTA 6 PC port repos",
+    "publisher": "TweakTown",
+    "publishedAt": "2026-11-27T19:10:04.000Z",
+    "discoveredAt": "2026-11-29T06:23:18.604Z",
+    "feed": "google-news",
+    "query": "GTA VI leak",
+    "suggestedTier": 7,
+    "reviewStatus": "needs-analyst-review",
+    "classification": {
+      "entities": [
+        "Microsoft / GitHub"
+      ],
+      "claims": [],
+      "category": "microsoft",
+      "suggestedStatus": "unknown",
+      "model": "rules-only"
+    }
+  },
+  {
+    "id": "DISC-cefc17bd20",
+    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFB2OFdKUUFVMjlwOGxodmxFVnNUWGR4c1ZhNkZLOFltUXZBRDY0VDAyTHhuNHVaYTlaSEhxYlRtTUpMbEl3YTdNaW9UOEVUNGx6SWlocFhRZXR0cWVWTThsU1FjUWdxRGtTZ1d6amVjemh2LVktdEJYU1luaw?oc=5",
+    "title": "GTA 6 Hits $3.79B Launch Sales Amid Leaks, Price & Malware",
+    "publisher": "theoptimist.news",
+    "publishedAt": "2026-11-28T21:25:02.000Z",
+    "discoveredAt": "2026-11-29T06:23:18.604Z",
+    "feed": "google-news",
+    "query": "GTA VI leak",
+    "suggestedTier": 7,
+    "reviewStatus": "needs-analyst-review",
+    "classification": {
+      "entities": [],
+      "claims": [],
+      "category": "leak",
+      "suggestedStatus": "unknown",
+      "model": "rules-only"
+    }
+  },
+  {
+    "id": "DISC-b9c9c785a3",
+    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNd2pGaGg2RzJKeERTMXU0TWZwMWpRMjZ1cGo1WDdYLVlpUF9lY1psU0ZaR0RlLWFfSzdyTmFRZkt3TmtadVF0SmdwZ25sczV3bW5CZGV6RTBLel90Smp1R0hNMzBYZjJMZ2xqSFBGeGVLMEVPZHhjYl9WRjlucDREc0E3b0hRZGh2UG83cWJXMEdDT0JibWdnLUljMG9uVFlLX05j?oc=5",
+    "title": "Galaxy S27 Ultra leak: new main camera said to bring brighter, sharper night photos",
+    "publisher": "eGamers.io",
+    "publishedAt": "2026-11-28T18:32:31.000Z",
+    "discoveredAt": "2026-11-29T06:23:18.604Z",
+    "feed": "google-news",
+    "query": "GTA 6 leak",
+    "suggestedTier": 7,
+    "reviewStatus": "needs-analyst-review",
+    "classification": {
+      "entities": [],
+      "claims": [],
+      "category": "leak",
+      "suggestedStatus": "unknown",
+      "model": "rules-only"
+    }
+  },
+  {
+    "id": "DISC-b6d1fc17da",
+    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOZEE1eXpUV2RQc2FuQUMyblpDVzBoRmNyTlhnaDFVMHJxWFpFOVBEM2Z0aXZJWWUzZDg5YlE0ZERMYVA0SEhnbkstbjU4em1qMnpqbUVJN3FLblYyc3lNY3ZzbU1aQ3YxNW1aZW1IOGE0RzZZYlFBZWR5NjlkZ3VYZXlfZTNhOGQzODJ1Mklhb0JTdw?oc=5",
+    "title": "“GTA 6”: Unofficial PC port makes major progress",
+    "publisher": "heise online",
+    "publishedAt": "2026-11-27T08:06:00.000Z",
+    "discoveredAt": "2026-11-29T06:23:18.604Z",
+    "feed": "google-news",
+    "query": "GTA 6 leak",
+    "suggestedTier": 7,
+    "reviewStatus": "needs-analyst-review",
+    "classification": {
+      "entities": [],
+      "claims": [],
+      "suggestedStatus": "unknown",
+      "model": "rules-only"
+    }
+  },
+  {
+    "id": "DISC-0d07df98c3",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0bc4dbaa934142af8ed5632e756e62&url=https%3a%2f%2fwww.msn.com%2fen-us%2fnews%2fother%2fgta-6-gamers-race-to-bring-the-game-to-pc-using-ai-and-allegedly-leaked-files%2far-AA2iqdWk&c=4142626920464004411&mkt=en-us",
+    "title": "GTA 6 gamers race to bring the game to PC using AI and allegedly leaked files",
+    "publisher": "bing.com",
+    "publishedAt": "2026-11-28T07:40:00.000Z",
+    "discoveredAt": "2026-11-29T06:23:18.604Z",
+    "feed": "bing-news",
+    "query": "GTA 6 leak",
+    "suggestedTier": 7,
+    "reviewStatus": "needs-analyst-review",
+    "classification": {
+      "entities": [
+        "Rockstar Games"
+      ],
+      "claims": [],
+      "category": "leak",
+      "suggestedStatus": "unknown",
+      "model": "rules-only"
+    }
   }
 ]
