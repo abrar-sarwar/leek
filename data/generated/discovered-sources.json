@@ -58069,5 +58069,104 @@
       "suggestedStatus": "unknown",
       "model": "rules-only"
     }
+  },
+  {
+    "id": "DISC-44ee96c6be",
+    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQM0hSQk9kcGdqYUNtNU9VOEVaQkd0cHBLc0JlOWpxYi1MN1lQay1ONDdzd28zcGV2MmQ4ZndVeEZEblFUMVlQaHd2cnp0SHRVYk53RXNlZ05adWhMZ1NLekdxdmpDQ2NHSkY2N3hnSTF1OUVHcGdldDhucm4zNXdDYU9vUElhckZSQ2c?oc=5",
+    "title": "L.A. Noire 2 Rumor: 1 Leak, 0 Rockstar Proof",
+    "publisher": "shattered.io",
+    "publishedAt": "2026-11-30T05:48:38.000Z",
+    "discoveredAt": "2026-11-30T07:03:26.504Z",
+    "feed": "google-news",
+    "query": "GTA VI leak",
+    "suggestedTier": 7,
+    "reviewStatus": "needs-analyst-review",
+    "classification": {
+      "entities": [
+        "Rockstar Games"
+      ],
+      "claims": [],
+      "category": "misinformation",
+      "suggestedStatus": "unknown",
+      "model": "rules-only"
+    }
+  },
+  {
+    "id": "DISC-67c3d45fdb",
+    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQR2g0R1JkWVdPX2U5Q0ljZFByemt0WldWcTVBVGY4eEd5MGx5TGZyYTRhdGNnVnZIZ01ibDBCZXdXWEM0d0ppOGl4NVJuTmpLcXlJUlQ2SnpGcERVdDJQZGVRVUYzdC1QaWF2WGUxSWxSRU5yQkt0eHhabU5oMXpXNzIzM1gySHpBd1ExM2lkOVNNSmxQRjNnRzVvSklwSEJuWXpEdHNtaF9WalBITlZYVDg5Q2NzOHhURW9GYThQUUlQbjA?oc=5",
+    "title": "Dominating GTA 6 PS5 player count leaks from PSN, still rising after release date",
+    "publisher": "Notebookcheck",
+    "publishedAt": "2026-11-30T02:07:00.000Z",
+    "discoveredAt": "2026-11-30T07:03:26.504Z",
+    "feed": "google-news",
+    "query": "GTA VI leak",
+    "suggestedTier": 7,
+    "reviewStatus": "needs-analyst-review",
+    "classification": {
+      "entities": [],
+      "claims": [],
+      "category": "leak",
+      "suggestedStatus": "unknown",
+      "model": "rules-only"
+    }
+  },
+  {
+    "id": "DISC-634aa9236c",
+    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPMXFGRzVZMVZ5clA1cmhpR1NwbzFGMXozVW9DNHJHRUdtaThrSFZlUnViX3R3WHNfa3d1bThTWG1ia0p6NHNPZzRCNWRfZjZhRFJPek9yNDNkSFVvOGhHcDliSlNDV0x4SHd0NmY2cWJFeFBPRWcxb1dKYXhlRWpFUk54SzFNV2liNTJwU1R6U09pazdJaWFyUVNVSDF4cUNLTUtQRGpmNl80eTJ5MHNPci01djVtQzQ?oc=5",
+    "title": "Star Wars Orca Leak: 3 Minutes of EA Vancouver’s Cancelled Open-World Game Surface",
+    "publisher": "Shane the Gamer",
+    "publishedAt": "2026-11-30T00:06:10.000Z",
+    "discoveredAt": "2026-11-30T07:03:26.504Z",
+    "feed": "google-news",
+    "query": "GTA VI leak",
+    "suggestedTier": 7,
+    "reviewStatus": "needs-analyst-review",
+    "classification": {
+      "entities": [],
+      "claims": [],
+      "category": "leak",
+      "suggestedStatus": "unknown",
+      "model": "rules-only"
+    }
+  },
+  {
+    "id": "DISC-0be0238e16",
+    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNTWgxVTFONmNJMjIzcTlFM09jWnFsNU9fSnhFeWh6SGQyWWhWTlB4N1cybmF3ZnF6OWh6NnI3eVR2aGJiU1VvVkFTSnFPZmhCbUZ1aHd2b2VRQy1mbHBCbXY3dU81UGE2dmF3eDNJQl9IcnhfVmc2em11VFlzQTl5YWRPODVZZjUzT18xdEcxbk9relk?oc=5",
+    "title": "Canceled Star Wars Game Orca: What the 3-Min Leak Shows",
+    "publisher": "shattered.io",
+    "publishedAt": "2026-11-30T00:59:45.000Z",
+    "discoveredAt": "2026-11-30T07:03:26.504Z",
+    "feed": "google-news",
+    "query": "GTA 6 leak",
+    "suggestedTier": 7,
+    "reviewStatus": "needs-analyst-review",
+    "classification": {
+      "entities": [],
+      "claims": [],
+      "category": "leak",
+      "suggestedStatus": "unknown",
+      "model": "rules-only"
+    }
+  },
+  {
+    "id": "DISC-23e0195289",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0d1fc3fdc34fbea2bef5635174c0c9&url=https%3a%2f%2fwww.msn.com%2fen-ca%2fnews%2fother%2fhacker-behind-5-million-gta-vi-leak-walks-free-on-same-day-as-receiving-seven-year-prison-sentence%2far-AA2iuAId&c=5700488844555651090&mkt=en-us",
+    "title": "Hacker behind $5 million GTA VI leak walks free on same day as receiving seven-year prison sentence",
+    "publisher": "bing.com",
+    "publishedAt": "2026-11-29T12:03:08.000Z",
+    "discoveredAt": "2026-11-30T07:03:26.504Z",
+    "feed": "bing-news",
+    "query": "GTA VI leak",
+    "suggestedTier": 7,
+    "reviewStatus": "needs-analyst-review",
+    "classification": {
+      "entities": [],
+      "claims": [
+        "LEEK-CLM-018"
+      ],
+      "category": "leak",
+      "suggestedStatus": "unknown",
+      "model": "rules-only"
+    }
   }
 ]
