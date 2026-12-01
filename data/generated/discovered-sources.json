@@ -58168,5 +58168,157 @@
       "suggestedStatus": "unknown",
       "model": "rules-only"
     }
+  },
+  {
+    "id": "DISC-fc98c853a7",
+    "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNQWh3TnZHR2drWlp0OXhGS01XSkk4RkJQbTBranNDb3huMXctSzZJaEl0NUFXeE1vLVlPY3F4dFkyN3hlVVQwcWRlUmpMWnFfQU5zWVpSb3M0QUc4R1J0bm5oQjl4YmJZOEJYekhaaWEzZzE1aGxtdVBkR2RGUkRnTTM4R3hBVGZFbmp1TE05SHBYV2VtZVN6dThtWnVhZUVvaXBqRWVGd0FuY0JaNzNKQmw1NjgxMFQtaTlNVEF0ZXVsS1NvQWl5bkxZTTVKS3N4UnFTTzkxQVRQdw?oc=5",
+    "title": "GTA 6 PC port developer admits 'Claude is the one doing this' as the port scene turns on itself",
+    "publisher": "TweakTown",
+    "publishedAt": "2026-11-30T13:29:14.000Z",
+    "discoveredAt": "2026-12-01T01:27:53.401Z",
+    "feed": "google-news",
+    "query": "GTA VI leak",
+    "suggestedTier": 7,
+    "reviewStatus": "needs-analyst-review",
+    "classification": {
+      "entities": [],
+      "claims": [],
+      "suggestedStatus": "unknown",
+      "model": "rules-only"
+    }
+  },
+  {
+    "id": "DISC-96e1355590",
+    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPd0t3aF9JVTY0NExJemlHZTFHemwyWjRDdDFkY1BHYm5qWGtwSWVaZHBmWk1Rcm9BMUY5WVpGajlKejhzZVJkbDN1LUItenA3MUV1dXhudk9Ea1dPN21YSUJweHdCLXc1cmp2ZVVWNVBYVm5XLWQwUHJ6clpFMG9UUVd4OWxYUlB1LWFyYzlGSEF4dw?oc=5",
+    "title": "GTA VI Player Count: 39M PS5 Players, Leak Says 43.8M",
+    "publisher": "shattered.io",
+    "publishedAt": "2026-11-30T13:20:08.000Z",
+    "discoveredAt": "2026-12-01T01:27:53.401Z",
+    "feed": "google-news",
+    "query": "GTA VI leak",
+    "suggestedTier": 7,
+    "reviewStatus": "needs-analyst-review",
+    "classification": {
+      "entities": [],
+      "claims": [],
+      "category": "leak",
+      "suggestedStatus": "unknown",
+      "model": "rules-only"
+    }
+  },
+  {
+    "id": "DISC-47094e45c3",
+    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPYWpKNzNfWlVjTDN0S3dpSERHT004N0lTQ3lSQUVHb2VDc290d1p1MlFFaVV0RHg3WXNvUGh5Q3VIT2E1NkpQUUN4VW5CT0Q4cXY4alZNV3ZSdVVoM1Q5TEZmNDhoSHF4YzJfWl9MS1o5QU9IVUJFQzVIZklHbHM0c0Rqb09JcTNsZk1Qdi1oSQ?oc=5",
+    "title": "GTA 6 Update 1.003 Released on November 30",
+    "publisher": "MP1st",
+    "publishedAt": "2026-11-30T12:37:57.000Z",
+    "discoveredAt": "2026-12-01T01:27:53.401Z",
+    "feed": "google-news",
+    "query": "GTA VI leak",
+    "suggestedTier": 7,
+    "reviewStatus": "needs-analyst-review",
+    "classification": {
+      "entities": [],
+      "claims": [],
+      "suggestedStatus": "unknown",
+      "model": "rules-only"
+    }
+  },
+  {
+    "id": "DISC-8ed1210087",
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQcG1xSkl0cGQxSFp6Q09PV0ZkYVFOQVI0QS1sLWh5Q3BXN0JrcUJYY2JIWEdYOUpEUl9xYTlMTlJuZUF1NUUzRG9vXzMyLTJWUXJQSTBlYmVwWEpiVWVvemxERkdpdWRCQXZIdzhVd3I0dDZMZjNWS3hsUHMyR2otYmkwd05JQWdnV2gyZy1TcnY3TkJtUm95c0NGUnNYdEVlZEdPNlluMnA0QVJBejBaMXFhYTVyVHJvcnc?oc=5",
+    "title": "GTA 6 is now booting on a base M5 Mac thanks to the leaked Xbox build",
+    "publisher": "TweakTown",
+    "publishedAt": "2026-11-30T07:17:03.000Z",
+    "discoveredAt": "2026-12-01T01:27:53.401Z",
+    "feed": "google-news",
+    "query": "GTA VI leak",
+    "suggestedTier": 7,
+    "reviewStatus": "needs-analyst-review",
+    "classification": {
+      "entities": [],
+      "claims": [
+        "LEEK-CLM-006"
+      ],
+      "category": "leak",
+      "suggestedStatus": "unknown",
+      "model": "rules-only"
+    }
+  },
+  {
+    "id": "DISC-6c23b64db1",
+    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNOEpwOGFCbkpKYVU1Wmx4UDA5VnVjUG80OEtJRE9odzJHUmFRWVNfZzl2NUlnSFlmMFBDc2YwaFJRVHZrTUNFVERwbGttWWlmWXM2RG5EZkJmbnBDMVo2bXRxdXoyaHdVQzZvT2dzV3Y3QjBua2RRbk8tdnBLSUNDQ0pqT3g1QQ?oc=5",
+    "title": "GTA 6 Spaceship Mission Market Drops to 11% on Manifold",
+    "publisher": "shattered.io",
+    "publishedAt": "2026-11-30T15:15:08.000Z",
+    "discoveredAt": "2026-12-01T01:27:53.401Z",
+    "feed": "google-news",
+    "query": "GTA VI leak",
+    "suggestedTier": 7,
+    "reviewStatus": "needs-analyst-review",
+    "classification": {
+      "entities": [],
+      "claims": [],
+      "suggestedStatus": "unknown",
+      "model": "rules-only"
+    }
+  },
+  {
+    "id": "DISC-b908bcce2b",
+    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQOEhadHNnN1VKT0JLV3l2V2pxZUlxNXhIY0xZTzdoV2syT0VLN3BhS3FaSXVsdEkxTjNVa1Vkd1QwVFh6YTd5NXdadjFUWEFJYU0tR3pkdDBmdy1fLVdPUlZvRExKRkFCcDJhR2hfeng1aHJkUjBlRFhUZC01WmJDR1UtMlB1MzFaSzRCd1MzWmtQWGVWdHhPUWZmcXNsVXBxOWJaY2RNeWU1V2VQMGhZTEtYMmJnOGhuMnRR?oc=5",
+    "title": "Unofficial GTA 6 PC project boosts RTX 3060 FPS by up to 71% and adds FSR 3",
+    "publisher": "Notebookcheck",
+    "publishedAt": "2026-11-30T00:01:00.000Z",
+    "discoveredAt": "2026-12-01T01:27:53.401Z",
+    "feed": "google-news",
+    "query": "GTA VI leak",
+    "suggestedTier": 7,
+    "reviewStatus": "needs-analyst-review",
+    "classification": {
+      "entities": [],
+      "claims": [],
+      "suggestedStatus": "unknown",
+      "model": "rules-only"
+    }
+  },
+  {
+    "id": "DISC-24476cd494",
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOU0lfWEhpMUtqZVhxZ245Ukl0QTlYVDNicUhsUGJSaVVONkJQQ3BEdHhzUE5jSlpFWTNpLTZRVmlUSEh1WnI2RVNvSC1zaEZqMVMxcXBSSUg2M1c1QWZMYTYyWmVfSFRXMHU0UldKQktpOGVsUnNxdGNjdTVfdHJjUTNTdjN6aWxpZmFkb0FvSVMxNDBsZ1FGUXBrQlFYb1RxbVB4cjNBMWF0YWc?oc=5",
+    "title": "Jason And Lucia From The 2022 Leaks Are Waiting To Jumpscare You In GTA 6",
+    "publisher": "OpenCritic",
+    "publishedAt": "2026-11-30T19:12:42.000Z",
+    "discoveredAt": "2026-12-01T01:27:53.401Z",
+    "feed": "google-news",
+    "query": "GTA 6 leak",
+    "suggestedTier": 7,
+    "reviewStatus": "needs-analyst-review",
+    "classification": {
+      "entities": [],
+      "claims": [
+        "LEEK-CLM-029"
+      ],
+      "category": "leak",
+      "suggestedStatus": "unknown",
+      "model": "rules-only"
+    }
+  },
+  {
+    "id": "DISC-88a7639da5",
+    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5xZ1hFb1ZSTmN6S1N5ZjZtbEZJaEpnRWZXQ0E5d0R5M25Gc0poMWpTOTNDNmRmWENmTG1lME0yQnEtNWVpdHZqeDA2Q0pReWtRRU5TQ2RldU1jQjB4b3Q2UmtRdlE5anFmanU4Yk96UlJIWVlOMFJmTm93UQ?oc=5",
+    "title": "GTA 6 Insider Leaks New DLC Expansion",
+    "publisher": "OpenCritic",
+    "publishedAt": "2026-11-30T19:12:42.000Z",
+    "discoveredAt": "2026-12-01T01:27:53.401Z",
+    "feed": "google-news",
+    "query": "GTA 6 leak",
+    "suggestedTier": 7,
+    "reviewStatus": "needs-analyst-review",
+    "classification": {
+      "entities": [],
+      "claims": [],
+      "category": "leak",
+      "suggestedStatus": "unknown",
+      "model": "rules-only"
+    }
   }
 ]

@@ -18022,5 +18022,53 @@
     "suggestedStatus": "unknown",
     "reviewStatus": "needs-analyst-review",
     "note": "Rules-only classification. Confirm the event date from the article body before promoting; the reportedAt value is the publication time, not the event time."
+  },
+  {
+    "id": "PEND-96e1355590",
+    "title": "GTA VI Player Count: 39M PS5 Players, Leak Says 43.8M",
+    "reportedAt": "2026-11-30T13:20:08.000Z",
+    "category": "leak",
+    "sourceUrls": [
+      "https://news.google.com/rss/articles/CBMikgFBVV95cUxPd0t3aF9JVTY0NExJemlHZTFHemwyWjRDdDFkY1BHYm5qWGtwSWVaZHBmWk1Rcm9BMUY5WVpGajlKejhzZVJkbDN1LUItenA3MUV1dXhudk9Ea1dPN21YSUJweHdCLXc1cmp2ZVVWNVBYVm5XLWQwUHJ6clpFMG9UUVd4OWxYUlB1LWFyYzlGSEF4dw?oc=5"
+    ],
+    "suggestedStatus": "unknown",
+    "reviewStatus": "needs-analyst-review",
+    "note": "Rules-only classification. Confirm the event date from the article body before promoting; the reportedAt value is the publication time, not the event time."
+  },
+  {
+    "id": "PEND-8ed1210087",
+    "title": "GTA 6 is now booting on a base M5 Mac thanks to the leaked Xbox build",
+    "reportedAt": "2026-11-30T07:17:03.000Z",
+    "category": "leak",
+    "sourceUrls": [
+      "https://news.google.com/rss/articles/CBMiugFBVV95cUxQcG1xSkl0cGQxSFp6Q09PV0ZkYVFOQVI0QS1sLWh5Q3BXN0JrcUJYY2JIWEdYOUpEUl9xYTlMTlJuZUF1NUUzRG9vXzMyLTJWUXJQSTBlYmVwWEpiVWVvemxERkdpdWRCQXZIdzhVd3I0dDZMZjNWS3hsUHMyR2otYmkwd05JQWdnV2gyZy1TcnY3TkJtUm95c0NGUnNYdEVlZEdPNlluMnA0QVJBejBaMXFhYTVyVHJvcnc?oc=5"
+    ],
+    "suggestedStatus": "unknown",
+    "reviewStatus": "needs-analyst-review",
+    "note": "Rules-only classification. Confirm the event date from the article body before promoting; the reportedAt value is the publication time, not the event time."
+  },
+  {
+    "id": "PEND-24476cd494",
+    "title": "Jason And Lucia From The 2022 Leaks Are Waiting To Jumpscare You In GTA 6",
+    "reportedAt": "2026-11-30T19:12:42.000Z",
+    "category": "leak",
+    "sourceUrls": [
+      "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOU0lfWEhpMUtqZVhxZ245Ukl0QTlYVDNicUhsUGJSaVVONkJQQ3BEdHhzUE5jSlpFWTNpLTZRVmlUSEh1WnI2RVNvSC1zaEZqMVMxcXBSSUg2M1c1QWZMYTYyWmVfSFRXMHU0UldKQktpOGVsUnNxdGNjdTVfdHJjUTNTdjN6aWxpZmFkb0FvSVMxNDBsZ1FGUXBrQlFYb1RxbVB4cjNBMWF0YWc?oc=5"
+    ],
+    "suggestedStatus": "unknown",
+    "reviewStatus": "needs-analyst-review",
+    "note": "Rules-only classification. Confirm the event date from the article body before promoting; the reportedAt value is the publication time, not the event time."
+  },
+  {
+    "id": "PEND-88a7639da5",
+    "title": "GTA 6 Insider Leaks New DLC Expansion",
+    "reportedAt": "2026-11-30T19:12:42.000Z",
+    "category": "leak",
+    "sourceUrls": [
+      "https://news.google.com/rss/articles/CBMie0FVX3lxTE5xZ1hFb1ZSTmN6S1N5ZjZtbEZJaEpnRWZXQ0E5d0R5M25Gc0poMWpTOTNDNmRmWENmTG1lME0yQnEtNWVpdHZqeDA2Q0pReWtRRU5TQ2RldU1jQjB4b3Q2UmtRdlE5anFmanU4Yk96UlJIWVlOMFJmTm93UQ?oc=5"
+    ],
+    "suggestedStatus": "unknown",
+    "reviewStatus": "needs-analyst-review",
+    "note": "Rules-only classification. Confirm the event date from the article body before promoting; the reportedAt value is the publication time, not the event time."
   }
 ]
