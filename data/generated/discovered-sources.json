@@ -58320,5 +58320,214 @@
       "suggestedStatus": "unknown",
       "model": "rules-only"
     }
+  },
+  {
+    "id": "DISC-cba9095d0e",
+    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNOHN4clZ6Vjk2bndfTTN4WGFvLWk0VE1FbUpTUXdTdHhwOUtVekJGYzdxNzk5d3M3b1lQaXZoSUpMOHI2U1NNdUFkZmpSTEZzQlR3WVRqeG9BbWstQ3Vza3pHcldMdlotU3FMTUlHNkp5blNEZzRfWDN1U3ZYdllmQkFR?oc=5",
+    "title": "How Long Will GTA 6 Online Take to Come Out? Everything We Know So Far",
+    "publisher": "VICE",
+    "publishedAt": "2026-12-01T15:40:22.000Z",
+    "discoveredAt": "2026-12-02T01:39:51.638Z",
+    "feed": "google-news",
+    "query": "GTA VI leak",
+    "suggestedTier": 7,
+    "reviewStatus": "needs-analyst-review",
+    "classification": {
+      "entities": [],
+      "claims": [],
+      "suggestedStatus": "unknown",
+      "model": "rules-only"
+    }
+  },
+  {
+    "id": "DISC-56b6837186",
+    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPT0J2Q2VENHhRU1dSdkU2bWxHU0sxbWg4UjFRaVN4UGlBN1kxU2dSd05zcWRQNDVuNERaNEx5b2pmNDd4U0trNVlLRTJYQnk2bHEyUllvdmYtSloxM19IMXVUeE0wOUpoX2RaSWdNdEFaNDhuSjkxcW9pSkpmNFdRUlZ1ZV9JOUJjS3c?oc=5",
+    "title": "Older Jason & Lucia in GTA VI: 5 Confirmed Details",
+    "publisher": "shattered.io",
+    "publishedAt": "2026-12-01T11:30:28.000Z",
+    "discoveredAt": "2026-12-02T01:39:51.638Z",
+    "feed": "google-news",
+    "query": "GTA VI leak",
+    "suggestedTier": 7,
+    "reviewStatus": "needs-analyst-review",
+    "classification": {
+      "entities": [],
+      "claims": [
+        "LEEK-CLM-029"
+      ],
+      "suggestedStatus": "unknown",
+      "model": "rules-only"
+    }
+  },
+  {
+    "id": "DISC-bd94b09218",
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOSkxGSkxTeEh0dGY4ZFBuS3pzQVVoVWkyR2ZRQktpZmVZOEMwaHJranc1MFBfQXpyRlFlell1OG11TjhPc2NSSUZITjV3dklzakVzR25XZzR2WUxpUF9DYVhZc244c3N0OGIyak13VzU4VnhFMWQ3R0RjN2p0aDlIX2RrdFZWdkRMcGt1ajd6ZG81dFg3aGUzaTlyMXVRc2xDYUhIajl3?oc=5",
+    "title": "GTA VI isn’t out yet – and the scams are already in full swing",
+    "publisher": "ESET",
+    "publishedAt": "2026-11-13T08:00:00.000Z",
+    "discoveredAt": "2026-12-02T01:39:51.638Z",
+    "feed": "google-news",
+    "query": "GTA VI leak",
+    "suggestedTier": 7,
+    "reviewStatus": "needs-analyst-review",
+    "classification": {
+      "entities": [],
+      "claims": [],
+      "suggestedStatus": "unknown",
+      "model": "rules-only"
+    }
+  },
+  {
+    "id": "DISC-98beb6a320",
+    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE0ya01NdTg0T1l6MTJDT0F5Nl9Kak1GQmc2bDlVYUNLX3NTUHZpOVJ0a185NTRab0d0MDRRT0pyTTJ5MWlYdE1DQmFOOWZhSkNQaFhYTzdIOWdJdzJyYmpFRFB2cWZjN1hlRUZMaVJjTEhNUTZnQXlPSVlKRVo2dw?oc=5",
+    "title": "GTA 6 Leak Puts PS5 and Xbox Series X on Equal Footing",
+    "publisher": "Yahoo Tech",
+    "publishedAt": "2026-11-30T22:17:00.000Z",
+    "discoveredAt": "2026-12-02T01:39:51.638Z",
+    "feed": "google-news",
+    "query": "GTA VI leak",
+    "suggestedTier": 7,
+    "reviewStatus": "needs-analyst-review",
+    "classification": {
+      "entities": [],
+      "claims": [
+        "LEEK-CLM-006"
+      ],
+      "category": "leak",
+      "suggestedStatus": "unknown",
+      "model": "rules-only"
+    }
+  },
+  {
+    "id": "DISC-96a7b0495e",
+    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxONGdaWWpPTVk3bDZUSndxZV9OZ3hVcTZvTFRBVnRwZjViN21LYmR3NkxteldWR1JnOEM1cE9pT3NfMVJZeHVsVl9OTTFJSG14Q2ZBdmNON1VyMUdrcS14eXlDS0hCTUJuRzYxUGJuLWJEc08zbWFpczB2Mm96SWdfQjdVR21QUWNMNEtDOWhNdjk?oc=5",
+    "title": "RDR2 Hits 105,033 Steam Peak; GTA 6 Has No PC Date",
+    "publisher": "shattered.io",
+    "publishedAt": "2026-11-29T02:42:58.000Z",
+    "discoveredAt": "2026-12-02T01:39:51.638Z",
+    "feed": "google-news",
+    "query": "GTA VI leak",
+    "suggestedTier": 7,
+    "reviewStatus": "needs-analyst-review",
+    "classification": {
+      "entities": [],
+      "claims": [],
+      "suggestedStatus": "unknown",
+      "model": "rules-only"
+    }
+  },
+  {
+    "id": "DISC-72eca1ab74",
+    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9Da3lPcXdqalo1WlNQdmNaYzJUd2sxYjc3NVI2TnEzdldsQ2N6QTJ5TUY5SWRELW1GUExRLUlFTjlDbUJ0V2xIcVZ0Y19ha18zNFJTVzE1eWNKYTdma3EwNC1YbEpmejEtZ083dUE0dVNZbUFEVVFCRW9SZmY?oc=5",
+    "title": "GTA 6 Has An Easter Egg Poking Fun At 2022 Rockstar Leaks",
+    "publisher": "TheGamer",
+    "publishedAt": "2026-11-30T19:01:23.000Z",
+    "discoveredAt": "2026-12-02T01:39:51.638Z",
+    "feed": "google-news",
+    "query": "GTA 6 leak",
+    "suggestedTier": 7,
+    "reviewStatus": "needs-analyst-review",
+    "classification": {
+      "entities": [
+        "Rockstar Games"
+      ],
+      "claims": [],
+      "category": "leak",
+      "suggestedStatus": "unknown",
+      "model": "rules-only"
+    }
+  },
+  {
+    "id": "DISC-be39bf9f89",
+    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSVZneUFIelh1X2VDQWk0M29BWnVLR2FUem5EMzVDWm5JcklLSk1na3FVOEVhcmkxbjRHcWpJTF9rV3VyTXRPWW9aUDZXUXRhVHdfdUdJVDZ1V0dLUHBKVHlxWG5VQU1xSEQxVVo4clZFZmJhdmx4S1dpaklybEItRFdfMWFmREdreVdKVnZZOTlDVFJIUVRLRHA4R0diUQ?oc=5",
+    "title": "PlayStation Leaks Massive GTA VI Player Count As GTA Online Draws Millions",
+    "publisher": "RockstarINTEL",
+    "publishedAt": "2026-11-30T11:02:33.000Z",
+    "discoveredAt": "2026-12-02T01:39:51.638Z",
+    "feed": "google-news",
+    "query": "GTA 6 leak",
+    "suggestedTier": 7,
+    "reviewStatus": "needs-analyst-review",
+    "classification": {
+      "entities": [
+        "Rockstar Games"
+      ],
+      "claims": [],
+      "category": "leak",
+      "suggestedStatus": "unknown",
+      "model": "rules-only"
+    }
+  },
+  {
+    "id": "DISC-5ee5ed043c",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0f76ec09cb41c6ab7b99a8a36feac1&url=https%3a%2f%2fwww.yahoo.com%2fnews%2fus%2farticles%2fgta-vi-leaker-gets-seven-000003544.html&c=2921070158601185423&mkt=en-us",
+    "title": "'GTA VI' Leaker Gets Seven Year Sentence and Same-Day Release",
+    "publisher": "bing.com",
+    "publishedAt": "2026-12-01T16:00:00.000Z",
+    "discoveredAt": "2026-12-02T01:39:51.638Z",
+    "feed": "bing-news",
+    "query": "GTA VI leak",
+    "suggestedTier": 7,
+    "reviewStatus": "needs-analyst-review",
+    "classification": {
+      "entities": [
+        "Rockstar Games"
+      ],
+      "claims": [
+        "LEEK-CLM-018"
+      ],
+      "category": "investigation",
+      "suggestedStatus": "unknown",
+      "model": "rules-only"
+    }
+  },
+  {
+    "id": "DISC-f21ea28801",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0f76ec09cb41c6ab7b99a8a36feac1&url=https%3a%2f%2fwww.pcmag.com%2fnews%2ftake-two-interactive-nukes-even-more-gta-6-pc-ports-on-github&c=15968654329091899866&mkt=en-us",
+    "title": "Take-Two Interactive Nukes Even More GTA 6 PC Ports on GitHub",
+    "publisher": "bing.com",
+    "publishedAt": "2026-12-01T14:10:00.000Z",
+    "discoveredAt": "2026-12-02T01:39:51.638Z",
+    "feed": "bing-news",
+    "query": "GTA VI leak",
+    "suggestedTier": 6,
+    "reviewStatus": "needs-analyst-review",
+    "classification": {
+      "entities": [
+        "Rockstar Games",
+        "Take-Two Interactive",
+        "Microsoft / GitHub"
+      ],
+      "claims": [
+        "LEEK-CLM-006",
+        "LEEK-CLM-023"
+      ],
+      "category": "legal",
+      "suggestedStatus": "unknown",
+      "model": "rules-only"
+    }
+  },
+  {
+    "id": "DISC-a341c5d489",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0f76ec09cb41c6ab7b99a8a36feac1&url=https%3a%2f%2fgizmodo.com%2fhow-close-are-we-to-a-gta-vi-pc-port-this-site-is-keeping-track-2000846952&c=15183142656863429860&mkt=en-us",
+    "title": "How Close Are We to a GTA VI PC Port? This Site Is Keeping Track",
+    "publisher": "bing.com",
+    "publishedAt": "2026-12-01T07:20:00.000Z",
+    "discoveredAt": "2026-12-02T01:39:51.638Z",
+    "feed": "bing-news",
+    "query": "GTA VI leak",
+    "suggestedTier": 7,
+    "reviewStatus": "needs-analyst-review",
+    "classification": {
+      "entities": [
+        "Rockstar Games"
+      ],
+      "claims": [
+        "LEEK-CLM-006"
+      ],
+      "category": "leak",
+      "suggestedStatus": "unknown",
+      "model": "rules-only"
+    }
   }
 ]

@@ -18070,5 +18070,77 @@
     "suggestedStatus": "unknown",
     "reviewStatus": "needs-analyst-review",
     "note": "Rules-only classification. Confirm the event date from the article body before promoting; the reportedAt value is the publication time, not the event time."
+  },
+  {
+    "id": "PEND-98beb6a320",
+    "title": "GTA 6 Leak Puts PS5 and Xbox Series X on Equal Footing",
+    "reportedAt": "2026-11-30T22:17:00.000Z",
+    "category": "leak",
+    "sourceUrls": [
+      "https://news.google.com/rss/articles/CBMifkFVX3lxTE0ya01NdTg0T1l6MTJDT0F5Nl9Kak1GQmc2bDlVYUNLX3NTUHZpOVJ0a185NTRab0d0MDRRT0pyTTJ5MWlYdE1DQmFOOWZhSkNQaFhYTzdIOWdJdzJyYmpFRFB2cWZjN1hlRUZMaVJjTEhNUTZnQXlPSVlKRVo2dw?oc=5"
+    ],
+    "suggestedStatus": "unknown",
+    "reviewStatus": "needs-analyst-review",
+    "note": "Rules-only classification. Confirm the event date from the article body before promoting; the reportedAt value is the publication time, not the event time."
+  },
+  {
+    "id": "PEND-72eca1ab74",
+    "title": "GTA 6 Has An Easter Egg Poking Fun At 2022 Rockstar Leaks",
+    "reportedAt": "2026-11-30T19:01:23.000Z",
+    "category": "leak",
+    "sourceUrls": [
+      "https://news.google.com/rss/articles/CBMifEFVX3lxTE9Da3lPcXdqalo1WlNQdmNaYzJUd2sxYjc3NVI2TnEzdldsQ2N6QTJ5TUY5SWRELW1GUExRLUlFTjlDbUJ0V2xIcVZ0Y19ha18zNFJTVzE1eWNKYTdma3EwNC1YbEpmejEtZ083dUE0dVNZbUFEVVFCRW9SZmY?oc=5"
+    ],
+    "suggestedStatus": "unknown",
+    "reviewStatus": "needs-analyst-review",
+    "note": "Rules-only classification. Confirm the event date from the article body before promoting; the reportedAt value is the publication time, not the event time."
+  },
+  {
+    "id": "PEND-be39bf9f89",
+    "title": "PlayStation Leaks Massive GTA VI Player Count As GTA Online Draws Millions",
+    "reportedAt": "2026-11-30T11:02:33.000Z",
+    "category": "leak",
+    "sourceUrls": [
+      "https://news.google.com/rss/articles/CBMingFBVV95cUxPSVZneUFIelh1X2VDQWk0M29BWnVLR2FUem5EMzVDWm5JcklLSk1na3FVOEVhcmkxbjRHcWpJTF9rV3VyTXRPWW9aUDZXUXRhVHdfdUdJVDZ1V0dLUHBKVHlxWG5VQU1xSEQxVVo4clZFZmJhdmx4S1dpaklybEItRFdfMWFmREdreVdKVnZZOTlDVFJIUVRLRHA4R0diUQ?oc=5"
+    ],
+    "suggestedStatus": "unknown",
+    "reviewStatus": "needs-analyst-review",
+    "note": "Rules-only classification. Confirm the event date from the article body before promoting; the reportedAt value is the publication time, not the event time."
+  },
+  {
+    "id": "PEND-5ee5ed043c",
+    "title": "'GTA VI' Leaker Gets Seven Year Sentence and Same-Day Release",
+    "reportedAt": "2026-12-01T16:00:00.000Z",
+    "category": "investigation",
+    "sourceUrls": [
+      "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0f76ec09cb41c6ab7b99a8a36feac1&url=https%3a%2f%2fwww.yahoo.com%2fnews%2fus%2farticles%2fgta-vi-leaker-gets-seven-000003544.html&c=2921070158601185423&mkt=en-us"
+    ],
+    "suggestedStatus": "unknown",
+    "reviewStatus": "needs-analyst-review",
+    "note": "Rules-only classification. Confirm the event date from the article body before promoting; the reportedAt value is the publication time, not the event time."
+  },
+  {
+    "id": "PEND-f21ea28801",
+    "title": "Take-Two Interactive Nukes Even More GTA 6 PC Ports on GitHub",
+    "reportedAt": "2026-12-01T14:10:00.000Z",
+    "category": "legal",
+    "sourceUrls": [
+      "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0f76ec09cb41c6ab7b99a8a36feac1&url=https%3a%2f%2fwww.pcmag.com%2fnews%2ftake-two-interactive-nukes-even-more-gta-6-pc-ports-on-github&c=15968654329091899866&mkt=en-us"
+    ],
+    "suggestedStatus": "unknown",
+    "reviewStatus": "needs-analyst-review",
+    "note": "Rules-only classification. Confirm the event date from the article body before promoting; the reportedAt value is the publication time, not the event time."
+  },
+  {
+    "id": "PEND-a341c5d489",
+    "title": "How Close Are We to a GTA VI PC Port? This Site Is Keeping Track",
+    "reportedAt": "2026-12-01T07:20:00.000Z",
+    "category": "leak",
+    "sourceUrls": [
+      "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0f76ec09cb41c6ab7b99a8a36feac1&url=https%3a%2f%2fgizmodo.com%2fhow-close-are-we-to-a-gta-vi-pc-port-this-site-is-keeping-track-2000846952&c=15183142656863429860&mkt=en-us"
+    ],
+    "suggestedStatus": "unknown",
+    "reviewStatus": "needs-analyst-review",
+    "note": "Rules-only classification. Confirm the event date from the article body before promoting; the reportedAt value is the publication time, not the event time."
   }
 ]
