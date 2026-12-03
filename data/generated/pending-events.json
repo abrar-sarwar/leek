@@ -18142,5 +18142,245 @@
     "suggestedStatus": "unknown",
     "reviewStatus": "needs-analyst-review",
     "note": "Rules-only classification. Confirm the event date from the article body before promoting; the reportedAt value is the publication time, not the event time."
+  },
+  {
+    "id": "PEND-a54b8b6d43",
+    "title": "Xbox GDK has reportedly leaked, could help GTA VI PC port efforts",
+    "reportedAt": "2026-11-29T10:00:36.000Z",
+    "category": "leak",
+    "sourceUrls": [
+      "https://news.google.com/rss/articles/CBMingFBVV95cUxQWHl4V2FXcHAtMDhmYU9jeHhZcVUxYzZzYmVXSzFXNGsxVktTR01KbHJjc3VPVnlMcXZDWTVVUmJfdjVsLWp2a1BBbDJZNFl0eHlPUVdHUTQyZWdPLUxmQ2dNeTRGQ3liNTVabkQ4d1N6QXZ0bkpMR21mYVlzY0N4d3JzbFhqdExvT1FtNmFIaFJidjIwdHBBLWxCdi1OQQ?oc=5"
+    ],
+    "suggestedStatus": "unknown",
+    "reviewStatus": "needs-analyst-review",
+    "note": "Rules-only classification. Confirm the event date from the article body before promoting; the reportedAt value is the publication time, not the event time."
+  },
+  {
+    "id": "PEND-f0a8150401",
+    "title": "GTA 6 map could see city missing from trailer and leaks return in expansion",
+    "reportedAt": "2026-12-02T23:16:00.000Z",
+    "category": "leak",
+    "sourceUrls": [
+      "https://news.google.com/rss/articles/CBMivAFBVV95cUxQV0dESUk0SU5iUzVfVWY3cWNQM3BxRWY5Y3Q0bGhiMEE1VDVDRENLMkJOSkl3OGNMZFdCYUcyeGN6QXpYU2tWNHpMMllNY092QUZUR2cyVzNSMXJnMk9WQWJmcUtiZ3BraWlRU25sUkotSTRSNS1KbkY0UE9Bc01FWERVczdVV1I1YWJfWGVLb0xsQXBtRXF5Y0dlQjMyTjdqdlBGcTBkWDFGMVc3U2pocjRJOFRJZWwzUThMYw?oc=5"
+    ],
+    "suggestedStatus": "unknown",
+    "reviewStatus": "needs-analyst-review",
+    "note": "Rules-only classification. Confirm the event date from the article body before promoting; the reportedAt value is the publication time, not the event time."
+  },
+  {
+    "id": "PEND-14663174fe",
+    "title": "11 unofficial GTA 6 PC porting efforts taken off the streets after Take-Two launch copyright raid on GitHub, citing fears about \"leaked console binaries\"",
+    "reportedAt": "2026-12-02T17:21:50.000Z",
+    "category": "microsoft",
+    "sourceUrls": [
+      "https://news.google.com/rss/articles/CBMikAJBVV95cUxNeFA2Um11YThnc2JQSHd4RzB0clFQaWhUMGZxWWs1Nng0QmJySnRWcUNYZDZGRXFnZEdGc3ZtejJwOWlLQjBmUFp6U25uWF9WZ1IwSmxFWlluTmJ6dFBwTk9tNDdPR0gyOTNQbVRpRXNsRkllZWxDaW54WjRIVGJVd1VtcnE3NkEyOVF0RVBMems3eFc5dzg5bGVMSDc1blE3VVBlWmpVMWNVdGNQUGxXTmd6a1lNQ1hyME5xdVlUcWVfWGU0eGJocE9kVFV5WXFFT1BVS2ZIbzRvTVlvMlhXOUNoS1F4Q0o4SWRkb0NxbE14eXdPUlhvMTJueVZYaFFiYXRPbFh0NXUtQXg4dVhHdg?oc=5"
+    ],
+    "suggestedStatus": "unknown",
+    "reviewStatus": "needs-analyst-review",
+    "note": "Rules-only classification. Confirm the event date from the article body before promoting; the reportedAt value is the publication time, not the event time."
+  },
+  {
+    "id": "PEND-dbfecd57dd",
+    "title": "GTA 6 PC Port Purge Intensifies as Take-Two Forces 7,900 GitHub Repositories Offline",
+    "reportedAt": "2026-12-02T14:15:55.000Z",
+    "category": "microsoft",
+    "sourceUrls": [
+      "https://news.google.com/rss/articles/CBMisgFBVV95cUxQaEMzN0kzSV9tUEVlZ3ZEV2JJWHBJRmtVWVJBMWVCTFY0OGJsd05HYnM2dmJlSThqYXpvRDVPSHRQajhzblhiTmxkZWlwWDdmM2UxQUVZeVZPOEFhNnp3Q2ZpRjllVGZlU2dORkI0VXRvNVotQzF5RGZ3ODladVM4TEMzcGJfOWVmYVhpX0RQOG1CenpraVJubllKZ2FLLTJ6MkdZX2h2c1cxSEtTNW5JcmZR?oc=5"
+    ],
+    "suggestedStatus": "unknown",
+    "reviewStatus": "needs-analyst-review",
+    "note": "Rules-only classification. Confirm the event date from the article body before promoting; the reportedAt value is the publication time, not the event time."
+  },
+  {
+    "id": "PEND-fe0acf2d09",
+    "title": "GTA 6 Map: Key West Missing, 0 Rockstar Confirmations",
+    "reportedAt": "2026-12-03T02:05:38.000Z",
+    "category": "leak",
+    "sourceUrls": [
+      "https://news.google.com/rss/articles/CBMimgFBVV95cUxOQ2RwLTMyUDVJWWQxdjNHYmtUQ1puY3VPWVZ0QnRtLUVwN1FtMTlxLU9DeWJ4RWZ4eFVFazU3b0FYZzh5WlN0czN4MVdJRWxON05qX1dDcVBPTHBJd1BleW04LVdzcm5pSjNFbS1mTV9TNGZHaXdfeko3TkRxT1pFYWpsRDUwUkNuREFXNjFfUGVuVXZ6dHd5OWNn?oc=5"
+    ],
+    "suggestedStatus": "unknown",
+    "reviewStatus": "needs-analyst-review",
+    "note": "Rules-only classification. Confirm the event date from the article body before promoting; the reportedAt value is the publication time, not the event time."
+  },
+  {
+    "id": "PEND-61197e0dd0",
+    "title": "GTA 6 Online Leak Points to Civilian Jobs, Live-In RVs, Safehouse Raids, and a Level 250 Cap",
+    "reportedAt": "2026-12-02T11:31:38.000Z",
+    "category": "leak",
+    "sourceUrls": [
+      "https://news.google.com/rss/articles/CBMic0FVX3lxTE1qaU0tNlVaVGFVWllaUThQUmJwMkJOQ2Zxb0o4T1BZX0dUWVBSRmY4RTVOSlVrT2hGNDktbWNDTUZlWWZDTThZX1E4cnRvN0JiT2YxaWQ0RFNEVWZmWmVDZXcyUFVIQjV4S2hJQWU0VWE2SnM?oc=5"
+    ],
+    "suggestedStatus": "unknown",
+    "reviewStatus": "needs-analyst-review",
+    "note": "Rules-only classification. Confirm the event date from the article body before promoting; the reportedAt value is the publication time, not the event time."
+  },
+  {
+    "id": "PEND-3108305396",
+    "title": "Rockstar Reportedly Shelled Out Tens of Millions for GTA 6's Music, According to Leaked Licensing Details",
+    "reportedAt": "2026-12-02T21:16:09.000Z",
+    "category": "leak",
+    "sourceUrls": [
+      "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOVEpBZ3lLemZwRlFDN09BaHBvUmJMR0VlZWpxSGhYOFJIbXhoOTlmZEdtNmlKWmVkbmhoUFhxUnFyZndMNFBIbGF2VTRnMS16RGtzZVBlaFNUR0ZNSjg3amRDNXQyYzQ0cXhTZk1ZNGMwelo1RGM3YklONTVaTk9sQlEyNVBZQ29ZbjdCZ0R1RF83NFRoTDlKTmNsbUNDWk1acnR5Q1lpWWVtcVJaN3NJeTFEakhmd0E4bGNldWlWMHJ1R055Ni0xMzl6ZXk3SzBMaEpmSnJrUUk1WV80?oc=5"
+    ],
+    "suggestedStatus": "unknown",
+    "reviewStatus": "needs-analyst-review",
+    "note": "Rules-only classification. Confirm the event date from the article body before promoting; the reportedAt value is the publication time, not the event time."
+  },
+  {
+    "id": "PEND-bc185b8948",
+    "title": "GTA 6 Online Leak Reveals New Jobs and Lifestyle Features",
+    "reportedAt": "2026-12-02T10:57:03.000Z",
+    "category": "leak",
+    "sourceUrls": [
+      "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB3XzhxbG9FU29rZEg0X2Rub3MyNFU5YVpKQU1yZTB1Z2FqMkVWd2FDY1hUTDl2dDY3dFVsSFNfemZLRlBRR1NzSEcyV1FnRUw0RnYyaDJWM25jTnE5clZxMXFWaXVfUQ?oc=5"
+    ],
+    "suggestedStatus": "unknown",
+    "reviewStatus": "needs-analyst-review",
+    "note": "Rules-only classification. Confirm the event date from the article body before promoting; the reportedAt value is the publication time, not the event time."
+  },
+  {
+    "id": "PEND-f5faa3f364",
+    "title": "GTA 6 Online Leak Reveals Dating, Pets and Raidable Safe Houses",
+    "reportedAt": "2026-12-02T11:15:33.000Z",
+    "category": "leak",
+    "sourceUrls": [
+      "https://news.google.com/rss/articles/CBMic0FVX3lxTFB0aDZWcm04MERpQ21jc0lLSVAwbjQ3NzdWemRLUVNzdzQ2NDhtd0xCMjV6eElwTldkb2loa1Uta2tjNWFKa3o3bF9mdFp3ZlpENVpLSUpBOU8tTlVHMzVyTHVxS3VEN19xQWJ0QXhVM2lmYkk?oc=5"
+    ],
+    "suggestedStatus": "unknown",
+    "reviewStatus": "needs-analyst-review",
+    "note": "Rules-only classification. Confirm the event date from the article body before promoting; the reportedAt value is the publication time, not the event time."
+  },
+  {
+    "id": "PEND-174b9757c0",
+    "title": "GTA 6 Leaks Raise New Questions for Rockstar and PlayStation",
+    "reportedAt": "2026-11-29T17:09:29.000Z",
+    "category": "leak",
+    "sourceUrls": [
+      "https://news.google.com/rss/articles/CBMibEFVX3lxTE1OX29FcThraEVoQWU3MGV1RlNDOERIVGFGaEdNUDdFT0ZTeDdrblY2eDNkQ3BCT3Y2VTdxOUtaMVI1QWpRUVIwZXA5WE80bFZLckVXM2gtRXEteHdvVFB0VllacFlaV0ZpQjMwOA?oc=5"
+    ],
+    "suggestedStatus": "unknown",
+    "reviewStatus": "needs-analyst-review",
+    "note": "Rules-only classification. Confirm the event date from the article body before promoting; the reportedAt value is the publication time, not the event time."
+  },
+  {
+    "id": "PEND-217ae5fa8f",
+    "title": "GTA 6 latest update might’ve leaked official PC release for 2027",
+    "reportedAt": "2026-12-01T12:39:34.000Z",
+    "category": "leak",
+    "sourceUrls": [
+      "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPQnFqVUs1WU5OWmJOWl83WGZQQjlOZGlSb09ZYTI2TWhHUmhEVVIzbXRmODB1d1NISkU4NmQzSWdSM0ZKT3NrR3BmR1piSExDOTNmR0hOZE9TSm5ZNGVZa1ZUYll2LTBnMy1jeXYzYU05SDdDcFZJWmwxREROMFZQSlNHeERCYTJZamhrQ3pSNldGSEctSkNlRkE3eFJRcmhtVGx5QkxVOWUwdw?oc=5"
+    ],
+    "suggestedStatus": "unknown",
+    "reviewStatus": "needs-analyst-review",
+    "note": "Rules-only classification. Confirm the event date from the article body before promoting; the reportedAt value is the publication time, not the event time."
+  },
+  {
+    "id": "PEND-23e6126230",
+    "title": "GTA 6 Online Leak Claims Level 250 Cap, Pets And A Hunt 1v1 Mode",
+    "reportedAt": "2026-12-02T04:23:08.000Z",
+    "category": "leak",
+    "sourceUrls": [
+      "https://news.google.com/rss/articles/CBMiU0FVX3lxTE52UGRId1EtXzJUWl9OTTg0WXBZTjVJQ1dfZWZaM2NOSy1sd3BQcVNaejNuNENUV2JZMTFNR3ExSmNtU01yRmpKY3FaTWZiQWtjU0sw?oc=5"
+    ],
+    "suggestedStatus": "unknown",
+    "reviewStatus": "needs-analyst-review",
+    "note": "Rules-only classification. Confirm the event date from the article body before promoting; the reportedAt value is the publication time, not the event time."
+  },
+  {
+    "id": "PEND-0872a2a1b4",
+    "title": "GTA 6 hasn’t even been out 2 weeks and we already have faceless ‘leaks’ about its Online mode",
+    "reportedAt": "2026-12-02T19:01:00.000Z",
+    "category": "leak",
+    "sourceUrls": [
+      "https://news.google.com/rss/articles/CBMieEFVX3lxTFA5UldRbldvZDExQnJXc3hoMHc5a01seF9CU2RkQmpVODVTRUpqWEpOUzZ3UEdFOGExM0cwMGg1WFo5bTB3V2l0Q0NYbmY1SHhiY0d4a2tSX184SUhjM1dUUWxuSW9YQ2p4Yi1iZ1N4NklxRmtxWUgzdQ?oc=5"
+    ],
+    "suggestedStatus": "unknown",
+    "reviewStatus": "needs-analyst-review",
+    "note": "Rules-only classification. Confirm the event date from the article body before promoting; the reportedAt value is the publication time, not the event time."
+  },
+  {
+    "id": "PEND-0bc7cd4305",
+    "title": "GTA 6 Online: Leak Revealed First Possible Details",
+    "reportedAt": "2026-12-02T08:29:36.000Z",
+    "category": "leak",
+    "sourceUrls": [
+      "https://news.google.com/rss/articles/CBMimAFBVV95cUxQbGpGMzZlam9iWGs0TG5pRFJNZU9nOVhyNjdDSHlSVXRkbTY5LTZOTkhfMkNpX3pBcjRPc2dJSktSRzN4N3RfMnkxaDB2TFpXUmlDdzFtNE42NmV4T2Q1Tl9NdHluTjBHd2d0cDJtZjJCYzVlam1lanRiUC1ORWxQS0Y1YUhLU2ZVbTdhRXQtdzA4alhpZWFrRw?oc=5"
+    ],
+    "suggestedStatus": "unknown",
+    "reviewStatus": "needs-analyst-review",
+    "note": "Rules-only classification. Confirm the event date from the article body before promoting; the reportedAt value is the publication time, not the event time."
+  },
+  {
+    "id": "PEND-005e65c428",
+    "title": "How to Find Jason and Lucia from 2022's Leak in GTA 6",
+    "reportedAt": "2026-12-01T13:07:34.000Z",
+    "category": "leak",
+    "sourceUrls": [
+      "https://news.google.com/rss/articles/CBMimwFBVV95cUxNOXQwTnlOQjBVcXg3LUtWeGRfNjU5WXVQVWdoZVh2bHAzZnpnQ2Vfa0l5b1pzY2xxSnFJTXZuU0k4ZXh0c21iR2tYZFZWUmk4aWcwVjRLU1dfT1BQeVg5azNRemtfMS1kV3ZEbk9pd01pWlEtTmhBOWhvaXNFRkhaaE1qSjE4cHVsV09HT0I2VV9LanhNT2g2bmh3VQ?oc=5"
+    ],
+    "suggestedStatus": "unknown",
+    "reviewStatus": "needs-analyst-review",
+    "note": "Rules-only classification. Confirm the event date from the article body before promoting; the reportedAt value is the publication time, not the event time."
+  },
+  {
+    "id": "PEND-186bcba9b4",
+    "title": "GTA 6 PC release leaks: Here is when gamers might get to download GTA 5 successor",
+    "reportedAt": "2026-12-02T13:12:00.000Z",
+    "category": "leak",
+    "sourceUrls": [
+      "https://news.google.com/rss/articles/CBMiugFBVV95cUxQc0FHanZhbzlGNmY1b2dZNEVmemt6dFlXcXkyZFd6REszVVJiRDFWYUFYNnJjR3FVQVJBWmRNS25mcElRdVRYS084YmIzcWVoRkN3UEdpdHA5UVdDXzNVM1Mwdk84WEpYYWtuZHEtWlZHdHkwTGJOM0luRVVoTnkyakZocGJFM2d3WWU0djhyV2UtZ3dvTFFTOEltby1QOEV2dGVMWnlCSklCREp6ZXRIb081M2E2c09JWnfSAcABQVVfeXFMT0VhU2xPcHVXVU9oZDFUdjZ3eVpKMFpxRWJYX0lLQUYxQ1R4ZVpYRUNSeXBneEdMZGJFZG5LRDhobW9rREYzYkprS3hLb19iR3F6V3F2YnVFS05ZTjJIQm04elZHelR3N055WTNTWG5hZ0kyVENYV1QxOEFJSTdBb0RfVm9tam8zTEZLX3ItaUtiMTJ5ZkZFOVc0VjU5dXVTcExEMEZlZVFpUTlPR2VzS1Vtb0p2LUJYYnRoeDNDdUJG?oc=5"
+    ],
+    "suggestedStatus": "unknown",
+    "reviewStatus": "needs-analyst-review",
+    "note": "Rules-only classification. Confirm the event date from the article body before promoting; the reportedAt value is the publication time, not the event time."
+  },
+  {
+    "id": "PEND-eeba9fa251",
+    "title": "GTA 6 Online Leak Points to Civilian Jobs, Pets and Customizable RVs",
+    "reportedAt": "2026-12-02T12:48:31.000Z",
+    "category": "leak",
+    "sourceUrls": [
+      "https://news.google.com/rss/articles/CBMihwFBVV95cUxOR3pNSFFXRDNwZlQtbEQwbnRTQkVMblplN3VPWWg5Sk1yUHJ2VG5zcWowd3p4eUZuMmEyNWx2ZHVYc2xweGFPaWdRTWVQV3JLNGV4eV81aFVoSWNlUjVvRF9QbVptVjFXaFRoNHdQTDYxS1Vqa2o5VGZDbkQxakUzenc5VEhfUlU?oc=5"
+    ],
+    "suggestedStatus": "unknown",
+    "reviewStatus": "needs-analyst-review",
+    "note": "Rules-only classification. Confirm the event date from the article body before promoting; the reportedAt value is the publication time, not the event time."
+  },
+  {
+    "id": "PEND-2163bb5bfe",
+    "title": "Cyberleek Claims Modders Could Get GTA 6 Running on PC Within a Week After Xbox Build Leak",
+    "reportedAt": "2026-11-23T08:00:00.000Z",
+    "category": "leak",
+    "sourceUrls": [
+      "https://news.google.com/rss/articles/CBMiogFBVV95cUxQa21tN0R0QmZlS3Jkd3QzU05TZGNrdkxPUjducXQtU0M2OTBfeDEtcEFab3JrRjFNU3h0LW02Zi12U3h6UW43dHd6Y0duRXVEbk9PQkZjSkt3SXFfTGwwWmswQVZoZnNDelhoS3NyR2xxcnZzbEZ6aHhydzEwYlJuOXBVaml3b1BBby05eUNkWGFMbFExaVUyNmhZU1hsYUd0UkE?oc=5"
+    ],
+    "suggestedStatus": "unknown",
+    "reviewStatus": "needs-analyst-review",
+    "note": "Rules-only classification. Confirm the event date from the article body before promoting; the reportedAt value is the publication time, not the event time."
+  },
+  {
+    "id": "PEND-9f5ff28cb0",
+    "title": "GTA 6's Music Licensing Costs Have Reportedly Leaked, Rockstar Estimated to Have Spent as Much as $16 Million On Songs",
+    "reportedAt": "2026-12-02T13:16:00.000Z",
+    "category": "leak",
+    "sourceUrls": [
+      "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b110e1e5a2c476d9424064dfa2c53da&url=https%3a%2f%2fin.ign.com%2fgrand-theft-auto-vi%2f278394%2fgta-6s-music-licensing-costs-have-reportedly-leaked-rockstar-estimated-to-have-spent-as-much-as-16-m&c=7082752612494575526&mkt=en-us"
+    ],
+    "suggestedStatus": "unknown",
+    "reviewStatus": "needs-analyst-review",
+    "note": "Rules-only classification. Confirm the event date from the article body before promoting; the reportedAt value is the publication time, not the event time."
+  },
+  {
+    "id": "PEND-b7c06b6122",
+    "title": "GTA 6 story DLC leak? #GTA6 #GTA6DLC #GTA #Gaming",
+    "reportedAt": "2026-12-02T20:44:33.000Z",
+    "category": "leak",
+    "sourceUrls": [
+      "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b110e1e5a2c476d9424064dfa2c53da&url=https%3a%2f%2fwww.msn.com%2fen-us%2fgaming%2fpc-games%2fgta-6-story-dlc-leak-gta6-gta6dlc-gta-gaming%2fvi-AA2iLams&c=16000112797624673690&mkt=en-us"
+    ],
+    "suggestedStatus": "unknown",
+    "reviewStatus": "needs-analyst-review",
+    "note": "Rules-only classification. Confirm the event date from the article body before promoting; the reportedAt value is the publication time, not the event time."
   }
 ]
