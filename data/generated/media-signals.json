@@ -7566,5 +7566,29 @@
     "domains": [
       "bing.com"
     ]
+  },
+  {
+    "date": "2026-12-04",
+    "feed": "google-news:GTA VI leak",
+    "count": 8,
+    "domains": [
+      "news.google.com"
+    ]
+  },
+  {
+    "date": "2026-12-04",
+    "feed": "google-news:GTA 6 leak",
+    "count": 9,
+    "domains": [
+      "news.google.com"
+    ]
+  },
+  {
+    "date": "2026-12-04",
+    "feed": "bing-news:GTA 6 leak",
+    "count": 2,
+    "domains": [
+      "bing.com"
+    ]
   }
 ]

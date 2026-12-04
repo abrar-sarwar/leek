@@ -18382,5 +18382,137 @@
     "suggestedStatus": "unknown",
     "reviewStatus": "needs-analyst-review",
     "note": "Rules-only classification. Confirm the event date from the article body before promoting; the reportedAt value is the publication time, not the event time."
+  },
+  {
+    "id": "PEND-4d101d60fd",
+    "title": "GTA VI’s Cut Third Protagonist Uncovered in Leaked Files",
+    "reportedAt": "2026-12-03T09:45:33.000Z",
+    "category": "leak",
+    "sourceUrls": [
+      "https://news.google.com/rss/articles/CBMiigFBVV95cUxQc3VsbHFRZll0ZFpsakdBY21fYm5XZ0xtMU01YUF2V2xjcUNqYXNHUUZJcEh1VUN2NXc2cFZUQzF2d2s0T2xiSWRtRDVfaU1PNnNrVmZJS2FibzQtTWgtcjgzYlFRa2RzTlZLdVNhRzhqeE16RDRFdHdwUy1XUThkbDd4dFNfelRta0E?oc=5"
+    ],
+    "suggestedStatus": "unknown",
+    "reviewStatus": "needs-analyst-review",
+    "note": "Rules-only classification. Confirm the event date from the article body before promoting; the reportedAt value is the publication time, not the event time."
+  },
+  {
+    "id": "PEND-4f9ed7a510",
+    "title": "GTA 6 leak reveals assets for 3rd protagonist who nearly joined Lucia and Jason",
+    "reportedAt": "2026-12-03T16:57:00.000Z",
+    "category": "leak",
+    "sourceUrls": [
+      "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOTEpiRUU1TWtpY283aEVGazNoM1FkR210Q25pMFNUS0R6b0d2b2NwZGctSzZnaVJCSi15bnlYYU1JMVg2MGlwd3V5SGFCRkpQek1SNENQUzBvYzV3cWxLWUMyNTdBdnVKbU5XRmJad0tWa01UQ3h3TXc1aVA1N3c4cVNiQjdOV1l3aktkMXlPd1pHZzFTazhESWlwc0FOXzBCblJQQWtrRElUM1NPUXVMRjlza1M0T29mUzhXdVJiREh3dw?oc=5"
+    ],
+    "suggestedStatus": "unknown",
+    "reviewStatus": "needs-analyst-review",
+    "note": "Rules-only classification. Confirm the event date from the article body before promoting; the reportedAt value is the publication time, not the event time."
+  },
+  {
+    "id": "PEND-ecef93a7d3",
+    "title": "Pirated GTA 6 PC Builds Shrink to 147 GB as Take-Two's DMCA Sweep Erases 7,900 Repos",
+    "reportedAt": "2026-12-03T02:35:00.000Z",
+    "category": "legal",
+    "sourceUrls": [
+      "https://news.google.com/rss/articles/CBMidkFVX3lxTE1WemRySmJRY2tiVkd5X0xaNWdtOWlSa0pzNWRSRlpvYXVyWmVuVUUwdDBWQWJJZVNCMGZSbXd2c3ZRYU10SFFndUlYMlBoRTBCVWViYTBZMmlwVnRPWDQwaE9zc0d5LTlaQy0wa0NsUTFmRlhtWlE?oc=5"
+    ],
+    "suggestedStatus": "unknown",
+    "reviewStatus": "needs-analyst-review",
+    "note": "Rules-only classification. Confirm the event date from the article body before promoting; the reportedAt value is the publication time, not the event time."
+  },
+  {
+    "id": "PEND-3929f953d6",
+    "title": "GTA 6 PC Confirmed? Take-Two DMCA Filing Hints at Release",
+    "reportedAt": "2026-12-03T12:38:52.000Z",
+    "category": "legal",
+    "sourceUrls": [
+      "https://news.google.com/rss/articles/CBMiogFBVV95cUxOdU1BUVY3SnN3SUY2V2wwQmRoQW1mY1N6ZFI5b2lnZDVjRGxqR3ppM0NScktac0YtbDUzZ3J3VEV2aWRvTVVUNDR1MkFZOUNMZDhBSWZyM1BVWE10enZzQ0U4LWVSRkhkR0x0UFIwVFMzcFJxX2NTWkpISGpSMFlFdHRiVnB5WmVBR0xUN0I5ZHhYVHNFQ3RlNjdnSEZCYnNsOVE?oc=5"
+    ],
+    "suggestedStatus": "unknown",
+    "reviewStatus": "needs-analyst-review",
+    "note": "Rules-only classification. Confirm the event date from the article body before promoting; the reportedAt value is the publication time, not the event time."
+  },
+  {
+    "id": "PEND-d20cbf5a70",
+    "title": "GTA 6: New Leak Teases a Cal-Focused Story DLC Packed With Conspiracy Theories",
+    "reportedAt": "2026-12-03T18:55:30.000Z",
+    "category": "leak",
+    "sourceUrls": [
+      "https://news.google.com/rss/articles/CBMicEFVX3lxTFBnSDdXY01ZY2dyaDlUaHc5ZGpxZFNBWXVjcjU1SkxuVFJTWjVPQUxuNzBLeHNPaWZNM2NoVlNTY2dDWjVKMTR3empVRjgtSXdHWEdYWEQ1UG9CVFJDbFQ4Y2lFaEFsRFZDaFlTYWJXM18?oc=5"
+    ],
+    "suggestedStatus": "unknown",
+    "reviewStatus": "needs-analyst-review",
+    "note": "Rules-only classification. Confirm the event date from the article body before promoting; the reportedAt value is the publication time, not the event time."
+  },
+  {
+    "id": "PEND-dcf31786a0",
+    "title": "GTA 6 Online: 5 Gameplay Details Revealed by Leaks",
+    "reportedAt": "2026-12-03T18:54:42.000Z",
+    "category": "leak",
+    "sourceUrls": [
+      "https://news.google.com/rss/articles/CBMie0FVX3lxTE5XNzJYclN4Rng4VENrM3lCQnlqekFlc0x0UVo4ZUEyVjZra2RGcXRLYmVydThOd0dqblU1SVRGRjBIa3JIcXdOeWdmT3E3Yi0zS2dyWENSczlxa2FWT29YY1ZaclZ2U1BFc1BoODRkd0lkZ2x4U0ZHOFRyRQ?oc=5"
+    ],
+    "suggestedStatus": "unknown",
+    "reviewStatus": "needs-analyst-review",
+    "note": "Rules-only classification. Confirm the event date from the article body before promoting; the reportedAt value is the publication time, not the event time."
+  },
+  {
+    "id": "PEND-fc0f61715b",
+    "title": "Rockstar confirms GTA 6 almost had 3 main characters as leak uncovers missing man",
+    "reportedAt": "2026-12-03T18:17:07.000Z",
+    "category": "leak",
+    "sourceUrls": [
+      "https://news.google.com/rss/articles/CBMivgFBVV95cUxNMm9oa3N4SVVpQzZ1QndYZFVlY0k1QTFqZ0dsLUlHSUh4TmpPX3FMNFFrbTNUakZRUzFmajhwUmxTdWRXQkpZVk9IRlExbDhfUEIwU1owWTdaR2lIdVFPZmxjaURIZFIxbUxhTW5UTS1kM1NFOVItc0JLVlA2bmRSS3VudkdVQ3RObE1ubFJubzhpclQwa3ZmY0Vkbm5pMkFERURsdUpzRFgzd2tBeU9NMllxUnlEWXVOLXB4Z3R3?oc=5"
+    ],
+    "suggestedStatus": "unknown",
+    "reviewStatus": "needs-analyst-review",
+    "note": "Rules-only classification. Confirm the event date from the article body before promoting; the reportedAt value is the publication time, not the event time."
+  },
+  {
+    "id": "PEND-201ad9c642",
+    "title": "Dev behind unofficial GTA 6 PC port allegedly arrested over $600,000 Claude AI exploit",
+    "reportedAt": "2026-12-03T21:52:45.000Z",
+    "category": "investigation",
+    "sourceUrls": [
+      "https://news.google.com/rss/articles/CBMivgFBVV95cUxOem1HTWJ2TWE5V0M2UnJFclV2SU1ITU4tZFVHc2xpTWw2SmtNbTlFRUtWRzREcFh2U0xRcmIySFpWeVRGZGFSXzFxbnRUMkh0NG5KTFZva2xOYk5YbHVrbjcxaDN1Rmo1NnpBZzZUZnA2Ym5Da0RQTElMT2ozZWJSMF9vdXE3Y3RwWHJONElSa0Y1dWZ2NzB6MTM1TV9PeS1CV21JZHJfekVaRUNxRDlaTzBiZ2d3Rm1wMGZrSzB3?oc=5"
+    ],
+    "suggestedStatus": "unknown",
+    "reviewStatus": "needs-analyst-review",
+    "note": "Rules-only classification. Confirm the event date from the article body before promoting; the reportedAt value is the publication time, not the event time."
+  },
+  {
+    "id": "PEND-4e9b78f2d1",
+    "title": "GTA 6 soundtrack cost revealed as 17 leaked songs were cut",
+    "reportedAt": "2026-12-03T21:56:04.000Z",
+    "category": "leak",
+    "sourceUrls": [
+      "https://news.google.com/rss/articles/CBMimwFBVV95cUxNNThiNGwxVUlpdXI4Tk11M0VrdmZjU1pxNjZ4RDNCYlotaW5vb0Y4anNKaXB4b0xTbXYwdjhrcVJHdWY1dWRTZWlMRU1MdjZrd041cHEtbzB1a05teWVfYmxvd2g1S3VpakVnN2hDbEI2NWFVSFpVUlRBOEZrak9lbFFzVUdwU3BUM2hCSG1NUm9wOVE0dWlzUEN4cw?oc=5"
+    ],
+    "suggestedStatus": "unknown",
+    "reviewStatus": "needs-analyst-review",
+    "note": "Rules-only classification. Confirm the event date from the article body before promoting; the reportedAt value is the publication time, not the event time."
+  },
+  {
+    "id": "PEND-33f43ea824",
+    "title": "GTA 6 Online Leaks Reveal Property Raids, Crossplay, Jobs, and More",
+    "reportedAt": "2026-12-04T01:35:47.000Z",
+    "category": "leak",
+    "sourceUrls": [
+      "https://news.google.com/rss/articles/CBMingFBVV95cUxNRlBUYVpSeFVybEc0UHZaTnJfRG5PU0VxNUNsck9pNUNYRWVsQ3VvSks0UEZnSkhKMVJnYW9UdmdCWXJ2R3NncS0tLWJ0LWp5SmdlOGtFTGlMdjJmMkg4VWh4ZThhOUl6WUJvbXBlQVRyMzRoZGF5MEJtQ0hsam5uYVFuZnpGVzhxeXRCNnRQU1VXbWFhY244YmxwQmVadw?oc=5"
+    ],
+    "suggestedStatus": "unknown",
+    "reviewStatus": "needs-analyst-review",
+    "note": "Rules-only classification. Confirm the event date from the article body before promoting; the reportedAt value is the publication time, not the event time."
+  },
+  {
+    "id": "PEND-8597e58eb6",
+    "title": "What Could Be Rockstar’s Next Game After GTA 6? We Might Have an Answer",
+    "reportedAt": "2026-12-03T16:00:00.000Z",
+    "category": "leak",
+    "sourceUrls": [
+      "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b126ddd59a34a8790762af4a1511528&url=https%3a%2f%2fwww.techjuice.pk%2fwhat-could-be-rockstars-next-game-after-gta-6-we-might-have-an-answer%2f&c=3812041270748919438&mkt=en-us"
+    ],
+    "suggestedStatus": "unknown",
+    "reviewStatus": "needs-analyst-review",
+    "note": "Rules-only classification. Confirm the event date from the article body before promoting; the reportedAt value is the publication time, not the event time."
   }
 ]
