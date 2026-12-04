@@ -59547,5 +59547,270 @@
       "suggestedStatus": "unknown",
       "model": "rules-only"
     }
+  },
+  {
+    "id": "DISC-b7b5b4ef6a",
+    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAwUU9fNXZDVmFpLVYtUTVhRWxCbHY3TnZuYV83WVB3TFlaTm9id0RwRTlxN2hQN0JLaVdyU3p3MlBOTVE4MDhSTWw4ZVFOQnc2X1J2WHptMHJuZUQ5ODF5UllBc3RVV05R?oc=5",
+    "title": "Take-Two Confirms GTA 6 PC Version Through DMCA Takedowns",
+    "publisher": "MP1st",
+    "publishedAt": "2026-12-04T15:33:08.000Z",
+    "discoveredAt": "2026-12-04T20:30:39.815Z",
+    "feed": "google-news",
+    "query": "GTA VI leak",
+    "suggestedTier": 7,
+    "reviewStatus": "needs-analyst-review",
+    "classification": {
+      "entities": [
+        "Take-Two Interactive"
+      ],
+      "claims": [
+        "LEEK-CLM-007",
+        "LEEK-CLM-023"
+      ],
+      "category": "legal",
+      "suggestedStatus": "unknown",
+      "model": "rules-only",
+      "matchedEventId": "LEEK-EVT-009"
+    }
+  },
+  {
+    "id": "DISC-ceecfb2a29",
+    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNVmQ1TjNxSmxSc1ljX3VfQ3NuMlU2ellOWkVPZFBDSlZybWl5d0JQM0NLcUhfOVVDcjB2eWZXSVhwSU96RV92S0tPaXZWLXFiVjl1NER6dVJNbnlyY3BQeTRfeUlUQngyRkkwUTUyelRhM1QtR0xyZk5CeTNDVmlEb0ZJQUZMaU14a2xMR1VkYUR0RXJIaU93bGR6ZzJxT1VLTmlMNGJVblRBRktXUlJMYmoyOU5CVmlwX1ktQmFn?oc=5",
+    "title": "GTA 6 fan-made PC port shuts down after founder's alleged $600,000 AI exploit",
+    "publisher": "Notebookcheck",
+    "publishedAt": "2026-12-03T12:10:00.000Z",
+    "discoveredAt": "2026-12-04T20:30:39.815Z",
+    "feed": "google-news",
+    "query": "GTA VI leak",
+    "suggestedTier": 7,
+    "reviewStatus": "needs-analyst-review",
+    "classification": {
+      "entities": [],
+      "claims": [],
+      "suggestedStatus": "unknown",
+      "model": "rules-only"
+    }
+  },
+  {
+    "id": "DISC-2ab840c486",
+    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPOFdSVy1RcUM5SFFkTzlFMVExb213TkduTlVoelgwUU9yeTZsRzN5Q1lSNUlVTWpUZHBrQnZVcXhWTE9fNkJYMjVNWEh1WDd2TXItWlRBUEcyOWM0Y3lteTRoSkRHTzh2R1hUSGE1eVFWQWhnSUhRa1ZaWDBFVTFHb19Pdm0?oc=5",
+    "title": "Where To Find Lucia’s Original ‘Leak’ Outfit in GTA 6",
+    "publisher": "Insider Gaming",
+    "publishedAt": "2026-12-04T11:02:22.000Z",
+    "discoveredAt": "2026-12-04T20:30:39.815Z",
+    "feed": "google-news",
+    "query": "GTA 6 leak",
+    "suggestedTier": 7,
+    "reviewStatus": "needs-analyst-review",
+    "classification": {
+      "entities": [],
+      "claims": [
+        "LEEK-CLM-029"
+      ],
+      "category": "leak",
+      "suggestedStatus": "unknown",
+      "model": "rules-only"
+    }
+  },
+  {
+    "id": "DISC-1a04aaee5f",
+    "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPeFRuQlFHQjcxTkZhQzJlUEIzTndVS0xNZXhOakcxZnVWY254SWlvTS1kb1BxcTZkY1NrMXg0TWVGTlRoUThWaEM3cGw0T09aZnV1b0E4V2ltNWpHU3p4QTlLQjlHR2dDZFpvODU2Z3ZqOExzZmFRUzlxa2xVdEdEckRCYVhhQkV6RnV5dHBHMmVweUliOTVfSDBNZnRhLXNuSmpmN3Y3YUxIN25ZQm4xbE1JVllmR1Y4TVlVQUgtckNkTk5QTm1PakRrbGdDZUVTUkF1ZGhHS3hHSHlIUF9mRGg1TXBFZmpJZXg4ZkRYbVdNZzhCeHfSAfsBQVVfeXFMTUVGWDNRNFZ3Vi1xUG5OWlh6ODFOQTZLOWdMampVWHM5YXd6S242U0lMd0k2NUc0QTZIUlRZNlBORU1tTlJVdXdDZHJaZHZVUUwyWm1seUx0UXZQM2M3bDdRYnlBeTZWeEFmU3NIdUZwY0JTMEl0Yi1Gel9qYjNPSnNERDNQTWd6VlZDM2Q2TzZLYWFSWUlQMDhjeDRXaENHQXhxRUxqWlYtUHdGVmhYOXgzTjRFRkViRm1NYWc2a1FnUExRaEZGWW1yejItVHFQM3lxLU5tUV9LR0xNX2pUWW9yMzVSS3lCYkRQeTBhUHpoVjl6Q1o3dW0tdlU?oc=5",
+    "title": "GTA 6 almost had three protagonists like GTA 5, new leak reveals scrapped character",
+    "publisher": "The Times of India",
+    "publishedAt": "2026-12-04T08:56:00.000Z",
+    "discoveredAt": "2026-12-04T20:30:39.815Z",
+    "feed": "google-news",
+    "query": "GTA 6 leak",
+    "suggestedTier": 7,
+    "reviewStatus": "needs-analyst-review",
+    "classification": {
+      "entities": [],
+      "claims": [],
+      "category": "leak",
+      "suggestedStatus": "unknown",
+      "model": "rules-only"
+    }
+  },
+  {
+    "id": "DISC-14bef713d7",
+    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPZTRJSWZ3MHB6bUthMTNUZWlhRGdkNmJobEd1YTA4S3p6QW40MmV2UXc1eHVSYVNnLUtmcExCT1k0dHFqZFBDeEt2NDd2Qkg4SFhZNndVS05tamg4S1hobGFvSkpQYld5R1g4eS1mbkZnejJvRmprVnZhQ1BXM0g0U2lZVEhHMGREbVBQd2F3MGVNbXlBczZLazh5NnVMZw?oc=5",
+    "title": "GTA 6 Faces Threat of Widespread Piracy After Torrent of PC Port Gains Steam",
+    "publisher": "PCMag",
+    "publishedAt": "2026-12-03T18:10:49.000Z",
+    "discoveredAt": "2026-12-04T20:30:39.815Z",
+    "feed": "google-news",
+    "query": "GTA 6 leak",
+    "suggestedTier": 7,
+    "reviewStatus": "needs-analyst-review",
+    "classification": {
+      "entities": [],
+      "claims": [],
+      "suggestedStatus": "unknown",
+      "model": "rules-only"
+    }
+  },
+  {
+    "id": "DISC-74afd0f8d3",
+    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOSjVrcE9aZlQtS1hRZXFFVlkxWlpFbGhhU1RZS19DcW1ndFVpTWpWMmdhUVRvMzZBNjNVVHphQTY4QUtXYUo3Z2dHeGNKbEZUV0FtcUFBcHlQZVNBZ19LQzFZNWl2LVNiWEdKX0RFQnNhY25xLWNCSjBtSUNrSnNfZHlGZk1OenVsVUMwYnhTNkRiSjA?oc=5",
+    "title": "AMD Zen 6 Leak Teases Major Upgrades To Ryzen Overclocking",
+    "publisher": "HotHardware",
+    "publishedAt": "2026-12-02T15:59:00.000Z",
+    "discoveredAt": "2026-12-04T20:30:39.815Z",
+    "feed": "google-news",
+    "query": "GTA 6 leak",
+    "suggestedTier": 7,
+    "reviewStatus": "needs-analyst-review",
+    "classification": {
+      "entities": [],
+      "claims": [],
+      "category": "leak",
+      "suggestedStatus": "unknown",
+      "model": "rules-only"
+    }
+  },
+  {
+    "id": "DISC-1263b2cef1",
+    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBhdjA4dC1STjdwQ1dHTVJpaGV3amxVTlVMVkE4RWxrb2RXM2VwT0lTRDloRmJCRU5jWHJpUXN6bEtMSnpITGpyZFVZMjQ3MDNMSHdjLUhPVTVaS3JrV0JaZkZWM2RUMmJ4bzVsenNnOA?oc=5",
+    "title": "GTA 6 Online Details Leak Online",
+    "publisher": "GameRant",
+    "publishedAt": "2026-12-04T15:58:07.000Z",
+    "discoveredAt": "2026-12-04T20:30:39.815Z",
+    "feed": "google-news",
+    "query": "GTA 6 leak",
+    "suggestedTier": 7,
+    "reviewStatus": "needs-analyst-review",
+    "classification": {
+      "entities": [],
+      "claims": [],
+      "category": "leak",
+      "suggestedStatus": "unknown",
+      "model": "rules-only"
+    }
+  },
+  {
+    "id": "DISC-4b7c03aaea",
+    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOMTZmb3FYV2RtUlRiMllRWXhzSVJNRS1Mc0s4LXhPdVN6N3R6RGFGNEVqQU1KS0VQVUtVQjZ2OWxPZE5id3BrMk05allOaTVuRWVvMW9ZTVRyVl81WEM0UVl0aG1tTUNQNEllQXhFRTF5VjVwQkxpdGFNdTVUQ05laHRBVHhod3MwVnNnMWNxZUkyTjhaX3JMYmNoMEtfYmlLMHMyZV9uYw?oc=5",
+    "title": "New GTA 6 Online leak reveals jobs, customizable properties, pets, and more features",
+    "publisher": "Sportskeeda",
+    "publishedAt": "2026-12-04T18:47:00.000Z",
+    "discoveredAt": "2026-12-04T20:30:39.815Z",
+    "feed": "google-news",
+    "query": "GTA 6 leak",
+    "suggestedTier": 7,
+    "reviewStatus": "needs-analyst-review",
+    "classification": {
+      "entities": [],
+      "claims": [],
+      "category": "leak",
+      "suggestedStatus": "unknown",
+      "model": "rules-only"
+    }
+  },
+  {
+    "id": "DISC-cef1a74b27",
+    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOZDNOWVFDS1I3elJGTkhEalRNOUdwX0RidU9ISjIyckExbnFiRTA5TDRqUHRheWFmZXBXUEJCQk14NWxXTlhmeUg4Vm9DTlhybjJ4WWcyV1dDV0dtb1R4Nk83cjJVT1lzNzZodHlwUEVLeDJ4akZ6X2tCbW5ySEFvTw?oc=5",
+    "title": "GTA 6 PC Project Ends As Dev Facing $600,000 In Charges After Arrest",
+    "publisher": "Tech4Gamers",
+    "publishedAt": "2026-12-03T22:23:54.000Z",
+    "discoveredAt": "2026-12-04T20:30:39.815Z",
+    "feed": "google-news",
+    "query": "GTA 6 leak",
+    "suggestedTier": 7,
+    "reviewStatus": "needs-analyst-review",
+    "classification": {
+      "entities": [],
+      "claims": [
+        "LEEK-CLM-016"
+      ],
+      "category": "investigation",
+      "suggestedStatus": "unknown",
+      "model": "rules-only"
+    }
+  },
+  {
+    "id": "DISC-19bf13aac3",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1322f616ae4782bb175c4a7a087e63&url=https%3a%2f%2fwww.msn.com%2fen-us%2fnews%2fother%2ffinal-piece-of-claimed-gta-6-leak-set-to-arrive-today-heres-what-that-means-for-pc-gamers%2far-AA2i3H31&c=1323332127163519661&mkt=en-us",
+    "title": "Final piece of claimed GTA 6 leak set to arrive today — here's what that means for PC gamers",
+    "publisher": "bing.com",
+    "publishedAt": "2026-11-23T05:07:36.000Z",
+    "discoveredAt": "2026-12-04T20:30:39.815Z",
+    "feed": "bing-news",
+    "query": "CyberLeek",
+    "suggestedTier": 7,
+    "reviewStatus": "needs-analyst-review",
+    "classification": {
+      "entities": [
+        "Rockstar Games"
+      ],
+      "claims": [],
+      "category": "misinformation",
+      "suggestedStatus": "unknown",
+      "model": "rules-only"
+    }
+  },
+  {
+    "id": "DISC-d36c20ff94",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1322f6a19942149caf99fefeb0fc40&url=https%3a%2f%2fwww.dexerto.com%2fgta%2fgta-6-pc-release-gets-a-fresh-update-as-take-two-targets-unofficial-port-3433882%2f&c=16821614217482922632&mkt=en-us",
+    "title": "GTA 6 PC release gets a fresh update as Take-Two targets unofficial port",
+    "publisher": "bing.com",
+    "publishedAt": "2026-12-03T18:49:00.000Z",
+    "discoveredAt": "2026-12-04T20:30:39.815Z",
+    "feed": "bing-news",
+    "query": "GTA VI leak",
+    "suggestedTier": 7,
+    "reviewStatus": "needs-analyst-review",
+    "classification": {
+      "entities": [
+        "Take-Two Interactive",
+        "Microsoft / GitHub"
+      ],
+      "claims": [],
+      "category": "microsoft",
+      "suggestedStatus": "unknown",
+      "model": "rules-only"
+    }
+  },
+  {
+    "id": "DISC-b264d041f1",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1322f6a19942149caf99fefeb0fc40&url=https%3a%2f%2fwww.cnet.com%2ftech%2fgaming%2fgrand-theft-auto-6-pc-version-piracy%2f&c=13218067468055337278&mkt=en-us",
+    "title": "Grand Theft Auto 6 Piracy Surges as Unofficial PC Version Spreads",
+    "publisher": "bing.com",
+    "publishedAt": "2026-12-03T15:01:00.000Z",
+    "discoveredAt": "2026-12-04T20:30:39.815Z",
+    "feed": "bing-news",
+    "query": "GTA VI leak",
+    "suggestedTier": 7,
+    "reviewStatus": "needs-analyst-review",
+    "classification": {
+      "entities": [
+        "Rockstar Games"
+      ],
+      "claims": [
+        "LEEK-CLM-007"
+      ],
+      "suggestedStatus": "unknown",
+      "model": "rules-only"
+    }
+  },
+  {
+    "id": "DISC-0b74830a2a",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1322f7c4be4bee80ec89066c600405&url=https%3a%2f%2fwww.pcmag.com%2fnews%2fgta-6-pc-release-confirmed-in-copyright-complaint-against-unofficial-ports&c=14596107413703498084&mkt=en-us",
+    "title": "GTA 6 PC Release Confirmed in Copyright Complaint Against Unofficial Ports",
+    "publisher": "bing.com",
+    "publishedAt": "2026-12-04T09:00:00.000Z",
+    "discoveredAt": "2026-12-04T20:30:39.815Z",
+    "feed": "bing-news",
+    "query": "GTA 6 leak",
+    "suggestedTier": 6,
+    "reviewStatus": "needs-analyst-review",
+    "classification": {
+      "entities": [
+        "Take-Two Interactive"
+      ],
+      "claims": [],
+      "category": "leak",
+      "suggestedStatus": "unknown",
+      "model": "rules-only"
+    }
   }
 ]
