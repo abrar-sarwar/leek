@@ -18622,5 +18622,41 @@
     "suggestedStatus": "unknown",
     "reviewStatus": "needs-analyst-review",
     "note": "Rules-only classification. Confirm the event date from the article body before promoting; the reportedAt value is the publication time, not the event time."
+  },
+  {
+    "id": "PEND-22d13f842e",
+    "title": "These ‘GTA 6 Online’ Leaks Can’t Be Trusted But Do Raise A Key Question",
+    "reportedAt": "2026-12-05T13:48:19.000Z",
+    "category": "leak",
+    "sourceUrls": [
+      "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQQ0VIaWt3VHIwdFpNTHJQRFA3REsxUTUyR3YwdWtKQ2JNdjE0QjZjX0ROSV9hZnBMWFQxd3hzREYtZjhEMTBBUFNSZ29IbzVMTnNlY1ktZXVHTzN2Uk5sU1pPQXRoT0RFRkNFeHFndzlOVFE2Y1J1anRyS0lQMC1sMHhfT0RvYTJjdlpNdDJZeGVid2E3dHNBUl9KekFJdUJiOS1UUDJtUzM0a2Nhc2I4NEIwakdKbzJZT1Vj?oc=5"
+    ],
+    "suggestedStatus": "unknown",
+    "reviewStatus": "needs-analyst-review",
+    "note": "Rules-only classification. Confirm the event date from the article body before promoting; the reportedAt value is the publication time, not the event time."
+  },
+  {
+    "id": "PEND-1b6b71d966",
+    "title": "GTA 6 nears $5 billion inside its first two weeks, Sensor Tower estimates",
+    "reportedAt": "2026-12-05T11:45:12.000Z",
+    "category": "take-two",
+    "sourceUrls": [
+      "https://news.google.com/rss/articles/CBMilgFBVV95cUxPaC1xVDNmUS1QZ1U0Vlp0RGhZWnFIS08tQnVqaEVOWjdXbnRnMUlweDRkdFA0Q2Fad1R4S2YtNlk3OE1QeU1SQ19WcXJmdVdtQTNVZ3V6QkliR3RZcktwY21qN1lRUmtsbjYxMGhOVWNEVnFzY3NCYVZ1dTFJWXdxdjJNMi01cGJCMkZITHNSRWkxN1B1a3c?oc=5"
+    ],
+    "suggestedStatus": "unknown",
+    "reviewStatus": "needs-analyst-review",
+    "note": "Rules-only classification. Confirm the event date from the article body before promoting; the reportedAt value is the publication time, not the event time."
+  },
+  {
+    "id": "PEND-e0ab7487d3",
+    "title": "GTA 6 Online Leak Points to $39.99 Standalone Price & the Return of Heists",
+    "reportedAt": "2026-12-05T00:23:00.000Z",
+    "category": "leak",
+    "sourceUrls": [
+      "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b146e4ba9d44183a8deebb2366be81e&url=https%3a%2f%2fwww.techjuice.pk%2fgta-6-online-leak-points-to-39-99-standalone-price-the-return-of-heists%2f&c=8685198293479927839&mkt=en-us"
+    ],
+    "suggestedStatus": "unknown",
+    "reviewStatus": "needs-analyst-review",
+    "note": "Rules-only classification. Confirm the event date from the article body before promoting; the reportedAt value is the publication time, not the event time."
   }
 ]
