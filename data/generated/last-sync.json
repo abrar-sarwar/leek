@@ -1,10 +1,10 @@
 {
-  "ranAt": "2026-12-04T20:30:39.815Z",
+  "ranAt": "2026-12-05T06:45:58.076Z",
   "feeds": [
     {
       "name": "google-news:CyberLeek",
       "ok": true,
-      "items": 75
+      "items": 100
     },
     {
       "name": "google-news:Cyberleek",
@@ -24,12 +24,12 @@
     {
       "name": "google-news:Take-Two CyberLeek",
       "ok": true,
-      "items": 62
+      "items": 100
     },
     {
       "name": "google-news:Rockstar CyberLeek",
       "ok": true,
-      "items": 64
+      "items": 100
     },
     {
       "name": "google-news:CyberLeek Microsoft",
@@ -39,7 +39,7 @@
     {
       "name": "google-news:CyberLeek Discord",
       "ok": true,
-      "items": 65
+      "items": 67
     },
     {
       "name": "google-news:CyberLeek subpoena",
@@ -54,12 +54,12 @@
     {
       "name": "google-news:CyberLeek arrest",
       "ok": true,
-      "items": 49
+      "items": 48
     },
     {
       "name": "google-news:CyberLeek $CYBERLEEK",
       "ok": true,
-      "items": 10
+      "items": 24
     },
     {
       "name": "bing-news:CyberLeek",
@@ -94,8 +94,8 @@
       "error": "HTTP 401"
     }
   ],
-  "discovered": 2857,
-  "newSinceLastRun": 13,
-  "pending": 1551,
+  "discovered": 2859,
+  "newSinceLastRun": 2,
+  "pending": 1552,
   "analysisMode": "rules-only"
 }

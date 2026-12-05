@@ -18610,5 +18610,17 @@
     "suggestedStatus": "unknown",
     "reviewStatus": "needs-analyst-review",
     "note": "Rules-only classification. Confirm the event date from the article body before promoting; the reportedAt value is the publication time, not the event time."
+  },
+  {
+    "id": "PEND-c84946b679",
+    "title": "GTA 6 Online release date hint appears on map with poster for unfinished building",
+    "reportedAt": "2026-12-04T17:24:00.000Z",
+    "category": "leak",
+    "sourceUrls": [
+      "https://news.google.com/rss/articles/CBMixAFBVV95cUxOMDdFaGZqM2M4MVRnbW1Ub0tmT2lfZ21TZDVPV0hkMWEwNmpydS04VVFjaG92RTJwTXdlOGswREJUSldQbU1wUWxGYWEzMzVyUWdlWHJXRWxvZHdsMUlqV1g2TVc1V20xbDNxRzlFZmNfTVhhdkRKdHVCVnhuMEVtT2V4aHcyZ0d0QUhSS1o2eVRaNmxiaTdFNmRBRlVIMFZZT2lxQU9HYXQyalFGOGdHQXB2MGFKSVJHelZuUDh1ZDFJakNY?oc=5"
+    ],
+    "suggestedStatus": "unknown",
+    "reviewStatus": "needs-analyst-review",
+    "note": "Rules-only classification. Confirm the event date from the article body before promoting; the reportedAt value is the publication time, not the event time."
   }
 ]

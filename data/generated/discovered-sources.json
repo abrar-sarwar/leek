@@ -59812,5 +59812,44 @@
       "suggestedStatus": "unknown",
       "model": "rules-only"
     }
+  },
+  {
+    "id": "DISC-c84946b679",
+    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOMDdFaGZqM2M4MVRnbW1Ub0tmT2lfZ21TZDVPV0hkMWEwNmpydS04VVFjaG92RTJwTXdlOGswREJUSldQbU1wUWxGYWEzMzVyUWdlWHJXRWxvZHdsMUlqV1g2TVc1V20xbDNxRzlFZmNfTVhhdkRKdHVCVnhuMEVtT2V4aHcyZ0d0QUhSS1o2eVRaNmxiaTdFNmRBRlVIMFZZT2lxQU9HYXQyalFGOGdHQXB2MGFKSVJHelZuUDh1ZDFJakNY?oc=5",
+    "title": "GTA 6 Online release date hint appears on map with poster for unfinished building",
+    "publisher": "Notebookcheck",
+    "publishedAt": "2026-12-04T17:24:00.000Z",
+    "discoveredAt": "2026-12-05T06:45:58.076Z",
+    "feed": "google-news",
+    "query": "GTA VI leak",
+    "suggestedTier": 7,
+    "reviewStatus": "needs-analyst-review",
+    "classification": {
+      "entities": [],
+      "claims": [],
+      "category": "leak",
+      "suggestedStatus": "unknown",
+      "model": "rules-only"
+    }
+  },
+  {
+    "id": "DISC-f49f6b473c",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b13b32a5619471bbb7023a2805097ee&url=https%3a%2f%2fwww.msn.com%2fen-us%2fentertainment%2fmusic%2fgta-6-s-radio-cost-up-to-16-million-in-song-licenses-report-says%2far-AA2iTL83&c=13922147956130868575&mkt=en-us",
+    "title": "GTA 6's radio cost up to $16 million in song licenses, report says",
+    "publisher": "bing.com",
+    "publishedAt": "2026-12-04T22:07:28.000Z",
+    "discoveredAt": "2026-12-05T06:45:58.076Z",
+    "feed": "bing-news",
+    "query": "GTA VI leak",
+    "suggestedTier": 7,
+    "reviewStatus": "needs-analyst-review",
+    "classification": {
+      "entities": [
+        "Rockstar Games"
+      ],
+      "claims": [],
+      "suggestedStatus": "unknown",
+      "model": "rules-only"
+    }
   }
 ]
