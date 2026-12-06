@@ -18718,5 +18718,29 @@
     "suggestedStatus": "unknown",
     "reviewStatus": "needs-analyst-review",
     "note": "Rules-only classification. Confirm the event date from the article body before promoting; the reportedAt value is the publication time, not the event time."
+  },
+  {
+    "id": "PEND-8c1d707a4a",
+    "title": "GTA 6 Online leak claims Rockstar will sell multiplayer separately for $40 from day one",
+    "reportedAt": "2026-12-06T07:08:06.000Z",
+    "category": "leak",
+    "sourceUrls": [
+      "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOa0tkM043MmZIZzUzNGduQmxTdnZBclo0UHMzV0VYa0pmeVRpSTl5WkM1NU1JcnhFVk5HMlgtdHVfVk9FeGlvVnlYUG9PcUtnazRPbzRrbjNGR2lxWTc0aWcxZXU5MnJZd0JiQUFrLWxORGNmdll0TzdwWGpwNzRiT2dxY05XODZiZ3pVcllrT3RCODB1OVl6Y3dKeTdkLVl5allnNl93NXBRdzl3cW9wVmZ0TVR1Z2tURVJjdlphLUltMnZXNEw0dmhlTHAxbWpvVktYTE5FVE11UQ?oc=5"
+    ],
+    "suggestedStatus": "unknown",
+    "reviewStatus": "needs-analyst-review",
+    "note": "Rules-only classification. Confirm the event date from the article body before promoting; the reportedAt value is the publication time, not the event time."
+  },
+  {
+    "id": "PEND-faa5546353",
+    "title": "Nearly 200GB GTA 5 file leak includes early GTA 6 map assets",
+    "reportedAt": "2026-12-06T07:49:22.000Z",
+    "category": "leak",
+    "sourceUrls": [
+      "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b15bfb7858844b8995b117fa9811fd8&url=https%3a%2f%2fwww.msn.com%2fen-us%2fnews%2fother%2fnearly-200gb-gta-5-file-leak-includes-early-gta-6-map-assets%2fvi-AA2cA8Go&c=9840074229296831417&mkt=en-us"
+    ],
+    "suggestedStatus": "unknown",
+    "reviewStatus": "needs-analyst-review",
+    "note": "Rules-only classification. Confirm the event date from the article body before promoting; the reportedAt value is the publication time, not the event time."
   }
 ]

@@ -60288,5 +60288,141 @@
       "model": "rules-only",
       "matchedEventId": "LEEK-EVT-010"
     }
+  },
+  {
+    "id": "DISC-8c1d707a4a",
+    "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOa0tkM043MmZIZzUzNGduQmxTdnZBclo0UHMzV0VYa0pmeVRpSTl5WkM1NU1JcnhFVk5HMlgtdHVfVk9FeGlvVnlYUG9PcUtnazRPbzRrbjNGR2lxWTc0aWcxZXU5MnJZd0JiQUFrLWxORGNmdll0TzdwWGpwNzRiT2dxY05XODZiZ3pVcllrT3RCODB1OVl6Y3dKeTdkLVl5allnNl93NXBRdzl3cW9wVmZ0TVR1Z2tURVJjdlphLUltMnZXNEw0dmhlTHAxbWpvVktYTE5FVE11UQ?oc=5",
+    "title": "GTA 6 Online leak claims Rockstar will sell multiplayer separately for $40 from day one",
+    "publisher": "TweakTown",
+    "publishedAt": "2026-12-06T07:08:06.000Z",
+    "discoveredAt": "2026-12-06T20:04:02.607Z",
+    "feed": "google-news",
+    "query": "GTA VI leak",
+    "suggestedTier": 7,
+    "reviewStatus": "needs-analyst-review",
+    "classification": {
+      "entities": [
+        "Rockstar Games"
+      ],
+      "claims": [],
+      "category": "leak",
+      "suggestedStatus": "unknown",
+      "model": "rules-only"
+    }
+  },
+  {
+    "id": "DISC-ecaf8a77d2",
+    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPSUkwa181b0tOTHp1Mlg3QkJMRUpXcWR5Q3lOenFnbUlrbjFfUDlTQlRpTXZYa2Y5bV9tYUxNTWs4ZWdlT2hJNXNiN2JsT2pxVlRHYzlrUktUaUxid3ZHYllSb2RpRzIwaHhNajJlRUgtdWVQaHIxZzBfNHB2N1k2ZHQzVHozb0NqYi00ZlBsd29vbWlPRjJlUVBR?oc=5",
+    "title": "GTA 6 PC Release Confirmed in Take-Two Complaint",
+    "publisher": "shattered.io",
+    "publishedAt": "2026-12-06T06:49:08.000Z",
+    "discoveredAt": "2026-12-06T20:04:02.607Z",
+    "feed": "google-news",
+    "query": "GTA VI leak",
+    "suggestedTier": 7,
+    "reviewStatus": "needs-analyst-review",
+    "classification": {
+      "entities": [
+        "Take-Two Interactive"
+      ],
+      "claims": [],
+      "suggestedStatus": "unknown",
+      "model": "rules-only"
+    }
+  },
+  {
+    "id": "DISC-4650befe58",
+    "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxOdWJETVZKNXBnMm40Mk9WLU5ONURMLW1Ia09kWlJzXzN0Y3MtVnpaUHduSTNYdHZ5NnNPcGZ2cHRsZEMwRHpBblQ4RnBYSHFGaVVfb1ZPMW5uMVVreTNsajc3eS1GYXd3STg0dlJhdFBtam84T2FVYVJjZTNjQWN4MmphOG5PWnlyU2JnLVVhMG05UDc4czctX0U3NXViU1NfZXJ5Q1llQjRuRndvUXkyWFNFaHNvQTFkZ1Nhc3BGd0JvOHNaR3U3bkFRUzJQZkdjMklQaWRIYmYtWVJaUUhCQm1RU0pzSTRhSkFCVUxSRVIzd0k0QlU5WkcxRlVQcWhMNFA0OHloQjh3aUVhTFBDSW1wSElBSDVZRHFzSkRsU3RJN2ZVWXfSAboCQVVfeXFMUGNhajliZExpOTN2ZUlfT3JWU1RSaXFFcUJSUzN0YTlUUUFEZ0RzcDZScWNsVmRJR29iUi1VYzJBMXJZV0tnWGRub2pFX3dOWUs0azNpTTdPUnNmOWpLRDFQNl9VT2oxM0lxYnBzZnJrdmpIS3pFRUFkM3U1VVA4WHFtbndGamI5OVhmXzRrUXluWTJJbURrVWtDUzVVV2lIUlhmWG5wODN4WXpjanh0aWFvTVRCWU5UMnNRXzRCdHVzOFZLVXctTHNwcVpqWVFiUGx1UzR1SDZRSDkwcjlGaUJXQkF3SndveVJoVWpySUxEZlhhLU83MnljT0R0a3lLVjRDWkNyMXI5djFNeW96MXYzZDN0VFBubi1UeEJMR1FLY1AweFotQWpqSjVWNkN3RGp3aWpvT05URHc?oc=5",
+    "title": "Actor worked on GTA 6 for years without being able to tell his son and filmed his reaction when he found out:",
+    "publisher": "Diario AS",
+    "publishedAt": "2026-12-06T16:48:33.000Z",
+    "discoveredAt": "2026-12-06T20:04:02.607Z",
+    "feed": "google-news",
+    "query": "GTA VI leak",
+    "suggestedTier": 7,
+    "reviewStatus": "needs-analyst-review",
+    "classification": {
+      "entities": [],
+      "claims": [],
+      "suggestedStatus": "unknown",
+      "model": "rules-only"
+    }
+  },
+  {
+    "id": "DISC-814a4ea025",
+    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQVGZjUDBXa0UtbGtuRXJjWUdteUo1c2pTbUtkVDRFZGk0ZE1GRy1TZEtsUFN2Y2FkVVdpbk5zSGx2NEt6SUFiLVc1dWVHcGNuU0Y3UTkzY1dKRXpQbVJDVExMUHFyUXdCZmM2YnI3YWhPV1A0Yng1ZFVxQldlVVdRS3ozRlc?oc=5",
+    "title": "GTA VI Slips to No. 2 on Metacritic Behind Ocarina",
+    "publisher": "shattered.io",
+    "publishedAt": "2026-12-06T13:14:16.000Z",
+    "discoveredAt": "2026-12-06T20:04:02.607Z",
+    "feed": "google-news",
+    "query": "GTA VI leak",
+    "suggestedTier": 7,
+    "reviewStatus": "needs-analyst-review",
+    "classification": {
+      "entities": [],
+      "claims": [],
+      "suggestedStatus": "unknown",
+      "model": "rules-only"
+    }
+  },
+  {
+    "id": "DISC-2dedb42117",
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQQWxFZ1YyRUxqcjlIcmt6Zm9SUzZUdk05dmdsQjh0VGNxV19yLVdWZ3NPcnp1Nzl1bXBoT3VJQzFTUXRrY0hoQ1AxSFV6SU96T05QTENrQVNIVjNtVndRdzVOenZ2eHRhVU5oVmtHSzN2eDFTRDlDLXNPU09Zdk8zYmE3S0Z1Z2V4eGxicmdR?oc=5",
+    "title": "Rockstar Gives France GTA VI Files: Access Opens 2027",
+    "publisher": "shattered.io",
+    "publishedAt": "2026-12-06T11:34:15.000Z",
+    "discoveredAt": "2026-12-06T20:04:02.607Z",
+    "feed": "google-news",
+    "query": "GTA VI leak",
+    "suggestedTier": 7,
+    "reviewStatus": "needs-analyst-review",
+    "classification": {
+      "entities": [
+        "Rockstar Games"
+      ],
+      "claims": [],
+      "suggestedStatus": "unknown",
+      "model": "rules-only"
+    }
+  },
+  {
+    "id": "DISC-f3bcd88002",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b15bfb7858844b8995b117fa9811fd8&url=https%3a%2f%2fen.as.com%2fmeristation%2fnews%2factor-worked-on-gta-6-for-years-without-being-able-to-tell-his-son-and-filmed-his-reaction-when-he-found-out-ive-been-waiting-five-years-to-tell-him-this-f202612-n%2f&c=109674771190531834&mkt=en-us",
+    "title": "Actor worked on GTA 6 for years without being able to tell his son and filmed his reaction when he found out: “I’ve been waiting five years to tell him this”",
+    "publisher": "bing.com",
+    "publishedAt": "2026-12-06T08:48:00.000Z",
+    "discoveredAt": "2026-12-06T20:04:02.607Z",
+    "feed": "bing-news",
+    "query": "GTA VI leak",
+    "suggestedTier": 7,
+    "reviewStatus": "needs-analyst-review",
+    "classification": {
+      "entities": [
+        "Rockstar Games"
+      ],
+      "claims": [],
+      "suggestedStatus": "unknown",
+      "model": "rules-only"
+    }
+  },
+  {
+    "id": "DISC-faa5546353",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b15bfb7858844b8995b117fa9811fd8&url=https%3a%2f%2fwww.msn.com%2fen-us%2fnews%2fother%2fnearly-200gb-gta-5-file-leak-includes-early-gta-6-map-assets%2fvi-AA2cA8Go&c=9840074229296831417&mkt=en-us",
+    "title": "Nearly 200GB GTA 5 file leak includes early GTA 6 map assets",
+    "publisher": "bing.com",
+    "publishedAt": "2026-12-06T07:49:22.000Z",
+    "discoveredAt": "2026-12-06T20:04:02.607Z",
+    "feed": "bing-news",
+    "query": "GTA VI leak",
+    "suggestedTier": 7,
+    "reviewStatus": "needs-analyst-review",
+    "classification": {
+      "entities": [],
+      "claims": [],
+      "category": "leak",
+      "suggestedStatus": "unknown",
+      "model": "rules-only"
+    }
   }
 ]
