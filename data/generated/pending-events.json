@@ -18658,5 +18658,65 @@
     "suggestedStatus": "unknown",
     "reviewStatus": "needs-analyst-review",
     "note": "Rules-only classification. Confirm the event date from the article body before promoting; the reportedAt value is the publication time, not the event time."
+  },
+  {
+    "id": "PEND-3f4e80f34e",
+    "title": "Leaked GTA 6 Online details point to $39.99 standalone release, heists and no solo lobbies",
+    "reportedAt": "2026-12-05T22:25:19.000Z",
+    "category": "leak",
+    "sourceUrls": [
+      "https://news.google.com/rss/articles/CBMirAFBVV95cUxOLUxQYllDb0pFU2hkY0Zxd0tqMENhX0I3NUZFOHhHNm1Xd2pDWGZOSDdyZ3FOeEVadnBHcDE4dFptaThWNjlTQTU4endwejk3WF9wbm9QTjRtLUlVMC14Qnp2UzhucGxlRTdBNHdVTHNJMDV3VzRUZHV6YzU4Q29jUlRwX2xZZWdnLXFfSkNqaVJTZGp0LWl0NFVnMmhGQnFsYVdLRnBJTzdSTGRi?oc=5"
+    ],
+    "suggestedStatus": "unknown",
+    "reviewStatus": "needs-analyst-review",
+    "note": "Rules-only classification. Confirm the event date from the article body before promoting; the reportedAt value is the publication time, not the event time."
+  },
+  {
+    "id": "PEND-e5896e61b3",
+    "title": "GTA VI Snow Weather Leak: Is Light Snowfall Really Coming?",
+    "reportedAt": "2026-12-06T00:00:28.000Z",
+    "category": "leak",
+    "sourceUrls": [
+      "https://news.google.com/rss/articles/CBMivAFBVV95cUxOMXJzeC1vUzl2SVJEdm90U2pLeGd0dFRwYVVPU1RpeXUzaG5pUURHN2ljelBTTDMwVnpTcTFXVWlucmlEano3MDlwbjcxVmRZaU4yZWx5aEJnaXlQckRsdVdibGFBa2h3QUsyNzFEQ0JhREtiUlZFa292UkZvdFI1dXVUMkdGU0dtZVIxb3pldGxLZEQtM0dEQmtON1NONTA3ekpMZEpHOTJMN0hOVEEycGxOY0JTWWl0VnpMSw?oc=5"
+    ],
+    "suggestedStatus": "unknown",
+    "reviewStatus": "needs-analyst-review",
+    "note": "Rules-only classification. Confirm the event date from the article body before promoting; the reportedAt value is the publication time, not the event time."
+  },
+  {
+    "id": "PEND-478e98fc19",
+    "title": "GTA 6 Cyberleek Leak: 16 Clips, TTWO Drops $2.83B [2026]",
+    "reportedAt": "2026-08-28T07:00:00.000Z",
+    "category": "leak",
+    "sourceUrls": [
+      "https://news.google.com/rss/articles/CBMiakFVX3lxTE1TYzdKa21mSmMxME5kbExLbkowdTJRYkhmbkVEQTZ2c2Y2RmpYNzlLUGdyWlJoUnM4SWN1b19TajJTT2cteER0VGFNUHpxR01LbEJwSmNpLUd4dS0yeDJlUFo0d000cFNTYnc?oc=5"
+    ],
+    "suggestedStatus": "unknown",
+    "reviewStatus": "needs-analyst-review",
+    "note": "Rules-only classification. Confirm the event date from the article body before promoting; the reportedAt value is the publication time, not the event time."
+  },
+  {
+    "id": "PEND-824fa2d381",
+    "title": "GTA 6 Online Feature Leaked, And It’s Quietly Hidden In The Game",
+    "reportedAt": "2026-12-05T01:59:00.000Z",
+    "category": "leak",
+    "sourceUrls": [
+      "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1501bb27cb4758820b77febd95da6b&url=https%3a%2f%2fgamerant.com%2fgta-6-online-leak-police-dispatch-callouts%2f&c=15370411856765294278&mkt=en-us"
+    ],
+    "suggestedStatus": "unknown",
+    "reviewStatus": "needs-analyst-review",
+    "note": "Rules-only classification. Confirm the event date from the article body before promoting; the reportedAt value is the publication time, not the event time."
+  },
+  {
+    "id": "PEND-2c57753ea4",
+    "title": "GTA 6 Video Reveals First Look at Snow Weather",
+    "reportedAt": "2026-12-05T08:55:00.000Z",
+    "category": "leak",
+    "sourceUrls": [
+      "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1501bb27cb4758820b77febd95da6b&url=https%3a%2f%2fcomicbook.com%2fgaming%2fnews%2fgta-6-online-snow-weather%2f&c=15852009976486180989&mkt=en-us"
+    ],
+    "suggestedStatus": "unknown",
+    "reviewStatus": "needs-analyst-review",
+    "note": "Rules-only classification. Confirm the event date from the article body before promoting; the reportedAt value is the publication time, not the event time."
   }
 ]

@@ -60058,5 +60058,235 @@
       "suggestedStatus": "unknown",
       "model": "rules-only"
     }
+  },
+  {
+    "id": "DISC-db15864519",
+    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1VVlZELWJxRTMybjNVYzBXMTAxSjRoWVZZalV4NC1ta29mSHdVcXNkUkFISEZzMGx0V0lHdlpuaGkxYzZieGlSMUtTVW9YTnZRRjBkSFNNWHVpR29HNThXZGN6RVc?oc=5",
+    "title": "CyberLeek USD (CYBERLEEK-USD) latest stock news and headlines",
+    "publisher": "Yahoo Finance UK",
+    "publishedAt": "2026-12-02T01:42:53.000Z",
+    "discoveredAt": "2026-12-06T06:33:26.631Z",
+    "feed": "google-news",
+    "query": "CyberLeek",
+    "suggestedTier": 7,
+    "reviewStatus": "needs-analyst-review",
+    "classification": {
+      "entities": [
+        "CyberLeek"
+      ],
+      "claims": [
+        "LEEK-CLM-025"
+      ],
+      "suggestedStatus": "unknown",
+      "model": "rules-only"
+    }
+  },
+  {
+    "id": "DISC-3f4e80f34e",
+    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOLUxQYllDb0pFU2hkY0Zxd0tqMENhX0I3NUZFOHhHNm1Xd2pDWGZOSDdyZ3FOeEVadnBHcDE4dFptaThWNjlTQTU4endwejk3WF9wbm9QTjRtLUlVMC14Qnp2UzhucGxlRTdBNHdVTHNJMDV3VzRUZHV6YzU4Q29jUlRwX2xZZWdnLXFfSkNqaVJTZGp0LWl0NFVnMmhGQnFsYVdLRnBJTzdSTGRi?oc=5",
+    "title": "Leaked GTA 6 Online details point to $39.99 standalone release, heists and no solo lobbies",
+    "publisher": "eGamers.io",
+    "publishedAt": "2026-12-05T22:25:19.000Z",
+    "discoveredAt": "2026-12-06T06:33:26.631Z",
+    "feed": "google-news",
+    "query": "GTA VI leak",
+    "suggestedTier": 7,
+    "reviewStatus": "needs-analyst-review",
+    "classification": {
+      "entities": [],
+      "claims": [],
+      "category": "leak",
+      "suggestedStatus": "unknown",
+      "model": "rules-only"
+    }
+  },
+  {
+    "id": "DISC-6c5bd2d34e",
+    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQNFBrM080aEdOYnA3ZGR0ZTBGN0JNd1ZyVU5tdnZyT3hnNGV3QVRXQ3VQYTN2WEVzWWY1YldaZmRxZmpwdUxiRUo1YzIxNzVweTdXUkN4U0Nfd2o5TlJDZF9mTFdYN0RaaVRVUWhOSzdGS21VRDZxOXhURDdPY2x1bFloTFFlTEF0aDU4?oc=5",
+    "title": "GTA 6 PC Not Confirmed: Take-Two Hits 2,900+ Forks",
+    "publisher": "shattered.io",
+    "publishedAt": "2026-12-04T08:00:00.000Z",
+    "discoveredAt": "2026-12-06T06:33:26.631Z",
+    "feed": "google-news",
+    "query": "GTA VI leak",
+    "suggestedTier": 7,
+    "reviewStatus": "needs-analyst-review",
+    "classification": {
+      "entities": [
+        "Take-Two Interactive"
+      ],
+      "claims": [],
+      "suggestedStatus": "unknown",
+      "model": "rules-only"
+    }
+  },
+  {
+    "id": "DISC-e5896e61b3",
+    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOMXJzeC1vUzl2SVJEdm90U2pLeGd0dFRwYVVPU1RpeXUzaG5pUURHN2ljelBTTDMwVnpTcTFXVWlucmlEano3MDlwbjcxVmRZaU4yZWx5aEJnaXlQckRsdVdibGFBa2h3QUsyNzFEQ0JhREtiUlZFa292UkZvdFI1dXVUMkdGU0dtZVIxb3pldGxLZEQtM0dEQmtON1NONTA3ekpMZEpHOTJMN0hOVEEycGxOY0JTWWl0VnpMSw?oc=5",
+    "title": "GTA VI Snow Weather Leak: Is Light Snowfall Really Coming?",
+    "publisher": "stupidDOPE",
+    "publishedAt": "2026-12-06T00:00:28.000Z",
+    "discoveredAt": "2026-12-06T06:33:26.631Z",
+    "feed": "google-news",
+    "query": "GTA VI leak",
+    "suggestedTier": 7,
+    "reviewStatus": "needs-analyst-review",
+    "classification": {
+      "entities": [],
+      "claims": [],
+      "category": "leak",
+      "suggestedStatus": "unknown",
+      "model": "rules-only"
+    }
+  },
+  {
+    "id": "DISC-d83232801d",
+    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5WUjAzMjhvUlFZM003aGVYRmxQRm1qVFkxUVNxSGl3OUd0SzA0VWtTMks2VnJ4NnNIbHA5Z2FhSlJaWVNVRzJwQUFJbXRDUG5jQWZrNVNWWFJ2Sk9IeUxYQnJOZkNLRGo3a2RKOGNsdlBJSTBlUG8tQmQ0NWYyZw?oc=5",
+    "title": "GTA 6 Decompilation Market Slides to 45% After Take-Two Pulls 3,007 Repos",
+    "publisher": "shattered.io",
+    "publishedAt": "2026-11-30T15:40:08.000Z",
+    "discoveredAt": "2026-12-06T06:33:26.631Z",
+    "feed": "google-news",
+    "query": "GTA VI leak",
+    "suggestedTier": 7,
+    "reviewStatus": "needs-analyst-review",
+    "classification": {
+      "entities": [
+        "Take-Two Interactive"
+      ],
+      "claims": [],
+      "suggestedStatus": "unknown",
+      "model": "rules-only"
+    }
+  },
+  {
+    "id": "DISC-c99e31373a",
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQU04tbkJCN3BiQk1aMUdqQmZ4Nk9wXy1kd3YwcV91U012SmdCWGVVOG1keE1ZS0p4SEt0V0x5aDV6b3FJb2JYcEZ1VVhNdm5ETzJubnFHMk5oX2VNcUNaN2N6U1d0QXlXOHlSQXJqN0hvdUpic3NDZEdfa1BkbUJFaklKa0lORGVBTm5CN3ZTX05MNDhIZmRTcng3QVo1TWNGTHQtVU1MdkMwQ0laa1NF?oc=5",
+    "title": "GTA 6: Exclusive Reddit giveaway – how to enter and what you can win",
+    "publisher": "Notebookcheck",
+    "publishedAt": "2026-12-03T09:47:00.000Z",
+    "discoveredAt": "2026-12-06T06:33:26.631Z",
+    "feed": "google-news",
+    "query": "GTA VI leak",
+    "suggestedTier": 7,
+    "reviewStatus": "needs-analyst-review",
+    "classification": {
+      "entities": [],
+      "claims": [],
+      "category": "community",
+      "suggestedStatus": "unknown",
+      "model": "rules-only"
+    }
+  },
+  {
+    "id": "DISC-3c43582d3d",
+    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5KVFNsTUtIcmFaSUUzdzQzWHUzLW5ZNEpXY0ZDUVdPRUNVZl8zZW1rOEJMSVBlLUtndHByRjROanREUEw5dXZ2aDB2a1p5YUhFTlRuSTZTdUdTOEJVbi1fOE9UelVnUnd4S09oeG1tMUtfMXJidGpzdzlIbw?oc=5",
+    "title": "Take-Two DMCA notice hints GTA 6 PC release is coming",
+    "publisher": "Gamereactor UK",
+    "publishedAt": "2026-12-05T10:19:27.000Z",
+    "discoveredAt": "2026-12-06T06:33:26.631Z",
+    "feed": "google-news",
+    "query": "GTA 6 leak",
+    "suggestedTier": 7,
+    "reviewStatus": "needs-analyst-review",
+    "classification": {
+      "entities": [
+        "Take-Two Interactive"
+      ],
+      "claims": [
+        "LEEK-CLM-023"
+      ],
+      "category": "legal",
+      "suggestedStatus": "unknown",
+      "model": "rules-only",
+      "matchedEventId": "LEEK-EVT-010"
+    }
+  },
+  {
+    "id": "DISC-478e98fc19",
+    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1TYzdKa21mSmMxME5kbExLbkowdTJRYkhmbkVEQTZ2c2Y2RmpYNzlLUGdyWlJoUnM4SWN1b19TajJTT2cteER0VGFNUHpxR01LbEJwSmNpLUd4dS0yeDJlUFo0d000cFNTYnc?oc=5",
+    "title": "GTA 6 Cyberleek Leak: 16 Clips, TTWO Drops $2.83B [2026]",
+    "publisher": "shattered.io",
+    "publishedAt": "2026-08-28T07:00:00.000Z",
+    "discoveredAt": "2026-12-06T06:33:26.631Z",
+    "feed": "google-news",
+    "query": "Take-Two CyberLeek",
+    "suggestedTier": 7,
+    "reviewStatus": "needs-analyst-review",
+    "classification": {
+      "entities": [
+        "CyberLeek",
+        "Take-Two Interactive"
+      ],
+      "claims": [],
+      "category": "leak",
+      "suggestedStatus": "unknown",
+      "model": "rules-only"
+    }
+  },
+  {
+    "id": "DISC-824fa2d381",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1501bb27cb4758820b77febd95da6b&url=https%3a%2f%2fgamerant.com%2fgta-6-online-leak-police-dispatch-callouts%2f&c=15370411856765294278&mkt=en-us",
+    "title": "GTA 6 Online Feature Leaked, And It’s Quietly Hidden In The Game",
+    "publisher": "bing.com",
+    "publishedAt": "2026-12-05T01:59:00.000Z",
+    "discoveredAt": "2026-12-06T06:33:26.631Z",
+    "feed": "bing-news",
+    "query": "GTA VI leak",
+    "suggestedTier": 7,
+    "reviewStatus": "needs-analyst-review",
+    "classification": {
+      "entities": [],
+      "claims": [],
+      "category": "leak",
+      "suggestedStatus": "unknown",
+      "model": "rules-only"
+    }
+  },
+  {
+    "id": "DISC-2c57753ea4",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1501bb27cb4758820b77febd95da6b&url=https%3a%2f%2fcomicbook.com%2fgaming%2fnews%2fgta-6-online-snow-weather%2f&c=15852009976486180989&mkt=en-us",
+    "title": "GTA 6 Video Reveals First Look at Snow Weather",
+    "publisher": "bing.com",
+    "publishedAt": "2026-12-05T08:55:00.000Z",
+    "discoveredAt": "2026-12-06T06:33:26.631Z",
+    "feed": "bing-news",
+    "query": "GTA VI leak",
+    "suggestedTier": 7,
+    "reviewStatus": "needs-analyst-review",
+    "classification": {
+      "entities": [],
+      "claims": [],
+      "category": "leak",
+      "suggestedStatus": "unknown",
+      "model": "rules-only"
+    }
+  },
+  {
+    "id": "DISC-69dce6b807",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1501bb27cb4758820b77febd95da6b&url=https%3a%2f%2fenglish.mathrubhumi.com%2ftechnology%2ftake-two-github-dmca-notices-hint-gta-6-pc-commercial-release-leonida-ekn3j5b4&c=9865567404962114786&mkt=en-us",
+    "title": "Spring 2027 window? Take-Two’s GitHub takedown gives clearest proof yet of GTA 6 on PC",
+    "publisher": "bing.com",
+    "publishedAt": "2026-12-05T20:28:00.000Z",
+    "discoveredAt": "2026-12-06T06:33:26.631Z",
+    "feed": "bing-news",
+    "query": "GTA VI leak",
+    "suggestedTier": 7,
+    "reviewStatus": "needs-analyst-review",
+    "classification": {
+      "entities": [
+        "Rockstar Games",
+        "Take-Two Interactive",
+        "Microsoft / GitHub"
+      ],
+      "claims": [
+        "LEEK-CLM-004",
+        "LEEK-CLM-007"
+      ],
+      "category": "microsoft",
+      "suggestedStatus": "unknown",
+      "model": "rules-only",
+      "matchedEventId": "LEEK-EVT-010"
+    }
   }
 ]
