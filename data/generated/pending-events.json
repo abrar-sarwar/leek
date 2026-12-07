@@ -18742,5 +18742,41 @@
     "suggestedStatus": "unknown",
     "reviewStatus": "needs-analyst-review",
     "note": "Rules-only classification. Confirm the event date from the article body before promoting; the reportedAt value is the publication time, not the event time."
+  },
+  {
+    "id": "PEND-64af60c01b",
+    "title": "GTA 6 PS5 multiplayer mod enables online mode with co-op Jason and Lucia gameplay",
+    "reportedAt": "2026-12-07T03:34:00.000Z",
+    "category": "leak",
+    "sourceUrls": [
+      "https://news.google.com/rss/articles/CBMixAFBVV95cUxQbkhLYks2VVpfa19yOUJfcmJfVS04T1hrMGpwRzVSUlM2SjBJSEJuSURxbjJrb3BERk41dFpxNzAtWEtIRUZpNEdUVjdpY05oclNUVlVNLWRzUEVGV1dGWlFkS05BS0tHWWdrdS05eXVWNEhZUzdsTnZScVZEMHJnM2QyTnh2RFpaZG0tTHYyVjFvUTRhZ3hPVmVUc2MyaWUzb3l2WDBqcUlvNjhNeG5hdFhXOFZHUWRlaUJ0WXNLZEoyd1dG?oc=5"
+    ],
+    "suggestedStatus": "unknown",
+    "reviewStatus": "needs-analyst-review",
+    "note": "Rules-only classification. Confirm the event date from the article body before promoting; the reportedAt value is the publication time, not the event time."
+  },
+  {
+    "id": "PEND-ba29df5476",
+    "title": "Creator of a Pirated Version of Grand Theft Auto 6 for PC Is Arrested and Could Face a Lawsuit Worth Up to $600,000 USD",
+    "reportedAt": "2026-12-03T16:47:46.000Z",
+    "category": "legal",
+    "sourceUrls": [
+      "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPdjY0cFlKa0l1Rm0wMVN6bm5sUlFkandtTTM1UTJvaWFLZ1o4UlI5Q1BWTW9mR2JRemEzVllWaDY3RTduQnNydk1ZaFczUUFteWVVbkVQZjRMTTFPMVdLQlJpa3ItVnZ1Mi0tRUQtNzV0QjBscW9YVWQ1d0ZNT1NRZjZmZFpMZ1Y4SFNUT2hfY24yNXY3WURVRW1zdi1vd2lLbF9JbnJ5M3VSSlMweW53TDQxX0paMHFZNWdrZEFWWVVqakhBbTFVQVkyTGp1dWk2Tk9JSS1yWVcwc2V2NGVsS3JCUUs?oc=5"
+    ],
+    "suggestedStatus": "unknown",
+    "reviewStatus": "needs-analyst-review",
+    "note": "Rules-only classification. Confirm the event date from the article body before promoting; the reportedAt value is the publication time, not the event time."
+  },
+  {
+    "id": "PEND-9c40618e07",
+    "title": "GTA 6 PC Port Shuts Down After Claude Exploit, Arrest Unconfirmed",
+    "reportedAt": "2026-12-03T22:32:55.000Z",
+    "category": "investigation",
+    "sourceUrls": [
+      "https://news.google.com/rss/articles/CBMikAFBVV95cUxQYkpiRDZJS19tQWkyWllGSVY0WjVjeExFMlVYbWw1eGhpTkNKMTVDVUkwMk1QaTdUalpkY3piVHh2NWhjSUZHMXUxWjhaX1d6UmoyU3VwYkU5dGd0ZGxNaEowdG1nakc3SVFjWUdodi1wZ1FWbjU5YU90djlhaTFqa0ZhMENpdWM1OFJqY3FEeUc?oc=5"
+    ],
+    "suggestedStatus": "unknown",
+    "reviewStatus": "needs-analyst-review",
+    "note": "Rules-only classification. Confirm the event date from the article body before promoting; the reportedAt value is the publication time, not the event time."
   }
 ]
