@@ -60582,5 +60582,107 @@
       "suggestedStatus": "unknown",
       "model": "rules-only"
     }
+  },
+  {
+    "id": "DISC-189598f534",
+    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1QUm1uWFRRS2doM1J4WlN4RDd2TXN0cTctUDFDYktsdnAtNU1tTnR4em5Ed09YUjlnc3pXMmFkMW9Bb0FFaHV6OHBnQlVzam5LY05rR0V4MWtFX2tQWHNxWHBwaUFFSEZoMjNmVlUtWlRTNmR0VGxIN3Q4Yk8?oc=5",
+    "title": "GTA 6 Online Rumor Points To 100-Player Chaos And $40 Standalone Play",
+    "publisher": "HotHardware",
+    "publishedAt": "2026-12-07T15:06:00.000Z",
+    "discoveredAt": "2026-12-08T01:34:30.752Z",
+    "feed": "google-news",
+    "query": "GTA VI leak",
+    "suggestedTier": 7,
+    "reviewStatus": "needs-analyst-review",
+    "classification": {
+      "entities": [],
+      "claims": [],
+      "category": "misinformation",
+      "suggestedStatus": "unknown",
+      "model": "rules-only"
+    }
+  },
+  {
+    "id": "DISC-676e587cdf",
+    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPSDk3TTR6SWhfU2JnMEk0Rk42RVJ5aF81NGZOOXFfbVowZnplS0JfU3ozVVhDaXNWbFkxMFAwSW55WWxaelp2bkN1MnNJb09OSHR3b2dCQ3FzcW5kbUFJYThOVDV6U3lWSjM3TzNHV1lNNklTUklZeFNDNWxxUlNCelZXbjdndlE?oc=5",
+    "title": "GTA 6 Takedowns and Gaming's Most Damaging Leaks",
+    "publisher": "destroy all fanboys!",
+    "publishedAt": "2026-12-07T14:58:37.000Z",
+    "discoveredAt": "2026-12-08T01:34:30.752Z",
+    "feed": "google-news",
+    "query": "GTA VI leak",
+    "suggestedTier": 7,
+    "reviewStatus": "needs-analyst-review",
+    "classification": {
+      "entities": [],
+      "claims": [],
+      "category": "leak",
+      "suggestedStatus": "unknown",
+      "model": "rules-only"
+    }
+  },
+  {
+    "id": "DISC-6dbcdd67bb",
+    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNVHByLUNRY0pXSklaNjdUNjZETjVHWmhldU1RZTNEZjZyeG9Na2NYY0M5UmZiaHpxWG9EenVFMGtPV3VRM3RBSmRoN1JLZlYtekRiSlp3Tk90UDlSNEJlY2RVaXBXd2pCMzd5TzRFbmNqN19faC1NS1A3RTRLMjhvTG91djA1VzV2OVA0?oc=5",
+    "title": "Ocarina vs GTA VI: Both 99 on Metacritic, One No. 1",
+    "publisher": "shattered.io",
+    "publishedAt": "2026-12-07T12:24:31.000Z",
+    "discoveredAt": "2026-12-08T01:34:30.752Z",
+    "feed": "google-news",
+    "query": "GTA VI leak",
+    "suggestedTier": 7,
+    "reviewStatus": "needs-analyst-review",
+    "classification": {
+      "entities": [],
+      "claims": [],
+      "suggestedStatus": "unknown",
+      "model": "rules-only"
+    }
+  },
+  {
+    "id": "DISC-76f7545cd2",
+    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOU1lUcENhLTgyd0FMVXFPVzBQVDhEbFBFdGx5Z0cwT0kxQ3FQeTZVOGtDVG14MlRZdHRnOGxIdTNGV2dQVEJjMGRRVHhab1VGUV81Y2V4cFZHUkpDMmhuLV9QWHoxdUNwMzZMNUlSUjBMcGdGU0pyekVzRjgySmNtaGFFQQ?oc=5",
+    "title": "Take-Two's GitHub Takedown of Leaked 'GTA VI' PC Ports Confirms a PC Version Is Coming",
+    "publisher": "Hypebeast",
+    "publishedAt": "2026-12-07T07:36:06.000Z",
+    "discoveredAt": "2026-12-08T01:34:30.752Z",
+    "feed": "google-news",
+    "query": "GTA 6 leak",
+    "suggestedTier": 7,
+    "reviewStatus": "needs-analyst-review",
+    "classification": {
+      "entities": [
+        "Take-Two Interactive",
+        "Microsoft / GitHub"
+      ],
+      "claims": [
+        "LEEK-CLM-007"
+      ],
+      "category": "microsoft",
+      "suggestedStatus": "unknown",
+      "model": "rules-only",
+      "matchedEventId": "LEEK-EVT-010"
+    }
+  },
+  {
+    "id": "DISC-2e7177cc33",
+    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNb1ZYbEg5ekFrcWxLX0pOa0hzdTZXeXM5MjQ3YkZCb3BEeHlqdmhfdE1hUzd6U3I0dDJ6UUlVNXZfSkRkbkI5VDlTLTBSLVhFSEt0ZVVFT0ZsMkI1MkE0TW1hNnZZWjZUMDdKNl9wZ2o4c19MWmJXcEF5RjdVX25pa3FoUm95STByQkNEVS00NUV0ZU9wal9GLXpDUWJvei1qRUwtc1RvSExmRG1zWFNPZVEzSnRWM1RfWF94YW5R0gHLAUFVX3lxTE1OUXVLMVpGbEFUYW1jTnZXU3ZLTVkzMkxvcUlYdjZFQ000NzJ4ZlM3RWZ4NVZ0YVdJbFVlVEs5aC1ucWZhdmJUSTY1dmVvM1VYQzc3emNyNTdjTUVnM0pBYUxHR2JocTFzOVVJekx0NUttNFM3OF9mdTVKSGxReTY0VjJVRTV6Vm5MSjNGR05INi1ERHpETXdvYjQ5VXNMTWdoMWt6bmdXOFZhOWtFM3pFRUE3Zzk4Q0pKd0JOZDRWcEk4S3dJVkIyaTFj?oc=5",
+    "title": "GTA 6 Online Price, Release Date, And Storyline Leaks Go Viral: Here's Everything You Need To Know",
+    "publisher": "Esquire India",
+    "publishedAt": "2026-12-07T08:59:09.000Z",
+    "discoveredAt": "2026-12-08T01:34:30.752Z",
+    "feed": "google-news",
+    "query": "GTA 6 leak",
+    "suggestedTier": 7,
+    "reviewStatus": "needs-analyst-review",
+    "classification": {
+      "entities": [],
+      "claims": [
+        "LEEK-CLM-029"
+      ],
+      "category": "leak",
+      "suggestedStatus": "unknown",
+      "model": "rules-only"
+    }
   }
 ]
