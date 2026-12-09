@@ -60740,5 +60740,26 @@
       "suggestedStatus": "unknown",
       "model": "rules-only"
     }
+  },
+  {
+    "id": "DISC-4543c26d25",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b19b6cc94fe4c59ae91f6c9d76817ec&url=https%3a%2f%2fbeebom.com%2fgta-6-pc-hopes-rise-rockstar-north-steam-backend-update%2f&c=18317265744792856194&mkt=en-us",
+    "title": "GTA 6 PC Reveal Hopes Rise After Mysterious Rockstar North Steam Backend Update",
+    "publisher": "bing.com",
+    "publishedAt": "2026-12-09T01:03:00.000Z",
+    "discoveredAt": "2026-12-09T20:15:02.841Z",
+    "feed": "bing-news",
+    "query": "GTA VI leak",
+    "suggestedTier": 7,
+    "reviewStatus": "needs-analyst-review",
+    "classification": {
+      "entities": [
+        "Rockstar Games"
+      ],
+      "claims": [],
+      "category": "community",
+      "suggestedStatus": "unknown",
+      "model": "rules-only"
+    }
   }
 ]
