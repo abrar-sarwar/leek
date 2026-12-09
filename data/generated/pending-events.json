@@ -18814,5 +18814,17 @@
     "suggestedStatus": "unknown",
     "reviewStatus": "needs-analyst-review",
     "note": "Rules-only classification. Confirm the event date from the article body before promoting; the reportedAt value is the publication time, not the event time."
+  },
+  {
+    "id": "PEND-84fe5041db",
+    "title": "Persona 6 Steam leak points to The Game Awards release date news or trailer",
+    "reportedAt": "2026-12-09T01:33:00.000Z",
+    "category": "leak",
+    "sourceUrls": [
+      "https://news.google.com/rss/articles/CBMivAFBVV95cUxNTDRnLXB4b3lGWU5FQmdvRHZlc0lCZEhJVXc5ZC1YZ0NSQXdpN3FNTWtiOG1pejNKRkI1OUlwSHdiTjNwR3h3Ry16SUtwd09XWDkxV2RSUlFLX1BONnlLNjhpTHhsRVdQS3FNWW5FNWNqNWZTZDhlVEFPakd6b1hRN1FoSU5qT0MtR1A0eVU0aVhrLVNxdmRJOTkySE95aVRKSGpNbU9RNDZ3bDJtdkhONVBZYUVXVUZlZ3kxUQ?oc=5"
+    ],
+    "suggestedStatus": "unknown",
+    "reviewStatus": "needs-analyst-review",
+    "note": "Rules-only classification. Confirm the event date from the article body before promoting; the reportedAt value is the publication time, not the event time."
   }
 ]

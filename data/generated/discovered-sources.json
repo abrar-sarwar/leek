@@ -60703,5 +60703,42 @@
       "suggestedStatus": "unknown",
       "model": "rules-only"
     }
+  },
+  {
+    "id": "DISC-f56c258dad",
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPd3VmYnRPQkc3elRqQTUxQ0ZEN01KZy1rUVhJRWtzT2s1Yk1JbjdyLUdFbUhOaTFwakxhT0hRSFBnUlFJUHRpVTgtNmgtemJwUWRUalAxVGdnclZXQjRfUUpxYThUUE9Qa1lpSG5Jb05xYVRfY2g0ZjQzNzVZQ2NvNG05VmxuYkJpSklSVy1QZ2VlbE9tUjJRU3owSE1kNDFmMllDdkZ6RjJOODA?oc=5",
+    "title": "Grand Theft Auto VI on PC has received a patch from MackarelGhost for the CNF build.",
+    "publisher": "GameGPU",
+    "publishedAt": "2026-12-07T14:27:45.000Z",
+    "discoveredAt": "2026-12-09T03:27:13.418Z",
+    "feed": "google-news",
+    "query": "GTA VI leak",
+    "suggestedTier": 7,
+    "reviewStatus": "needs-analyst-review",
+    "classification": {
+      "entities": [],
+      "claims": [],
+      "suggestedStatus": "unknown",
+      "model": "rules-only"
+    }
+  },
+  {
+    "id": "DISC-84fe5041db",
+    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNTDRnLXB4b3lGWU5FQmdvRHZlc0lCZEhJVXc5ZC1YZ0NSQXdpN3FNTWtiOG1pejNKRkI1OUlwSHdiTjNwR3h3Ry16SUtwd09XWDkxV2RSUlFLX1BONnlLNjhpTHhsRVdQS3FNWW5FNWNqNWZTZDhlVEFPakd6b1hRN1FoSU5qT0MtR1A0eVU0aVhrLVNxdmRJOTkySE95aVRKSGpNbU9RNDZ3bDJtdkhONVBZYUVXVUZlZ3kxUQ?oc=5",
+    "title": "Persona 6 Steam leak points to The Game Awards release date news or trailer",
+    "publisher": "Notebookcheck",
+    "publishedAt": "2026-12-09T01:33:00.000Z",
+    "discoveredAt": "2026-12-09T03:27:13.418Z",
+    "feed": "google-news",
+    "query": "GTA 6 leak",
+    "suggestedTier": 7,
+    "reviewStatus": "needs-analyst-review",
+    "classification": {
+      "entities": [],
+      "claims": [],
+      "category": "leak",
+      "suggestedStatus": "unknown",
+      "model": "rules-only"
+    }
   }
 ]
