@@ -60955,5 +60955,124 @@
       "suggestedStatus": "unknown",
       "model": "rules-only"
     }
+  },
+  {
+    "id": "DISC-1840ae19be",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5hVjhGUE5zYm5GM1B4WHZvd3lLMFhKTE5fcGphVF9ISU5keFkxRk5HcTBXUHV5ZTctd2hjbHphc3JFbnNORVZ4RzlYQnhla2dNWURpN3ZFR2Q0cmVyenNSbUg5OXhfM01URmlldg?oc=5",
+    "title": "Grand Theft Torrent: First Days of the GTA 6 Leak",
+    "publisher": "Bitsight",
+    "publishedAt": "2026-12-10T14:20:58.000Z",
+    "discoveredAt": "2026-12-11T09:00:35.833Z",
+    "feed": "google-news",
+    "query": "CyberLeek",
+    "suggestedTier": 7,
+    "reviewStatus": "needs-analyst-review",
+    "classification": {
+      "entities": [],
+      "claims": [],
+      "category": "leak",
+      "suggestedStatus": "unknown",
+      "model": "rules-only"
+    }
+  },
+  {
+    "id": "DISC-7d9af56123",
+    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBkM09GSWkyenF6TDlHdWpkcXg1UnJkSnB2VWNNVlNUYVJ1X3NfSXRFSWtUdGFLdXRmS3VyWFZNOFBOV3FSMFRLdVR6cE51Z1lER2l6YjhJTQ?oc=5",
+    "title": "GTA VI Release Sparks a New Wave of Malware",
+    "publisher": "Huntress",
+    "publishedAt": "2026-12-10T13:59:22.000Z",
+    "discoveredAt": "2026-12-11T09:00:35.833Z",
+    "feed": "google-news",
+    "query": "GTA VI leak",
+    "suggestedTier": 7,
+    "reviewStatus": "needs-analyst-review",
+    "classification": {
+      "entities": [],
+      "claims": [],
+      "suggestedStatus": "unknown",
+      "model": "rules-only"
+    }
+  },
+  {
+    "id": "DISC-4deba42488",
+    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPb1U4VVBtTnhUNnpLemdPTWdjMENMNjFyaDZZWThMRjZMRjgtUnlkaVZLc2J0aHdsLTZ6ZzlLakVQa2pvZENybjlwaXc4MHRZUUJhYzNvN29PbFBhTTlRNEtHdloyQ2YyemNyQmNQbnpGWk1wSE5BczJmRmNsT0dSYlA0dUk2c2F6YlUwMDVieDdUNmhMWWY3OVF2d25uYVBvSjFsS1lxRkxGSW5mWUN4U2ttWWpCT25QeTRn?oc=5",
+    "title": "GTA 6 ship hints at Rockstar GTA 4 remake, remaster, or Liberty City map DLC",
+    "publisher": "Notebookcheck",
+    "publishedAt": "2026-12-08T23:39:00.000Z",
+    "discoveredAt": "2026-12-11T09:00:35.833Z",
+    "feed": "google-news",
+    "query": "GTA VI leak",
+    "suggestedTier": 7,
+    "reviewStatus": "needs-analyst-review",
+    "classification": {
+      "entities": [
+        "Rockstar Games"
+      ],
+      "claims": [],
+      "category": "leak",
+      "suggestedStatus": "unknown",
+      "model": "rules-only"
+    }
+  },
+  {
+    "id": "DISC-ab5fd9233e",
+    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPdDlBSW1HeVA5VVd5bmE5TjdLYTNDTzMwX2NBbEVGXzhmbXk0UWRIM09NdzRLMjZRWC1sY3hwTGljRHl5TE9Cclh0RnJyeWN4S3d1N2dnb0wwclB4bGZQajI1LUpIM0FaNU5jZ3lRd2h4aE1adkJsQVducXpZQ1NoMmpJZG5jdWlFUGwwTFdWNm3SAZYBQVVfeXFMTWhSVHBESjFPYXF3YkdvTURoOVMtOTU1ZEEweVBUSE03VEtvSWlZcjV3WDVBcE5LdWJsX196azY4ck5NcC1nQkRTbFRVbTRIOHpHMmVDMkRkUDVReGs1RlZSbUxjY1RzS2JGdUYzcnFRQTVxNEhBcklwS1JkSUpqS0R6LUpmQ3R4OEpBMXV5WktuaXBxeXRn?oc=5",
+    "title": "GTA VI Xbox executable leaks, but it won't run on your PC",
+    "publisher": "Gagadget.com",
+    "publishedAt": "2026-11-24T08:00:00.000Z",
+    "discoveredAt": "2026-12-11T09:00:35.833Z",
+    "feed": "google-news",
+    "query": "GTA VI leak",
+    "suggestedTier": 7,
+    "reviewStatus": "needs-analyst-review",
+    "classification": {
+      "entities": [],
+      "claims": [
+        "LEEK-CLM-006"
+      ],
+      "category": "leak",
+      "suggestedStatus": "unknown",
+      "model": "rules-only"
+    }
+  },
+  {
+    "id": "DISC-bda21d5bd9",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1bbbb9392844eea666da04a172bf67&url=https%3a%2f%2fwww.digit.in%2ffeatures%2fgaming%2fdays-after-gta-6-launched-cyberleek-is-somehow-still-leaking-the-game.html&c=17489903005445932625&mkt=en-us",
+    "title": "Days after GTA 6 launched: Cyberleek is somehow still leaking the game",
+    "publisher": "bing.com",
+    "publishedAt": "2026-11-24T03:21:00.000Z",
+    "discoveredAt": "2026-12-11T09:00:35.833Z",
+    "feed": "bing-news",
+    "query": "CyberLeek",
+    "suggestedTier": 7,
+    "reviewStatus": "needs-analyst-review",
+    "classification": {
+      "entities": [
+        "CyberLeek"
+      ],
+      "claims": [],
+      "category": "leak",
+      "suggestedStatus": "unknown",
+      "model": "rules-only"
+    }
+  },
+  {
+    "id": "DISC-c2316c1129",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1bbbb9034844d6b6ec5fbbe504691d&url=https%3a%2f%2fwww.dexerto.com%2fgta%2fgta-6-leak-claiming-chapter-5-was-in-development-hell-resurfaces-after-nailing-almost-every-detail-3435796%2f&c=10764715658154092317&mkt=en-us",
+    "title": "GTA 6 leak claiming Chapter 5 was in “development hell” resurfaces after nailing almost every detail",
+    "publisher": "bing.com",
+    "publishedAt": "2026-12-10T05:10:00.000Z",
+    "discoveredAt": "2026-12-11T09:00:35.833Z",
+    "feed": "bing-news",
+    "query": "GTA VI leak",
+    "suggestedTier": 7,
+    "reviewStatus": "needs-analyst-review",
+    "classification": {
+      "entities": [],
+      "claims": [],
+      "category": "correction",
+      "suggestedStatus": "retracted",
+      "model": "rules-only"
+    }
   }
 ]

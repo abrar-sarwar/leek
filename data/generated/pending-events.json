@@ -18910,5 +18910,65 @@
     "suggestedStatus": "unknown",
     "reviewStatus": "needs-analyst-review",
     "note": "Rules-only classification. Confirm the event date from the article body before promoting; the reportedAt value is the publication time, not the event time."
+  },
+  {
+    "id": "PEND-1840ae19be",
+    "title": "Grand Theft Torrent: First Days of the GTA 6 Leak",
+    "reportedAt": "2026-12-10T14:20:58.000Z",
+    "category": "leak",
+    "sourceUrls": [
+      "https://news.google.com/rss/articles/CBMibEFVX3lxTE5hVjhGUE5zYm5GM1B4WHZvd3lLMFhKTE5fcGphVF9ISU5keFkxRk5HcTBXUHV5ZTctd2hjbHphc3JFbnNORVZ4RzlYQnhla2dNWURpN3ZFR2Q0cmVyenNSbUg5OXhfM01URmlldg?oc=5"
+    ],
+    "suggestedStatus": "unknown",
+    "reviewStatus": "needs-analyst-review",
+    "note": "Rules-only classification. Confirm the event date from the article body before promoting; the reportedAt value is the publication time, not the event time."
+  },
+  {
+    "id": "PEND-4deba42488",
+    "title": "GTA 6 ship hints at Rockstar GTA 4 remake, remaster, or Liberty City map DLC",
+    "reportedAt": "2026-12-08T23:39:00.000Z",
+    "category": "leak",
+    "sourceUrls": [
+      "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPb1U4VVBtTnhUNnpLemdPTWdjMENMNjFyaDZZWThMRjZMRjgtUnlkaVZLc2J0aHdsLTZ6ZzlLakVQa2pvZENybjlwaXc4MHRZUUJhYzNvN29PbFBhTTlRNEtHdloyQ2YyemNyQmNQbnpGWk1wSE5BczJmRmNsT0dSYlA0dUk2c2F6YlUwMDVieDdUNmhMWWY3OVF2d25uYVBvSjFsS1lxRkxGSW5mWUN4U2ttWWpCT25QeTRn?oc=5"
+    ],
+    "suggestedStatus": "unknown",
+    "reviewStatus": "needs-analyst-review",
+    "note": "Rules-only classification. Confirm the event date from the article body before promoting; the reportedAt value is the publication time, not the event time."
+  },
+  {
+    "id": "PEND-ab5fd9233e",
+    "title": "GTA VI Xbox executable leaks, but it won't run on your PC",
+    "reportedAt": "2026-11-24T08:00:00.000Z",
+    "category": "leak",
+    "sourceUrls": [
+      "https://news.google.com/rss/articles/CBMikAFBVV95cUxPdDlBSW1HeVA5VVd5bmE5TjdLYTNDTzMwX2NBbEVGXzhmbXk0UWRIM09NdzRLMjZRWC1sY3hwTGljRHl5TE9Cclh0RnJyeWN4S3d1N2dnb0wwclB4bGZQajI1LUpIM0FaNU5jZ3lRd2h4aE1adkJsQVducXpZQ1NoMmpJZG5jdWlFUGwwTFdWNm3SAZYBQVVfeXFMTWhSVHBESjFPYXF3YkdvTURoOVMtOTU1ZEEweVBUSE03VEtvSWlZcjV3WDVBcE5LdWJsX196azY4ck5NcC1nQkRTbFRVbTRIOHpHMmVDMkRkUDVReGs1RlZSbUxjY1RzS2JGdUYzcnFRQTVxNEhBcklwS1JkSUpqS0R6LUpmQ3R4OEpBMXV5WktuaXBxeXRn?oc=5"
+    ],
+    "suggestedStatus": "unknown",
+    "reviewStatus": "needs-analyst-review",
+    "note": "Rules-only classification. Confirm the event date from the article body before promoting; the reportedAt value is the publication time, not the event time."
+  },
+  {
+    "id": "PEND-bda21d5bd9",
+    "title": "Days after GTA 6 launched: Cyberleek is somehow still leaking the game",
+    "reportedAt": "2026-11-24T03:21:00.000Z",
+    "category": "leak",
+    "sourceUrls": [
+      "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1bbbb9392844eea666da04a172bf67&url=https%3a%2f%2fwww.digit.in%2ffeatures%2fgaming%2fdays-after-gta-6-launched-cyberleek-is-somehow-still-leaking-the-game.html&c=17489903005445932625&mkt=en-us"
+    ],
+    "suggestedStatus": "unknown",
+    "reviewStatus": "needs-analyst-review",
+    "note": "Rules-only classification. Confirm the event date from the article body before promoting; the reportedAt value is the publication time, not the event time."
+  },
+  {
+    "id": "PEND-c2316c1129",
+    "title": "GTA 6 leak claiming Chapter 5 was in “development hell” resurfaces after nailing almost every detail",
+    "reportedAt": "2026-12-10T05:10:00.000Z",
+    "category": "correction",
+    "sourceUrls": [
+      "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1bbbb9034844d6b6ec5fbbe504691d&url=https%3a%2f%2fwww.dexerto.com%2fgta%2fgta-6-leak-claiming-chapter-5-was-in-development-hell-resurfaces-after-nailing-almost-every-detail-3435796%2f&c=10764715658154092317&mkt=en-us"
+    ],
+    "suggestedStatus": "retracted",
+    "reviewStatus": "needs-analyst-review",
+    "note": "Rules-only classification. Confirm the event date from the article body before promoting; the reportedAt value is the publication time, not the event time."
   }
 ]
