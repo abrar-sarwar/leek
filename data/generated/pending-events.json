@@ -18970,5 +18970,65 @@
     "suggestedStatus": "retracted",
     "reviewStatus": "needs-analyst-review",
     "note": "Rules-only classification. Confirm the event date from the article body before promoting; the reportedAt value is the publication time, not the event time."
+  },
+  {
+    "id": "PEND-2438adf215",
+    "title": "Grand Theft Auto VI won Game of the Year after delays and a leak",
+    "reportedAt": "2026-12-11T20:40:19.000Z",
+    "category": "leak",
+    "sourceUrls": [
+      "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5YOWk1YzRqUm1xRUR2R09ZSnNsaWVibC1ka2hqakJPUlNuaEV3Q1RhSjdPXzVFTVpkTXMxTHpOdmp6VVhXQ3VvQW1CLW5XTm93TDRZWlZkb2E3dw?oc=5"
+    ],
+    "suggestedStatus": "unknown",
+    "reviewStatus": "needs-analyst-review",
+    "note": "Rules-only classification. Confirm the event date from the article body before promoting; the reportedAt value is the publication time, not the event time."
+  },
+  {
+    "id": "PEND-c4214eba11",
+    "title": "GTA 6 Chapter 5 Leak Resurfaces: 5 Claims, 0 Confirmed",
+    "reportedAt": "2026-12-11T23:00:46.000Z",
+    "category": "leak",
+    "sourceUrls": [
+      "https://news.google.com/rss/articles/CBMipwFBVV95cUxPeTU5NjFtOGtiZDZlcDl5VXhISUdvSG5zRUtVTEFncWVDZW5Db1VjRHdQNkJid1Z4N3NQWlJ1SnRuU1VBQklyR3JXS05xMmJabzhXb3E3RkZId2t6N0JTZ3U3ZzJYeS1qWWxpVmh1UFlRSHBYOXh0Ui12QnVWWlVXWThaSF9CSHppWW9JRGdUc3J5cmNNaWYtSzI4ZEQ2a2ozaDdLMG42Zw?oc=5"
+    ],
+    "suggestedStatus": "unknown",
+    "reviewStatus": "needs-analyst-review",
+    "note": "Rules-only classification. Confirm the event date from the article body before promoting; the reportedAt value is the publication time, not the event time."
+  },
+  {
+    "id": "PEND-627e390909",
+    "title": "David Jones Leak Exposes 6 Data Types, Count Unconfirmed",
+    "reportedAt": "2026-12-11T16:50:44.000Z",
+    "category": "leak",
+    "sourceUrls": [
+      "https://news.google.com/rss/articles/CBMinwFBVV95cUxQUDN1ZE9EaDltWlQ0ME1vMDZyNlh2WThpMUJ6d2o5LTlpUDZOUFpxdERtWXNxLWxzQmRqd0Q3MS1NZDhaQnJyZGZ1U1Y5RUVWUTgtWkFNNjRKVXM2SHlwQ0JuMnNBT3ZIN1h2eFlXdWU5c3lNUU1YNjQ3T2U2cEZDZFYxbzFOUmIyU3pkbW9LcllHQlltRzNKLVltdEhOeG8?oc=5"
+    ],
+    "suggestedStatus": "unknown",
+    "reviewStatus": "needs-analyst-review",
+    "note": "Rules-only classification. Confirm the event date from the article body before promoting; the reportedAt value is the publication time, not the event time."
+  },
+  {
+    "id": "PEND-459cd69b1c",
+    "title": "GTA 6 leak about chapter 5's development hell resurfaces",
+    "reportedAt": "2026-12-11T18:05:36.000Z",
+    "category": "leak",
+    "sourceUrls": [
+      "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1cdb75bfa7496899e84df4bbad7264&url=https%3a%2f%2fwww.msn.com%2fen-us%2fgaming%2frockstar-games%2fgta-6-leak-about-chapter-5-s-development-hell-resurfaces%2far-AA2jo1PI&c=10198757227102661102&mkt=en-us"
+    ],
+    "suggestedStatus": "unknown",
+    "reviewStatus": "needs-analyst-review",
+    "note": "Rules-only classification. Confirm the event date from the article body before promoting; the reportedAt value is the publication time, not the event time."
+  },
+  {
+    "id": "PEND-f8d1804c5e",
+    "title": "GTA 6 Online Report Leaks Multiplayer Release Date Window",
+    "reportedAt": "2026-12-10T09:16:00.000Z",
+    "category": "leak",
+    "sourceUrls": [
+      "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1cdb767b9a453aac8fe585b90a66b6&url=https%3a%2f%2fwww.playstationlifestyle.net%2f2026%2f12%2f10%2fgta-6-online-multiplayer-release-date-window-leak&c=9154950421125685645&mkt=en-us"
+    ],
+    "suggestedStatus": "unknown",
+    "reviewStatus": "needs-analyst-review",
+    "note": "Rules-only classification. Confirm the event date from the article body before promoting; the reportedAt value is the publication time, not the event time."
   }
 ]

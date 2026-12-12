@@ -61074,5 +61074,158 @@
       "suggestedStatus": "retracted",
       "model": "rules-only"
     }
+  },
+  {
+    "id": "DISC-632157d55f",
+    "url": "https://news.google.com/rss/articles/CBMi0gJBVV95cUxQWndSYXlSa0plcXFXOVdxbUl5dHdWTHU3ZmZCeFlGb1VWN1pMM2E5Tkh5Ti1QQkVnbzNvbDJnZzVlamh3b3QzajMtenRjVnpzNjhhWTY5VDcya2lOSjJVUFV6QXdUYVVhdWFHTk1kTlFDWlhrREd4SWoxdHo2SGZISENNZUZUZ3ljejh3d2hsLXJhMjY1ZVJwRmdxYW96YnRPY0U2YmhMcUk3Sk9pejh0QkZwWU5GSDhMNnFhUm9aU094eGo0NFJNRUlsQUhDYUw1SldtSS1TNzJGbjRiRk16R2dwUHg1djFmUXA0dFRnQmdtMGxkQi01UldWTzBRYjlVV1h5ZDNDY25jTTc1Q0xLX0hsWWdDMV9xQ3dSX3pJN2xrNGF0OHBlMVpzcUQ0dnp3RTA3YjJCMVE0aVBxOWlHRmM1RjQ0ZXRYSTFYNXR5ZDBEUQ?oc=5",
+    "title": "Licensable picture: GTA IV, Cyberleek And Netflix Photo Illustrations",
+    "publisher": "Reuters Connect",
+    "publishedAt": "2026-12-05T10:04:51.000Z",
+    "discoveredAt": "2026-12-12T05:28:16.325Z",
+    "feed": "google-news",
+    "query": "CyberLeek",
+    "suggestedTier": 7,
+    "reviewStatus": "needs-analyst-review",
+    "classification": {
+      "entities": [
+        "CyberLeek",
+        "Netflix"
+      ],
+      "claims": [],
+      "suggestedStatus": "unknown",
+      "model": "rules-only"
+    }
+  },
+  {
+    "id": "DISC-2438adf215",
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5YOWk1YzRqUm1xRUR2R09ZSnNsaWVibC1ka2hqakJPUlNuaEV3Q1RhSjdPXzVFTVpkTXMxTHpOdmp6VVhXQ3VvQW1CLW5XTm93TDRZWlZkb2E3dw?oc=5",
+    "title": "Grand Theft Auto VI won Game of the Year after delays and a leak",
+    "publisher": "qz.com",
+    "publishedAt": "2026-12-11T20:40:19.000Z",
+    "discoveredAt": "2026-12-12T05:28:16.325Z",
+    "feed": "google-news",
+    "query": "GTA VI leak",
+    "suggestedTier": 7,
+    "reviewStatus": "needs-analyst-review",
+    "classification": {
+      "entities": [],
+      "claims": [],
+      "category": "leak",
+      "suggestedStatus": "unknown",
+      "model": "rules-only"
+    }
+  },
+  {
+    "id": "DISC-c4214eba11",
+    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPeTU5NjFtOGtiZDZlcDl5VXhISUdvSG5zRUtVTEFncWVDZW5Db1VjRHdQNkJid1Z4N3NQWlJ1SnRuU1VBQklyR3JXS05xMmJabzhXb3E3RkZId2t6N0JTZ3U3ZzJYeS1qWWxpVmh1UFlRSHBYOXh0Ui12QnVWWlVXWThaSF9CSHppWW9JRGdUc3J5cmNNaWYtSzI4ZEQ2a2ozaDdLMG42Zw?oc=5",
+    "title": "GTA 6 Chapter 5 Leak Resurfaces: 5 Claims, 0 Confirmed",
+    "publisher": "shattered.io",
+    "publishedAt": "2026-12-11T23:00:46.000Z",
+    "discoveredAt": "2026-12-12T05:28:16.325Z",
+    "feed": "google-news",
+    "query": "GTA VI leak",
+    "suggestedTier": 7,
+    "reviewStatus": "needs-analyst-review",
+    "classification": {
+      "entities": [],
+      "claims": [],
+      "category": "leak",
+      "suggestedStatus": "unknown",
+      "model": "rules-only"
+    }
+  },
+  {
+    "id": "DISC-40bd373604",
+    "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNWm5DWEdmdTZZbzlxREJ3bmd6VkV2YXVaeWJRRlVNQ2ZselRXampPaXBDOXVJdEJTenhxLXdGS3R2ejJmTXdNSkZHS1FqcHVkYjFwbTBlNUswYXNRQ2ozZzRPUmZSSEFXSTJFSndhbzVjbXEwNklUVFRIazdoZzh3Y2psWko5eVFIQXhuZF9Kc3VqbkptWDNETTR3eG05Z0JCbmFKX1VBQ05oR09nTnVkcU96WFFHUEthdTdtaDNfVUNOUzJFQ1VpNnhwdTdkQTBjVW9ZZXRCMVhCcGVqSTFFc1ljMkhSckkybmtfaC1BN2F2ZWNxbnNtdHlIaTJZamFTMG84X1d3QQ?oc=5",
+    "title": "GTA 6 Online rumor suggests it won't arrive for 6 months or more — here's why I think that's right, and why there's a better chance of single-player expansions coming first",
+    "publisher": "TechRadar",
+    "publishedAt": "2026-12-11T13:39:44.000Z",
+    "discoveredAt": "2026-12-12T05:28:16.325Z",
+    "feed": "google-news",
+    "query": "GTA VI leak",
+    "suggestedTier": 7,
+    "reviewStatus": "needs-analyst-review",
+    "classification": {
+      "entities": [],
+      "claims": [],
+      "category": "misinformation",
+      "suggestedStatus": "unknown",
+      "model": "rules-only"
+    }
+  },
+  {
+    "id": "DISC-8af62600bb",
+    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPRWxtVWU5ZGNtM2MtOGRkcTNjNHYzbkFOb2x4T29UMHNGb1hWNV9QWjZ3WUpsMGhTbTdSNThaalVpaVVjR1hYNXB0bjN6WVdyTU00RnhSUmY3OUQwMmUxYjZVaFVlcVAtYVZkeDg1c1oycDV0SE9zaHRDN0tHTDBIUU5mU0xnVTR1NURybXZocG5hbEkt?oc=5",
+    "title": "Game Awards 2026: 70+ Trailers, 3 Hours, GTA VI Wins",
+    "publisher": "shattered.io",
+    "publishedAt": "2026-12-11T17:20:44.000Z",
+    "discoveredAt": "2026-12-12T05:28:16.325Z",
+    "feed": "google-news",
+    "query": "GTA VI leak",
+    "suggestedTier": 7,
+    "reviewStatus": "needs-analyst-review",
+    "classification": {
+      "entities": [],
+      "claims": [],
+      "suggestedStatus": "unknown",
+      "model": "rules-only"
+    }
+  },
+  {
+    "id": "DISC-627e390909",
+    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQUDN1ZE9EaDltWlQ0ME1vMDZyNlh2WThpMUJ6d2o5LTlpUDZOUFpxdERtWXNxLWxzQmRqd0Q3MS1NZDhaQnJyZGZ1U1Y5RUVWUTgtWkFNNjRKVXM2SHlwQ0JuMnNBT3ZIN1h2eFlXdWU5c3lNUU1YNjQ3T2U2cEZDZFYxbzFOUmIyU3pkbW9LcllHQlltRzNKLVltdEhOeG8?oc=5",
+    "title": "David Jones Leak Exposes 6 Data Types, Count Unconfirmed",
+    "publisher": "shattered.io",
+    "publishedAt": "2026-12-11T16:50:44.000Z",
+    "discoveredAt": "2026-12-12T05:28:16.325Z",
+    "feed": "google-news",
+    "query": "GTA 6 leak",
+    "suggestedTier": 7,
+    "reviewStatus": "needs-analyst-review",
+    "classification": {
+      "entities": [],
+      "claims": [],
+      "category": "leak",
+      "suggestedStatus": "unknown",
+      "model": "rules-only"
+    }
+  },
+  {
+    "id": "DISC-459cd69b1c",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1cdb75bfa7496899e84df4bbad7264&url=https%3a%2f%2fwww.msn.com%2fen-us%2fgaming%2frockstar-games%2fgta-6-leak-about-chapter-5-s-development-hell-resurfaces%2far-AA2jo1PI&c=10198757227102661102&mkt=en-us",
+    "title": "GTA 6 leak about chapter 5's development hell resurfaces",
+    "publisher": "bing.com",
+    "publishedAt": "2026-12-11T18:05:36.000Z",
+    "discoveredAt": "2026-12-12T05:28:16.325Z",
+    "feed": "bing-news",
+    "query": "GTA VI leak",
+    "suggestedTier": 7,
+    "reviewStatus": "needs-analyst-review",
+    "classification": {
+      "entities": [],
+      "claims": [],
+      "category": "leak",
+      "suggestedStatus": "unknown",
+      "model": "rules-only"
+    }
+  },
+  {
+    "id": "DISC-f8d1804c5e",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1cdb767b9a453aac8fe585b90a66b6&url=https%3a%2f%2fwww.playstationlifestyle.net%2f2026%2f12%2f10%2fgta-6-online-multiplayer-release-date-window-leak&c=9154950421125685645&mkt=en-us",
+    "title": "GTA 6 Online Report Leaks Multiplayer Release Date Window",
+    "publisher": "bing.com",
+    "publishedAt": "2026-12-10T09:16:00.000Z",
+    "discoveredAt": "2026-12-12T05:28:16.325Z",
+    "feed": "bing-news",
+    "query": "GTA 6 leak",
+    "suggestedTier": 7,
+    "reviewStatus": "needs-analyst-review",
+    "classification": {
+      "entities": [],
+      "claims": [],
+      "category": "leak",
+      "suggestedStatus": "unknown",
+      "model": "rules-only"
+    }
   }
 ]
