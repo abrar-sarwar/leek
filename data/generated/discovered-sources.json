@@ -61227,5 +61227,127 @@
       "suggestedStatus": "unknown",
       "model": "rules-only"
     }
+  },
+  {
+    "id": "DISC-9764ac1e54",
+    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1Ja0tMYXpnbktnRi1sbTRuWG9xakpXanNHcGVRSVRUaEs3cVZKckhIdzdQZFRZUkJPbHJTTWZWMlBYNUlBRXEwZTBzdWtKVmkzU2dkTklrbU9nT3hC?oc=5",
+    "title": "CYBERLEEK-USD Interactive Stock Chart | CyberLeek USD Stock - Yahoo Finance",
+    "publisher": "Yahoo! Finance Canada",
+    "publishedAt": "2026-12-11T21:25:57.000Z",
+    "discoveredAt": "2026-12-12T21:47:54.508Z",
+    "feed": "google-news",
+    "query": "CyberLeek",
+    "suggestedTier": 7,
+    "reviewStatus": "needs-analyst-review",
+    "classification": {
+      "entities": [
+        "CyberLeek"
+      ],
+      "claims": [
+        "LEEK-CLM-025"
+      ],
+      "suggestedStatus": "unknown",
+      "model": "rules-only"
+    }
+  },
+  {
+    "id": "DISC-c70ee1a0f1",
+    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPM0hoSGcyUFZId0dTWlM3M1NmUkoyRWtFY2d1QzJ0ejBoM2tNalBUWjJuSGlTd281Q2xaSklBdTF1WVpTbU5URzZPdkVzOUtPMkVOSDNNcmU5cThnU0RKcFdmRWhaQVQwMjlaVlFlcFN6eWtmenNzZWxkRC1odjY4STN5TUdxNXphTk9VSjhmcWY?oc=5",
+    "title": "CyberLeek Coin Down 96% From Peak: GTA 6 Leak Token Risk",
+    "publisher": "CoinDCX",
+    "publishedAt": "2026-11-25T08:00:00.000Z",
+    "discoveredAt": "2026-12-12T21:47:54.508Z",
+    "feed": "google-news",
+    "query": "CyberLeek",
+    "suggestedTier": 7,
+    "reviewStatus": "needs-analyst-review",
+    "classification": {
+      "entities": [
+        "CyberLeek"
+      ],
+      "claims": [
+        "LEEK-CLM-015"
+      ],
+      "category": "cryptocurrency",
+      "suggestedStatus": "unknown",
+      "model": "rules-only",
+      "matchedEventId": "LEEK-EVT-051"
+    }
+  },
+  {
+    "id": "DISC-a421a16a97",
+    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQZXlXcG5UNDdTcVVGd1NpSGNYTm51ajg4b2J6U1otUXV5dHhZYVZ5bGVMM1l2YzRlelNGODU1RGQ5UkF6WEp3U2RPV0pQdHZxODBJSmpjVEh1VzFqNEpEXzY1SzcxVkxzNW5NNGY4d2l3NndpTlB2THNma096cjFHQ3VWVzVOek5wZ2haVU8tZnk2Zw?oc=5",
+    "title": "GTA 6 Leak Recap: 90 Videos, 1 Statement",
+    "publisher": "shattered.io",
+    "publishedAt": "2026-12-12T06:20:49.000Z",
+    "discoveredAt": "2026-12-12T21:47:54.508Z",
+    "feed": "google-news",
+    "query": "GTA VI leak",
+    "suggestedTier": 7,
+    "reviewStatus": "needs-analyst-review",
+    "classification": {
+      "entities": [],
+      "claims": [],
+      "category": "leak",
+      "suggestedStatus": "unknown",
+      "model": "rules-only"
+    }
+  },
+  {
+    "id": "DISC-d5137b8711",
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNWG9FSmJvUXFacDZtR3NpdzlqaWk4VHpwNFlRVUR4OElVOVVpdXhVcUJ2OG1ETGZaZjVmLXo5VnBNUFZuTy1ZV0g4bVJkNHFlR05GRkI4c3J2U0Y2N1hEdGE1MWd1R0dNZHlCeWJlZDNleTJvdzlFVVh0RHZ0NzlVYUhNMWdYb1dQblNwcS14Tm5iZGwwZm85eHl6RkJHN25w?oc=5",
+    "title": "GTA VI Game of the Year: $3.79B Launch, 8 Wins",
+    "publisher": "shattered.io",
+    "publishedAt": "2026-12-12T15:29:29.000Z",
+    "discoveredAt": "2026-12-12T21:47:54.508Z",
+    "feed": "google-news",
+    "query": "GTA VI leak",
+    "suggestedTier": 7,
+    "reviewStatus": "needs-analyst-review",
+    "classification": {
+      "entities": [],
+      "claims": [],
+      "suggestedStatus": "unknown",
+      "model": "rules-only"
+    }
+  },
+  {
+    "id": "DISC-66473428c6",
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQUEg2SXV3TnA0cnZIcHk1cUZWS1lZclJHYVFpVVh2cmhEb282bnFNVlRVT1hxc2Fqck1ZbjkyaHRRT0lQaDB0VkMyejJabkdOMnItdVhpRjg3LTFOYnhRV2F1eEU2R2prdFA5TEVhN1EzVnFTVVpCZGR0Z2VFejY3ZFVyZ2NJOEVwMUFIbEVoemhVRGl6dmJ1V0VBV2hoRlZLMUE?oc=5",
+    "title": "British hackers face prison for GTA 6 data breach and crypto thefts",
+    "publisher": "pandasecurity.com",
+    "publishedAt": "2026-12-11T07:14:36.000Z",
+    "discoveredAt": "2026-12-12T21:47:54.508Z",
+    "feed": "google-news",
+    "query": "GTA VI leak",
+    "suggestedTier": 7,
+    "reviewStatus": "needs-analyst-review",
+    "classification": {
+      "entities": [],
+      "claims": [
+        "LEEK-CLM-015"
+      ],
+      "category": "cryptocurrency",
+      "suggestedStatus": "unknown",
+      "model": "rules-only"
+    }
+  },
+  {
+    "id": "DISC-c50efea686",
+    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBiNXBQME5WX2k3NHdfaFZmQ0o3UDRoR2NOdlFJMlNfMU83dldiLThCTmlOM1p3RWpLZFlONkhXbEhiRE9nN2dHaXM4X0lnRl9HdFdCMFRZdXp5anh5OTduQWhGRG9feXQ5ZDB5cEtZV1c?oc=5",
+    "title": "Everything about GTA VI",
+    "publisher": "Peace Times Media",
+    "publishedAt": "2026-11-18T08:00:00.000Z",
+    "discoveredAt": "2026-12-12T21:47:54.508Z",
+    "feed": "google-news",
+    "query": "GTA VI leak",
+    "suggestedTier": 7,
+    "reviewStatus": "needs-analyst-review",
+    "classification": {
+      "entities": [],
+      "claims": [],
+      "suggestedStatus": "unknown",
+      "model": "rules-only"
+    }
   }
 ]
