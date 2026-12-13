@@ -61349,5 +61349,84 @@
       "suggestedStatus": "unknown",
       "model": "rules-only"
     }
+  },
+  {
+    "id": "DISC-f9857a688c",
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPaUFWbWtHREh2Z0hVT3BObzJOemk5c2hBUXhyQURpdkpQeXhJZWhfbFFXOVhOS3lUZTQ0WXFYOWM5dEZCSGNDcFNoRDh5XzY2RHRDQ0tCQklhNEtHSHVKaV9LR2Ixa0ppOHFqc0lJRkQtN2lQSVdtcWVlLWZlQ0JGYlBmekpRYWluQW5nQTN6S2ZqLWF0MzgxeEFWVVV0cXdIX3RIelZYT0g0U0U?oc=5",
+    "title": "GTA VI Game of the Year Speech: 3 Messages, 8 Awards",
+    "publisher": "shattered.io",
+    "publishedAt": "2026-12-11T12:59:23.000Z",
+    "discoveredAt": "2026-12-13T12:23:54.364Z",
+    "feed": "google-news",
+    "query": "GTA VI leak",
+    "suggestedTier": 7,
+    "reviewStatus": "needs-analyst-review",
+    "classification": {
+      "entities": [],
+      "claims": [],
+      "suggestedStatus": "unknown",
+      "model": "rules-only"
+    }
+  },
+  {
+    "id": "DISC-fadd7776ae",
+    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPeUlfZG5uTlhsSlVacjdUOW1FN2dJT0NLUmpiSEJlcFlFd0Y5VnBDZWxCRlR2cV9uQ2RpMEVzcUMtLWgwVXNYN1FuNUlualVxMGpuT1ZBb1BVdmg5Ylh3MUI0ZTZuQnFBcnkydUl1T0dWZ2R0alIyXy1HRGc3QzJWWU1zdHBCUXh2TlNZbVRKV1gycjlfUm55NVM4Q0I0S0FuQ2dzZmdnN2ZQa3AtT3dFdWtENEdVY1hzLW5ZRml3NjRHZw?oc=5",
+    "title": "GTA 6 character discusses story DLC amid report Rockstar won't rush online mode",
+    "publisher": "Notebookcheck",
+    "publishedAt": "2026-12-12T21:08:00.000Z",
+    "discoveredAt": "2026-12-13T12:23:54.364Z",
+    "feed": "google-news",
+    "query": "GTA 6 leak",
+    "suggestedTier": 7,
+    "reviewStatus": "needs-analyst-review",
+    "classification": {
+      "entities": [
+        "Rockstar Games"
+      ],
+      "claims": [
+        "LEEK-CLM-029"
+      ],
+      "suggestedStatus": "unknown",
+      "model": "rules-only"
+    }
+  },
+  {
+    "id": "DISC-892308b11b",
+    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1zcEo4VDdvc0xZSTR6aERRM1ctRFdwUHBKR3BIbjNwemdMMFU0VWRlcUE3MmR2NGxoMUdMWlFWbXBXQ1AwMTAyT1BXYm1PamJHRXFGWXk4Rl83WnczWEE0ZzE4RVpXc1U0d2NERGNXWWdWN05CZFhGN1dB?oc=5",
+    "title": "GTA 6 Pushed This Prediction Market to 69 Percent: Will a Post-2023 Game Crack the All-Time Top 10 by December 31?",
+    "publisher": "shattered.io",
+    "publishedAt": "2026-12-11T22:57:00.000Z",
+    "discoveredAt": "2026-12-13T12:23:54.364Z",
+    "feed": "google-news",
+    "query": "GTA 6 leak",
+    "suggestedTier": 7,
+    "reviewStatus": "needs-analyst-review",
+    "classification": {
+      "entities": [],
+      "claims": [],
+      "suggestedStatus": "unknown",
+      "model": "rules-only"
+    }
+  },
+  {
+    "id": "DISC-99cce900fa",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1e8e5f5c944d8d8d666a0d2d6ef41e&url=https%3a%2f%2fwww.msn.com%2fen-us%2fgaming%2fgaming-platforms%2ffake-gta-vi-pc-installers-seen-distributing-infostealers-and-backdoors%2far-AA2jq02g&c=17058375445141774519&mkt=en-us",
+    "title": "Fake GTA VI PC installers seen distributing infostealers and backdoors",
+    "publisher": "bing.com",
+    "publishedAt": "2026-12-12T06:00:00.000Z",
+    "discoveredAt": "2026-12-13T12:23:54.364Z",
+    "feed": "bing-news",
+    "query": "CyberLeek",
+    "suggestedTier": 7,
+    "reviewStatus": "needs-analyst-review",
+    "classification": {
+      "entities": [],
+      "claims": [
+        "LEEK-CLM-004"
+      ],
+      "category": "misinformation",
+      "suggestedStatus": "unknown",
+      "model": "rules-only"
+    }
   }
 ]
