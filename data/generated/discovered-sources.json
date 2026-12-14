@@ -61428,5 +61428,85 @@
       "suggestedStatus": "unknown",
       "model": "rules-only"
     }
+  },
+  {
+    "id": "DISC-062afa349c",
+    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNRUl1TFBaQWZaU3p0am5fbHk4c2NOX2lKaEhXd05jRlF0cTMwc01BbXA5a2F2UmkyR2tfWEhDYUlFeUllM1RSSzNLQVRQd3BPQmNtUm4yWTFRdVg0eFVqOXp2UUFhckpjcVhpVTVfajI3c2E0Z1pxWU1ZbVdmY0tfMFYtQkpyaXc1TUVzaHJkTXE?oc=5",
+    "title": "GTA 6 Liberty City DLC: 0 Announced, 192 GB Leak",
+    "publisher": "shattered.io",
+    "publishedAt": "2026-12-13T23:01:15.000Z",
+    "discoveredAt": "2026-12-14T07:30:01.890Z",
+    "feed": "google-news",
+    "query": "GTA VI leak",
+    "suggestedTier": 7,
+    "reviewStatus": "needs-analyst-review",
+    "classification": {
+      "entities": [],
+      "claims": [],
+      "category": "leak",
+      "suggestedStatus": "unknown",
+      "model": "rules-only"
+    }
+  },
+  {
+    "id": "DISC-48491a9157",
+    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNYXJhY2ZvZ0g3YkUwMFpkYkxaaFBvZThrc1VOczJ5ZU00LWJqUmpiWmdpeXRyTlpkOEx4M213aFRVZENFT2RUUUx2azB5SlIyXzU0ekQ4aTM5a0trRkJuUEhuV1R4dHhJWlF2R3N4LVN2a0l4bU9nX2pzSDVsS21fY29YcE5kdDVuRFRZVkgtaWtKSFBMR1F5azlR?oc=5",
+    "title": "Fans finish GTA 6 on PC using a leaked Xbox build",
+    "publisher": "Notebookcheck",
+    "publishedAt": "2026-12-13T13:04:00.000Z",
+    "discoveredAt": "2026-12-14T07:30:01.890Z",
+    "feed": "google-news",
+    "query": "GTA 6 leak",
+    "suggestedTier": 7,
+    "reviewStatus": "needs-analyst-review",
+    "classification": {
+      "entities": [],
+      "claims": [
+        "LEEK-CLM-006"
+      ],
+      "category": "leak",
+      "suggestedStatus": "unknown",
+      "model": "rules-only"
+    }
+  },
+  {
+    "id": "DISC-10b6b3b6c0",
+    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBjT3BqMS1PeGdwSFd0eXJUbHhiWEtrR09valVRdGM2Z05LMHZLN3VyWE5YSUpvZUFXRDRQS2pUaTBNYUI5WGVKc1FWMVEzNXRCQl9WSGR1cjFZdGFiTDZrM2dqN2NNQU5HaTVCcmhldklrTTFk?oc=5",
+    "title": "GTA 6 PC Edition Rumored For An Appearance At The Game Awards",
+    "publisher": "TheGamer",
+    "publishedAt": "2026-12-09T20:21:56.000Z",
+    "discoveredAt": "2026-12-14T07:30:01.890Z",
+    "feed": "google-news",
+    "query": "GTA 6 leak",
+    "suggestedTier": 7,
+    "reviewStatus": "needs-analyst-review",
+    "classification": {
+      "entities": [],
+      "claims": [],
+      "category": "misinformation",
+      "suggestedStatus": "unknown",
+      "model": "rules-only"
+    }
+  },
+  {
+    "id": "DISC-9f5b28fca0",
+    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFByQ2FxU0hrTTY3dzNNaUtmX09kX0pqMG01M2ZkWGZvUHpxaFRxRHJZcTZGOU9EVkxMWXY5dHJjWEFXazVDS3hLU3ByZlJwcHRuTGJF?oc=5",
+    "title": "GTA 6 leaks 'just a tiny blip', says former Rockstar dev",
+    "publisher": "Tbreak UAE",
+    "publishedAt": "2026-12-11T18:26:42.000Z",
+    "discoveredAt": "2026-12-14T07:30:01.890Z",
+    "feed": "google-news",
+    "query": "GTA 6 leak",
+    "suggestedTier": 7,
+    "reviewStatus": "needs-analyst-review",
+    "classification": {
+      "entities": [
+        "Rockstar Games"
+      ],
+      "claims": [],
+      "category": "leak",
+      "suggestedStatus": "unknown",
+      "model": "rules-only"
+    }
   }
 ]
