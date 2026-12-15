@@ -61508,5 +61508,25 @@
       "suggestedStatus": "unknown",
       "model": "rules-only"
     }
+  },
+  {
+    "id": "DISC-114e72797f",
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNb2NqbDJNS1NoWi1UWHlRUnB0b0lrUVJEdDUtQUw5ZnFRV0V5cVNTUmNFQ2lrMEt5S19ZaVBTMXFKN1V0djV3OVNzVU5hU3g1U2FmQ1J6aElDZEh0RlVneXkzX2N4OVEtdWdSZHRDQ1RaNDRlbGlIY2djb2V5Y1FiTU9LVEQwbzk5SmFTYWdvU1doRFBKZzFGMk9IcEpTNHFaU1E?oc=5",
+    "title": "GTA 6 on PC \"runs\" already at 33 fps, but it's not by Rockstar",
+    "publisher": "KotaWorld",
+    "publishedAt": "2026-12-14T14:32:11.000Z",
+    "discoveredAt": "2026-12-15T09:45:59.278Z",
+    "feed": "google-news",
+    "query": "GTA 6 leak",
+    "suggestedTier": 7,
+    "reviewStatus": "needs-analyst-review",
+    "classification": {
+      "entities": [
+        "Rockstar Games"
+      ],
+      "claims": [],
+      "suggestedStatus": "unknown",
+      "model": "rules-only"
+    }
   }
 ]
