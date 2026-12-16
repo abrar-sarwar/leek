@@ -61626,5 +61626,67 @@
       "suggestedStatus": "unknown",
       "model": "rules-only"
     }
+  },
+  {
+    "id": "DISC-f27f7b4094",
+    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE8tb2J1b1BINU9vNm1JNVpqZE9YUDJ2clFOamhzTEU0MGIyYWxxR1ZKMW80b05Xa3p1TWpRdjB1QlNkUXRFdFBVZnEyY1lHYUtWUWdzckhrR1o?oc=5",
+    "title": "CYBERLEEK-USD Interactive Stock Chart | CyberLeek USD Stock",
+    "publisher": "Yahoo Finance",
+    "publishedAt": "2026-12-15T14:23:43.000Z",
+    "discoveredAt": "2026-12-16T16:52:42.252Z",
+    "feed": "google-news",
+    "query": "CyberLeek",
+    "suggestedTier": 7,
+    "reviewStatus": "needs-analyst-review",
+    "classification": {
+      "entities": [
+        "CyberLeek"
+      ],
+      "claims": [
+        "LEEK-CLM-025"
+      ],
+      "suggestedStatus": "unknown",
+      "model": "rules-only"
+    }
+  },
+  {
+    "id": "DISC-e9edec09b5",
+    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1YTGtBR29scV8wWmhIal83UWV1MWZLcmdnazNiQWJXSFI1c3ZNVWd5R2MtOGJHZlZDX21Eem02WmVRdGp4c3ExMlFmcmlNNDItZUhjT3EyMVE?oc=5",
+    "title": "CZ：未来所有硬件钱包都必须采用透明外壳",
+    "publisher": "CryptoRank",
+    "publishedAt": "2026-12-15T23:25:11.000Z",
+    "discoveredAt": "2026-12-16T16:52:42.252Z",
+    "feed": "google-news",
+    "query": "CyberLeek",
+    "suggestedTier": 7,
+    "reviewStatus": "needs-analyst-review",
+    "classification": {
+      "entities": [],
+      "claims": [
+        "LEEK-CLM-015"
+      ],
+      "category": "cryptocurrency",
+      "suggestedStatus": "unknown",
+      "model": "rules-only"
+    }
+  },
+  {
+    "id": "DISC-82daa7aba2",
+    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9SUW8taDlzYVl0dVJmMGhqdzdjakg1UTdmTF9SalRsaXc1ZVl1US0wSEtoak1WT0ZjZXZ1cDAyaGhBRUpmN2xEbkhhQzNaVDNUUnE1T2JsTkhHNmU4MXdsY0xfUVlSTS01bXZMS2N1Y2haVlNK?oc=5",
+    "title": "GTA 6 Leaks Suggest Liberty City Expansion, Massive Online Mode, and a Possible 2027 Release",
+    "publisher": "NoobFeed",
+    "publishedAt": "2026-12-10T08:00:00.000Z",
+    "discoveredAt": "2026-12-16T16:52:42.252Z",
+    "feed": "google-news",
+    "query": "GTA VI leak",
+    "suggestedTier": 7,
+    "reviewStatus": "needs-analyst-review",
+    "classification": {
+      "entities": [],
+      "claims": [],
+      "category": "leak",
+      "suggestedStatus": "unknown",
+      "model": "rules-only"
+    }
   }
 ]
