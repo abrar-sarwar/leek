@@ -19078,5 +19078,41 @@
     "suggestedStatus": "unknown",
     "reviewStatus": "needs-analyst-review",
     "note": "Rules-only classification. Confirm the event date from the article body before promoting; the reportedAt value is the publication time, not the event time."
+  },
+  {
+    "id": "PEND-204bc2ba3e",
+    "title": "GTA 6: How to Get Lucia and Jason’s 2022 Leak Outfits",
+    "reportedAt": "2026-12-15T12:56:37.000Z",
+    "category": "leak",
+    "sourceUrls": [
+      "https://news.google.com/rss/articles/CBMiigFBVV95cUxQZ1B4MEIxYVh6M1h6V1luSUM2N2NXRm5RNGdBRk9yNlpJNnlTcTBQUHdpcGhxSVZUYnNKbHlVTEdWM0tSSXVtV0dyV1FKWHNtMnN6X19rZXN0SldEbkVhX2ZieFhWWkJNV2VSLV85d1A2UXFEYUt5bXVFalNWak54d2VVLTNqdm8xeUE?oc=5"
+    ],
+    "suggestedStatus": "unknown",
+    "reviewStatus": "needs-analyst-review",
+    "note": "Rules-only classification. Confirm the event date from the article body before promoting; the reportedAt value is the publication time, not the event time."
+  },
+  {
+    "id": "PEND-cac36a468e",
+    "title": "Cyberleek Threatens To Leak Grand Theft Auto 6 If Rockstar Won’t Release Physical Edition",
+    "reportedAt": "2026-10-13T07:00:00.000Z",
+    "category": "leak",
+    "sourceUrls": [
+      "https://news.google.com/rss/articles/CBMilAFBVV95cUxNWWFkbXYtTHdFeTBmZ2xTSmlBcTltSm5pR3ZZVUdJZXFiTkxvelVQZDE3YkVWRkpuY1o2MlVNUWNJSE4taGs2eVpxZGtlWjBCSXZXaGotd1hEcElOVDVPamE5TmsweFhtT3VPbl8wRlhCWG1CYXNsVVZTWTNVVFVfbnVGbjV6TlJPemtzQ2FBRkJhcHUt?oc=5"
+    ],
+    "suggestedStatus": "unknown",
+    "reviewStatus": "needs-analyst-review",
+    "note": "Rules-only classification. Confirm the event date from the article body before promoting; the reportedAt value is the publication time, not the event time."
+  },
+  {
+    "id": "PEND-fd8ceffeeb",
+    "title": "All The New Details We Spotted In The Leaked GTA 6 Videos: Six-Star Wanted Level, Fueling Up Cars, Nudity, Fishing, And A Stamina Meter",
+    "reportedAt": "2026-08-24T09:20:00.000Z",
+    "category": "leak",
+    "sourceUrls": [
+      "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2224fff22e4cc7b4c97d10e2402f74&url=https%3a%2f%2fkotaku.com%2fall-the-new-details-we-spotted-in-the-leaked-gta-6-videos-six-star-wanted-level-gas-meter-improved-combat-boosting-stats-with-basketball-2000725524&c=3547777986377615290&mkt=en-us"
+    ],
+    "suggestedStatus": "unknown",
+    "reviewStatus": "needs-analyst-review",
+    "note": "Rules-only classification. Confirm the event date from the article body before promoting; the reportedAt value is the publication time, not the event time."
   }
 ]

@@ -61528,5 +61528,103 @@
       "suggestedStatus": "unknown",
       "model": "rules-only"
     }
+  },
+  {
+    "id": "DISC-204bc2ba3e",
+    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQZ1B4MEIxYVh6M1h6V1luSUM2N2NXRm5RNGdBRk9yNlpJNnlTcTBQUHdpcGhxSVZUYnNKbHlVTEdWM0tSSXVtV0dyV1FKWHNtMnN6X19rZXN0SldEbkVhX2ZieFhWWkJNV2VSLV85d1A2UXFEYUt5bXVFalNWak54d2VVLTNqdm8xeUE?oc=5",
+    "title": "GTA 6: How to Get Lucia and Jason’s 2022 Leak Outfits",
+    "publisher": "DualShockers",
+    "publishedAt": "2026-12-15T12:56:37.000Z",
+    "discoveredAt": "2026-12-16T05:43:22.505Z",
+    "feed": "google-news",
+    "query": "GTA VI leak",
+    "suggestedTier": 7,
+    "reviewStatus": "needs-analyst-review",
+    "classification": {
+      "entities": [],
+      "claims": [
+        "LEEK-CLM-029"
+      ],
+      "category": "leak",
+      "suggestedStatus": "unknown",
+      "model": "rules-only"
+    }
+  },
+  {
+    "id": "DISC-cac36a468e",
+    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNWWFkbXYtTHdFeTBmZ2xTSmlBcTltSm5pR3ZZVUdJZXFiTkxvelVQZDE3YkVWRkpuY1o2MlVNUWNJSE4taGs2eVpxZGtlWjBCSXZXaGotd1hEcElOVDVPamE5TmsweFhtT3VPbl8wRlhCWG1CYXNsVVZTWTNVVFVfbnVGbjV6TlJPemtzQ2FBRkJhcHUt?oc=5",
+    "title": "Cyberleek Threatens To Leak Grand Theft Auto 6 If Rockstar Won’t Release Physical Edition",
+    "publisher": "Yahoo Tech",
+    "publishedAt": "2026-10-13T07:00:00.000Z",
+    "discoveredAt": "2026-12-16T05:43:22.505Z",
+    "feed": "google-news",
+    "query": "Rockstar CyberLeek",
+    "suggestedTier": 7,
+    "reviewStatus": "needs-analyst-review",
+    "classification": {
+      "entities": [
+        "CyberLeek",
+        "Rockstar Games"
+      ],
+      "claims": [],
+      "category": "leak",
+      "suggestedStatus": "unknown",
+      "model": "rules-only"
+    }
+  },
+  {
+    "id": "DISC-e906d28f40",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOZld5NEdSZUljS1NXN1Y0S0l2WnBjZ0V2X0d1Z2o4SmlPV0w4SlZDc3hpMkh5OER1NTZZTW0zR3ZLbFRKa3JEeUYxVW02cUR1R3Q3cEJjRWpvUjhUODdnb3FDU29ZSmh4d3ltdFBuN0l2MjgzaWo5RHZUdTVRQzl4cHkxdnpnZlo5cmxFYUdfMHVpUEMxemNEOHhXUU5mbTFPZ3FnSlRtS3g?oc=5",
+    "title": "GTA 6 hacker sentenced to seven years in prison, but released on the same day",
+    "publisher": "Neowin",
+    "publishedAt": "2026-11-23T08:00:00.000Z",
+    "discoveredAt": "2026-12-16T05:43:22.505Z",
+    "feed": "google-news",
+    "query": "CyberLeek arrest",
+    "suggestedTier": 7,
+    "reviewStatus": "needs-analyst-review",
+    "classification": {
+      "entities": [],
+      "claims": [],
+      "suggestedStatus": "unknown",
+      "model": "rules-only"
+    }
+  },
+  {
+    "id": "DISC-009835f430",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2224fff22e4cc7b4c97d10e2402f74&url=https%3a%2f%2fwww.forbes.com%2fsites%2fbrianmazique%2f2026%2f12%2f15%2fgta-5-got-gta-online-two-weeks-after-launch-sources-say-gta-6s-online-mode-might-not-arrive-until-summer-2027%2f&c=12822154252234305665&mkt=en-us",
+    "title": "GTA 5 Got GTA Online Two Weeks After Launch, Sources Say GTA 6’s Online Mode Might Not Arrive Until Summer 2027",
+    "publisher": "bing.com",
+    "publishedAt": "2026-12-15T07:00:00.000Z",
+    "discoveredAt": "2026-12-16T05:43:22.505Z",
+    "feed": "bing-news",
+    "query": "GTA 6 leak",
+    "suggestedTier": 7,
+    "reviewStatus": "needs-analyst-review",
+    "classification": {
+      "entities": [],
+      "claims": [],
+      "suggestedStatus": "unknown",
+      "model": "rules-only"
+    }
+  },
+  {
+    "id": "DISC-fd8ceffeeb",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2224fff22e4cc7b4c97d10e2402f74&url=https%3a%2f%2fkotaku.com%2fall-the-new-details-we-spotted-in-the-leaked-gta-6-videos-six-star-wanted-level-gas-meter-improved-combat-boosting-stats-with-basketball-2000725524&c=3547777986377615290&mkt=en-us",
+    "title": "All The New Details We Spotted In The Leaked GTA 6 Videos: Six-Star Wanted Level, Fueling Up Cars, Nudity, Fishing, And A Stamina Meter",
+    "publisher": "bing.com",
+    "publishedAt": "2026-08-24T09:20:00.000Z",
+    "discoveredAt": "2026-12-16T05:43:22.505Z",
+    "feed": "bing-news",
+    "query": "GTA 6 leak",
+    "suggestedTier": 7,
+    "reviewStatus": "needs-analyst-review",
+    "classification": {
+      "entities": [],
+      "claims": [],
+      "category": "leak",
+      "suggestedStatus": "unknown",
+      "model": "rules-only"
+    }
   }
 ]

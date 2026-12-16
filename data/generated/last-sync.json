@@ -1,5 +1,5 @@
 {
-  "ranAt": "2026-12-15T09:45:59.278Z",
+  "ranAt": "2026-12-16T05:43:22.505Z",
   "feeds": [
     {
       "name": "google-news:CyberLeek",
@@ -13,9 +13,8 @@
     },
     {
       "name": "google-news:GTA VI leak",
-      "ok": false,
-      "items": 0,
-      "error": "HTTP 429"
+      "ok": true,
+      "items": 100
     },
     {
       "name": "google-news:GTA 6 leak",
@@ -40,7 +39,7 @@
     {
       "name": "google-news:CyberLeek Discord",
       "ok": true,
-      "items": 58
+      "items": 59
     },
     {
       "name": "google-news:CyberLeek subpoena",
@@ -49,9 +48,8 @@
     },
     {
       "name": "google-news:CyberLeek dead man switch",
-      "ok": false,
-      "items": 0,
-      "error": "HTTP 429"
+      "ok": true,
+      "items": 40
     },
     {
       "name": "google-news:CyberLeek arrest",
@@ -60,19 +58,18 @@
     },
     {
       "name": "google-news:CyberLeek $CYBERLEEK",
-      "ok": false,
-      "items": 0,
-      "error": "HTTP 429"
+      "ok": true,
+      "items": 24
     },
     {
       "name": "bing-news:CyberLeek",
       "ok": true,
-      "items": 11
+      "items": 12
     },
     {
       "name": "bing-news:Cyberleek",
       "ok": true,
-      "items": 11
+      "items": 12
     },
     {
       "name": "bing-news:GTA VI leak",
@@ -88,7 +85,7 @@
       "name": "gdelt",
       "ok": false,
       "items": 0,
-      "error": "fetch failed"
+      "error": "HTTP 429"
     },
     {
       "name": "courtlistener",
@@ -97,8 +94,8 @@
       "error": "HTTP 401"
     }
   ],
-  "discovered": 2943,
-  "newSinceLastRun": 1,
-  "pending": 1590,
+  "discovered": 2948,
+  "newSinceLastRun": 5,
+  "pending": 1593,
   "analysisMode": "rules-only"
 }
