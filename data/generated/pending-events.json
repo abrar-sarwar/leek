@@ -19126,5 +19126,17 @@
     "suggestedStatus": "unknown",
     "reviewStatus": "needs-analyst-review",
     "note": "Rules-only classification. Confirm the event date from the article body before promoting; the reportedAt value is the publication time, not the event time."
+  },
+  {
+    "id": "PEND-34a79dfce0",
+    "title": "Take-Two Targets 9 More Unofficial GTA 6 PC Ports",
+    "reportedAt": "2026-12-16T08:12:00.000Z",
+    "category": "legal",
+    "sourceUrls": [
+      "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2324341328429b9d242e1f61219a0d&url=https%3a%2f%2fpowerupgaming.co.uk%2f2026%2f12%2f16%2ftake-two-targets-unofficial-gta-6-pc-ports%2f&c=10521423525754076093&mkt=en-us"
+    ],
+    "suggestedStatus": "unknown",
+    "reviewStatus": "needs-analyst-review",
+    "note": "Rules-only classification. Confirm the event date from the article body before promoting; the reportedAt value is the publication time, not the event time."
   }
 ]

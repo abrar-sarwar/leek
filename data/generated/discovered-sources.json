@@ -61688,5 +61688,70 @@
       "suggestedStatus": "unknown",
       "model": "rules-only"
     }
+  },
+  {
+    "id": "DISC-0c46967f2a",
+    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPU2QxVm01ejUtRXNVZlZiQTBYWGd0LWJIUHNjeldBX2NVcnNNaTRoMThQXzQzRmJzVVFGdjF1V1gxMFo0ZzlCU3BRMmtSaUhzUGxCOHFlbUFHSG1xRnZIaC0xXzlXUWd6a1RzeUpLdW5IV2M0X1pDUk9jZFlOVDBzb2Ziem5xX1cyNFdiUE5odXJlNUEyMVZGelNfTDNvRlZZNVBCLTZKeXVXTnAza2wtWVh5cjV1N2ZhbGxVVnczbWJ0MjJyZXhzOEs4d2g?oc=5",
+    "title": "GTA 6 Leaker Withholds Executable, Sets $15M Token Market Cap Threshold",
+    "publisher": "TradingView",
+    "publishedAt": "2026-11-21T08:00:00.000Z",
+    "discoveredAt": "2026-12-16T23:52:15.421Z",
+    "feed": "google-news",
+    "query": "CyberLeek",
+    "suggestedTier": 7,
+    "reviewStatus": "needs-analyst-review",
+    "classification": {
+      "entities": [],
+      "claims": [
+        "LEEK-CLM-015"
+      ],
+      "category": "cryptocurrency",
+      "suggestedStatus": "unknown",
+      "model": "rules-only",
+      "matchedEventId": "LEEK-EVT-018"
+    }
+  },
+  {
+    "id": "DISC-c230bf2d0f",
+    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQYUY0dE53XzdpUHFiRGRwUjZqam9uZVU5VEhUVXdzMmxxLVVyTmhsVjZoVkp6Qm5mWDFjWWZOMWh3V0lBTVV4Rl9pdnp4NklCeHJXa3hFSEtPOEJpaHB2S1dEMFRwQ1pVbGNCUzlYVzQyUHNmbkF0b3pfeWxCVENJSEpBdlBNVjc4VGE3NGViU3RmRzBC?oc=5",
+    "title": "Older Version Of Jason And Lucia Are Roaming 'GTA VI;'",
+    "publisher": "BroBible",
+    "publishedAt": "2026-11-30T08:00:00.000Z",
+    "discoveredAt": "2026-12-16T23:52:15.421Z",
+    "feed": "google-news",
+    "query": "GTA VI leak",
+    "suggestedTier": 7,
+    "reviewStatus": "needs-analyst-review",
+    "classification": {
+      "entities": [],
+      "claims": [
+        "LEEK-CLM-029"
+      ],
+      "suggestedStatus": "unknown",
+      "model": "rules-only"
+    }
+  },
+  {
+    "id": "DISC-34a79dfce0",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2324341328429b9d242e1f61219a0d&url=https%3a%2f%2fpowerupgaming.co.uk%2f2026%2f12%2f16%2ftake-two-targets-unofficial-gta-6-pc-ports%2f&c=10521423525754076093&mkt=en-us",
+    "title": "Take-Two Targets 9 More Unofficial GTA 6 PC Ports",
+    "publisher": "bing.com",
+    "publishedAt": "2026-12-16T08:12:00.000Z",
+    "discoveredAt": "2026-12-16T23:52:15.421Z",
+    "feed": "bing-news",
+    "query": "GTA VI leak",
+    "suggestedTier": 7,
+    "reviewStatus": "needs-analyst-review",
+    "classification": {
+      "entities": [
+        "Take-Two Interactive"
+      ],
+      "claims": [
+        "LEEK-CLM-023"
+      ],
+      "category": "legal",
+      "suggestedStatus": "unknown",
+      "model": "rules-only"
+    }
   }
 ]
