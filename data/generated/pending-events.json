@@ -19138,5 +19138,17 @@
     "suggestedStatus": "unknown",
     "reviewStatus": "needs-analyst-review",
     "note": "Rules-only classification. Confirm the event date from the article body before promoting; the reportedAt value is the publication time, not the event time."
+  },
+  {
+    "id": "PEND-f1aeda2928",
+    "title": "GTA 6 Lucia Leak Outfit: 3 Items, $37 for 2 Pieces",
+    "reportedAt": "2026-12-17T00:56:57.000Z",
+    "category": "leak",
+    "sourceUrls": [
+      "https://news.google.com/rss/articles/CBMilAFBVV95cUxNNHR4ck1xb1ZVTWwzc1UwZXhXeDBUWEZHd0RVdFp5elV0c09ZV2lzM2lEbEsxQVhKVUM2cWc0bjdtNHE2NzQ2WkhqZGVTczBrVGljeUNTa0ZPZGd1SzZZcW1CYk14R3N0YUxlYU1lUHB4WkVsTWNLRW42R29GUG5KXzc3SEFtaklPeHpfMWR1b3BkNk45?oc=5"
+    ],
+    "suggestedStatus": "unknown",
+    "reviewStatus": "needs-analyst-review",
+    "note": "Rules-only classification. Confirm the event date from the article body before promoting; the reportedAt value is the publication time, not the event time."
   }
 ]

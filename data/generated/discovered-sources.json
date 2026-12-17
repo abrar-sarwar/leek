@@ -61753,5 +61753,26 @@
       "suggestedStatus": "unknown",
       "model": "rules-only"
     }
+  },
+  {
+    "id": "DISC-f1aeda2928",
+    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNNHR4ck1xb1ZVTWwzc1UwZXhXeDBUWEZHd0RVdFp5elV0c09ZV2lzM2lEbEsxQVhKVUM2cWc0bjdtNHE2NzQ2WkhqZGVTczBrVGljeUNTa0ZPZGd1SzZZcW1CYk14R3N0YUxlYU1lUHB4WkVsTWNLRW42R29GUG5KXzc3SEFtaklPeHpfMWR1b3BkNk45?oc=5",
+    "title": "GTA 6 Lucia Leak Outfit: 3 Items, $37 for 2 Pieces",
+    "publisher": "shattered.io",
+    "publishedAt": "2026-12-17T00:56:57.000Z",
+    "discoveredAt": "2026-12-17T05:08:13.702Z",
+    "feed": "google-news",
+    "query": "GTA VI leak",
+    "suggestedTier": 7,
+    "reviewStatus": "needs-analyst-review",
+    "classification": {
+      "entities": [],
+      "claims": [
+        "LEEK-CLM-029"
+      ],
+      "category": "leak",
+      "suggestedStatus": "unknown",
+      "model": "rules-only"
+    }
   }
 ]
