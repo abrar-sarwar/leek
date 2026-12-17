@@ -8094,5 +8094,13 @@
     "domains": [
       "bing.com"
     ]
+  },
+  {
+    "date": "2026-12-17",
+    "feed": "google-news:GTA 6 leak",
+    "count": 2,
+    "domains": [
+      "news.google.com"
+    ]
   }
 ]

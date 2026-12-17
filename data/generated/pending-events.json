@@ -19162,5 +19162,17 @@
     "suggestedStatus": "unknown",
     "reviewStatus": "needs-analyst-review",
     "note": "Rules-only classification. Confirm the event date from the article body before promoting; the reportedAt value is the publication time, not the event time."
+  },
+  {
+    "id": "PEND-a917f84950",
+    "title": "'Sit Tight for the Official PC Version' — Nexus Mods Calls for Patience as GTA 6 Mod Clips Go Viral Across Social Media",
+    "reportedAt": "2026-12-17T13:25:06.000Z",
+    "category": "leak",
+    "sourceUrls": [
+      "https://news.google.com/rss/articles/CBMid0FVX3lxTE05Z0oxOHFyNk1IMnU4UTdrclZHSEZVWHU1WEQ0NUV6OXNUdmlOeG1fOG1mcVVzeDFLdjQwZGNMeVpvbEkwemVTQVFXUHJXekhWc3FJUmphN2dNVTlPQW5EUVo0OGJ3QjNrelB5MDdYX0FMRFk3QzdZ?oc=5"
+    ],
+    "suggestedStatus": "unknown",
+    "reviewStatus": "needs-analyst-review",
+    "note": "Rules-only classification. Confirm the event date from the article body before promoting; the reportedAt value is the publication time, not the event time."
   }
 ]

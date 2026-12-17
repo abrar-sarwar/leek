@@ -61831,5 +61831,44 @@
       "suggestedStatus": "unknown",
       "model": "rules-only"
     }
+  },
+  {
+    "id": "DISC-a917f84950",
+    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE05Z0oxOHFyNk1IMnU4UTdrclZHSEZVWHU1WEQ0NUV6OXNUdmlOeG1fOG1mcVVzeDFLdjQwZGNMeVpvbEkwemVTQVFXUHJXekhWc3FJUmphN2dNVTlPQW5EUVo0OGJ3QjNrelB5MDdYX0FMRFk3QzdZ?oc=5",
+    "title": "'Sit Tight for the Official PC Version' — Nexus Mods Calls for Patience as GTA 6 Mod Clips Go Viral Across Social Media",
+    "publisher": "IGN",
+    "publishedAt": "2026-12-17T13:25:06.000Z",
+    "discoveredAt": "2026-12-17T21:53:47.457Z",
+    "feed": "google-news",
+    "query": "GTA 6 leak",
+    "suggestedTier": 7,
+    "reviewStatus": "needs-analyst-review",
+    "classification": {
+      "entities": [],
+      "claims": [
+        "LEEK-CLM-007"
+      ],
+      "category": "leak",
+      "suggestedStatus": "unknown",
+      "model": "rules-only"
+    }
+  },
+  {
+    "id": "DISC-54402e9153",
+    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNY3loYV9MY2tZTTBaUkpaZDZ6Mjg4R2EweGRhN01EV3h3bjRSbWwzOFlvR0tNYXB1eDY1X2RkRmR6ZzROSXJRbFBQZUNKaWdRVVpfU1dXZHJfb0gwa3NraTRJdW1VbjhiVlRsZlRnemJ5M2ZrbjdYSnBMNWtiSEs1c24tTFdXSmtt?oc=5",
+    "title": "GTA 6 Mod Brings Red Dead Redemption 2’s Arthur Morgan Into the Modern Crime World",
+    "publisher": "www.techtimes.co.uk",
+    "publishedAt": "2026-12-17T13:18:05.000Z",
+    "discoveredAt": "2026-12-17T21:53:47.457Z",
+    "feed": "google-news",
+    "query": "GTA 6 leak",
+    "suggestedTier": 7,
+    "reviewStatus": "needs-analyst-review",
+    "classification": {
+      "entities": [],
+      "claims": [],
+      "suggestedStatus": "unknown",
+      "model": "rules-only"
+    }
   }
 ]
