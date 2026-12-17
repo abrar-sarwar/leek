@@ -61774,5 +61774,62 @@
       "suggestedStatus": "unknown",
       "model": "rules-only"
     }
+  },
+  {
+    "id": "DISC-e63d6fc7d5",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1DdjBMX2dnLTZPTUZBRTU0Q0pfdm96cHVVUFdXQ3g0bjlLRk14VWtsTFFBN2dkQVpwZ1ozbGxZUi05OG5RdTB2VXJEb3JFXy1UYVl0eVktQlRHV1Z5aHFPd1FtM3NIakFSemtQTg?oc=5",
+    "title": "The Elder Scrolls 6 Leaked Loading Times Seem Too Good To Be True",
+    "publisher": "ScreenRant",
+    "publishedAt": "2026-12-16T17:38:13.000Z",
+    "discoveredAt": "2026-12-17T12:38:42.277Z",
+    "feed": "google-news",
+    "query": "GTA 6 leak",
+    "suggestedTier": 7,
+    "reviewStatus": "needs-analyst-review",
+    "classification": {
+      "entities": [],
+      "claims": [],
+      "category": "leak",
+      "suggestedStatus": "unknown",
+      "model": "rules-only"
+    }
+  },
+  {
+    "id": "DISC-b0184fbc1d",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b23d7d64fe0415b94f5a01d3e53abf5&url=https%3a%2f%2fwww.msn.com%2fen-us%2fnews%2fother%2fthe-5-biggest-gta-6-moments-of-2026%2far-AA2jxpFa&c=6535352229051027095&mkt=en-us",
+    "title": "The 5 biggest 'GTA 6' moments of 2026",
+    "publisher": "bing.com",
+    "publishedAt": "2026-12-14T02:00:00.000Z",
+    "discoveredAt": "2026-12-17T12:38:42.277Z",
+    "feed": "bing-news",
+    "query": "CyberLeek",
+    "suggestedTier": 7,
+    "reviewStatus": "needs-analyst-review",
+    "classification": {
+      "entities": [],
+      "claims": [],
+      "suggestedStatus": "unknown",
+      "model": "rules-only"
+    }
+  },
+  {
+    "id": "DISC-71ebe5d3e0",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b23d7d6040a4d4daf1906eefbe4c906&url=https%3a%2f%2fwww.rockpapershotgun.com%2favoid-sloppy-unofficial-gta-6-ports-nexus-mods-advise-those-keen-to-add-their-own-twists-to-rockstars-crimsim-as-foundations-for-modding-the-real-deal-are-laid&c=8752950233453991266&mkt=en-us",
+    "title": "Avoid sloppy unofficial GTA 6 ports, Nexus Mods advise those keen to add their own twists to Rockstar's crimsim as foundations for modding the real deal are laid",
+    "publisher": "bing.com",
+    "publishedAt": "2026-12-17T02:27:00.000Z",
+    "discoveredAt": "2026-12-17T12:38:42.277Z",
+    "feed": "bing-news",
+    "query": "GTA VI leak",
+    "suggestedTier": 7,
+    "reviewStatus": "needs-analyst-review",
+    "classification": {
+      "entities": [
+        "Rockstar Games"
+      ],
+      "claims": [],
+      "suggestedStatus": "unknown",
+      "model": "rules-only"
+    }
   }
 ]

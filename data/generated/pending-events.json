@@ -19150,5 +19150,17 @@
     "suggestedStatus": "unknown",
     "reviewStatus": "needs-analyst-review",
     "note": "Rules-only classification. Confirm the event date from the article body before promoting; the reportedAt value is the publication time, not the event time."
+  },
+  {
+    "id": "PEND-e63d6fc7d5",
+    "title": "The Elder Scrolls 6 Leaked Loading Times Seem Too Good To Be True",
+    "reportedAt": "2026-12-16T17:38:13.000Z",
+    "category": "leak",
+    "sourceUrls": [
+      "https://news.google.com/rss/articles/CBMibEFVX3lxTE1DdjBMX2dnLTZPTUZBRTU0Q0pfdm96cHVVUFdXQ3g0bjlLRk14VWtsTFFBN2dkQVpwZ1ozbGxZUi05OG5RdTB2VXJEb3JFXy1UYVl0eVktQlRHV1Z5aHFPd1FtM3NIakFSemtQTg?oc=5"
+    ],
+    "suggestedStatus": "unknown",
+    "reviewStatus": "needs-analyst-review",
+    "note": "Rules-only classification. Confirm the event date from the article body before promoting; the reportedAt value is the publication time, not the event time."
   }
 ]
