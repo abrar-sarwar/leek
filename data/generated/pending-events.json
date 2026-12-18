@@ -19186,5 +19186,41 @@
     "suggestedStatus": "unknown",
     "reviewStatus": "needs-analyst-review",
     "note": "Rules-only classification. Confirm the event date from the article body before promoting; the reportedAt value is the publication time, not the event time."
+  },
+  {
+    "id": "PEND-92facceff3",
+    "title": "GTA 6 Could Hit PC By March If Sony's DualSense Leak Proves True",
+    "reportedAt": "2026-12-18T18:30:00.000Z",
+    "category": "leak",
+    "sourceUrls": [
+      "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBva0FJZUlBVml1QzRHTnRWRkNuZXFyMjNkclViYTFoX2pNTmhtS2FpTS1mT3BLR0Rzb1VVUnV6bXNhLTZLOFBaLWJtX0ZYaXY5VUlXZzBWQUhrLXRyQXhMcGMxMDNKVFU?oc=5"
+    ],
+    "suggestedStatus": "unknown",
+    "reviewStatus": "needs-analyst-review",
+    "note": "Rules-only classification. Confirm the event date from the article body before promoting; the reportedAt value is the publication time, not the event time."
+  },
+  {
+    "id": "PEND-2478c2ec72",
+    "title": "Xbox admits it banned GTA VI players for earning an achievement with profanity",
+    "reportedAt": "2026-12-14T07:46:57.000Z",
+    "category": "leak",
+    "sourceUrls": [
+      "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPcWdteFU0bG1GSWc2MUtkVzdERUVoMnFNZjhUYmszVDIwYVY4OG5XejVKVGdoTzR1Rm9WQUh0S01VSzdUWEUzSmZGRzNTZ1NmWS01R0V1SFRrVXhHSWhHakxEX0ozQ1dXdFdReEpHZEt0SWx1MmNRMy16SGY5Z24xNlYzME1LRXdZTWhYQUx0MGNXdE04YTlGMVFlRVprb1hyV3lnTTNWWUdlQQ?oc=5"
+    ],
+    "suggestedStatus": "unknown",
+    "reviewStatus": "needs-analyst-review",
+    "note": "Rules-only classification. Confirm the event date from the article body before promoting; the reportedAt value is the publication time, not the event time."
+  },
+  {
+    "id": "PEND-3253c1872e",
+    "title": "Pokémon Winds and Waves Map Leak: 100 Islands Unconfirmed",
+    "reportedAt": "2026-12-16T04:31:50.000Z",
+    "category": "leak",
+    "sourceUrls": [
+      "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPM0RfbkxHQ3dhSy1CVjNNdGZhY0VxQk5WWGZudW9SYjdLQlpRcTVRRmRNSlllbDRVdUpoNm52Umk4OVNIejVFQ2hROS14MVlfbmk5bHFJT2tTOExGUTRvWVlyYTBOaDdXSVEtVWxFVm1KcjdTOEpLTVdnMnMxUnlsU1NSWnluY19x?oc=5"
+    ],
+    "suggestedStatus": "unknown",
+    "reviewStatus": "needs-analyst-review",
+    "note": "Rules-only classification. Confirm the event date from the article body before promoting; the reportedAt value is the publication time, not the event time."
   }
 ]

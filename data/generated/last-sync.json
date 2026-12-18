@@ -1,5 +1,5 @@
 {
-  "ranAt": "2026-12-18T12:14:58.004Z",
+  "ranAt": "2026-12-18T21:42:55.215Z",
   "feeds": [
     {
       "name": "google-news:CyberLeek",
@@ -34,7 +34,7 @@
     {
       "name": "google-news:CyberLeek Microsoft",
       "ok": true,
-      "items": 49
+      "items": 51
     },
     {
       "name": "google-news:CyberLeek Discord",
@@ -44,7 +44,7 @@
     {
       "name": "google-news:CyberLeek subpoena",
       "ok": true,
-      "items": 41
+      "items": 44
     },
     {
       "name": "google-news:CyberLeek dead man switch",
@@ -58,9 +58,8 @@
     },
     {
       "name": "google-news:CyberLeek $CYBERLEEK",
-      "ok": false,
-      "items": 0,
-      "error": "HTTP 429"
+      "ok": true,
+      "items": 24
     },
     {
       "name": "bing-news:CyberLeek",
@@ -75,18 +74,18 @@
     {
       "name": "bing-news:GTA VI leak",
       "ok": true,
-      "items": 11
+      "items": 12
     },
     {
       "name": "bing-news:GTA 6 leak",
       "ok": true,
-      "items": 11
+      "items": 12
     },
     {
       "name": "gdelt",
       "ok": false,
       "items": 0,
-      "error": "fetch failed"
+      "error": "Unexpected token 'P', \"Parenthese\"... is not valid JSON"
     },
     {
       "name": "courtlistener",
@@ -95,8 +94,8 @@
       "error": "HTTP 401"
     }
   ],
-  "discovered": 2963,
-  "newSinceLastRun": 1,
-  "pending": 1599,
+  "discovered": 2968,
+  "newSinceLastRun": 5,
+  "pending": 1602,
   "analysisMode": "rules-only"
 }

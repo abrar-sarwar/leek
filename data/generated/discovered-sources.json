@@ -61928,5 +61928,103 @@
       "suggestedStatus": "unknown",
       "model": "rules-only"
     }
+  },
+  {
+    "id": "DISC-92facceff3",
+    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBva0FJZUlBVml1QzRHTnRWRkNuZXFyMjNkclViYTFoX2pNTmhtS2FpTS1mT3BLR0Rzb1VVUnV6bXNhLTZLOFBaLWJtX0ZYaXY5VUlXZzBWQUhrLXRyQXhMcGMxMDNKVFU?oc=5",
+    "title": "GTA 6 Could Hit PC By March If Sony's DualSense Leak Proves True",
+    "publisher": "HotHardware",
+    "publishedAt": "2026-12-18T18:30:00.000Z",
+    "discoveredAt": "2026-12-18T21:42:55.215Z",
+    "feed": "google-news",
+    "query": "GTA VI leak",
+    "suggestedTier": 7,
+    "reviewStatus": "needs-analyst-review",
+    "classification": {
+      "entities": [],
+      "claims": [],
+      "category": "leak",
+      "suggestedStatus": "unknown",
+      "model": "rules-only"
+    }
+  },
+  {
+    "id": "DISC-2478c2ec72",
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPcWdteFU0bG1GSWc2MUtkVzdERUVoMnFNZjhUYmszVDIwYVY4OG5XejVKVGdoTzR1Rm9WQUh0S01VSzdUWEUzSmZGRzNTZ1NmWS01R0V1SFRrVXhHSWhHakxEX0ozQ1dXdFdReEpHZEt0SWx1MmNRMy16SGY5Z24xNlYzME1LRXdZTWhYQUx0MGNXdE04YTlGMVFlRVprb1hyV3lnTTNWWUdlQQ?oc=5",
+    "title": "Xbox admits it banned GTA VI players for earning an achievement with profanity",
+    "publisher": "VideoCardz.com",
+    "publishedAt": "2026-12-14T07:46:57.000Z",
+    "discoveredAt": "2026-12-18T21:42:55.215Z",
+    "feed": "google-news",
+    "query": "GTA VI leak",
+    "suggestedTier": 7,
+    "reviewStatus": "needs-analyst-review",
+    "classification": {
+      "entities": [],
+      "claims": [
+        "LEEK-CLM-006"
+      ],
+      "category": "leak",
+      "suggestedStatus": "unknown",
+      "model": "rules-only"
+    }
+  },
+  {
+    "id": "DISC-3253c1872e",
+    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPM0RfbkxHQ3dhSy1CVjNNdGZhY0VxQk5WWGZudW9SYjdLQlpRcTVRRmRNSlllbDRVdUpoNm52Umk4OVNIejVFQ2hROS14MVlfbmk5bHFJT2tTOExGUTRvWVlyYTBOaDdXSVEtVWxFVm1KcjdTOEpLTVdnMnMxUnlsU1NSWnluY19x?oc=5",
+    "title": "Pokémon Winds and Waves Map Leak: 100 Islands Unconfirmed",
+    "publisher": "shattered.io",
+    "publishedAt": "2026-12-16T04:31:50.000Z",
+    "discoveredAt": "2026-12-18T21:42:55.215Z",
+    "feed": "google-news",
+    "query": "GTA 6 leak",
+    "suggestedTier": 7,
+    "reviewStatus": "needs-analyst-review",
+    "classification": {
+      "entities": [],
+      "claims": [],
+      "category": "leak",
+      "suggestedStatus": "unknown",
+      "model": "rules-only"
+    }
+  },
+  {
+    "id": "DISC-6922bc39fc",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b25a8e484764db3bae124b3cf0e233f&url=https%3a%2f%2fwww.gamespot.com%2farticles%2fnexus-mods-has-a-message-for-gta-6-eager-modding-community-chill%2f&c=14703478564548476768&mkt=en-us",
+    "title": "Nexus Mods Has A Message For GTA 6’s Eager Modding Community: Chill",
+    "publisher": "bing.com",
+    "publishedAt": "2026-12-18T05:26:00.000Z",
+    "discoveredAt": "2026-12-18T21:42:55.215Z",
+    "feed": "bing-news",
+    "query": "GTA VI leak",
+    "suggestedTier": 7,
+    "reviewStatus": "needs-analyst-review",
+    "classification": {
+      "entities": [],
+      "claims": [],
+      "category": "community",
+      "suggestedStatus": "unknown",
+      "model": "rules-only"
+    }
+  },
+  {
+    "id": "DISC-8567ddfb29",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b25a8e440b24bd3a4af1cc7d35b4971&url=https%3a%2f%2fwww.msn.com%2fen-us%2fnews%2fother%2fgta-6-dlc-clues-point-toward-3-possible-new-locations-rockstar-sleuths-reckon%2far-AA2jTuqa&c=1647212465704679467&mkt=en-us",
+    "title": "GTA 6 DLC clues point toward 3 possible new locations, Rockstar sleuths reckon",
+    "publisher": "bing.com",
+    "publishedAt": "2026-12-18T09:54:52.000Z",
+    "discoveredAt": "2026-12-18T21:42:55.215Z",
+    "feed": "bing-news",
+    "query": "GTA 6 leak",
+    "suggestedTier": 7,
+    "reviewStatus": "needs-analyst-review",
+    "classification": {
+      "entities": [
+        "Rockstar Games"
+      ],
+      "claims": [],
+      "suggestedStatus": "unknown",
+      "model": "rules-only"
+    }
   }
 ]
