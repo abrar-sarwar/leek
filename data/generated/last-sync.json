@@ -1,5 +1,5 @@
 {
-  "ranAt": "2026-12-17T21:53:47.457Z",
+  "ranAt": "2026-12-18T04:35:34.682Z",
   "feeds": [
     {
       "name": "google-news:CyberLeek",
@@ -34,12 +34,12 @@
     {
       "name": "google-news:CyberLeek Microsoft",
       "ok": true,
-      "items": 49
+      "items": 48
     },
     {
       "name": "google-news:CyberLeek Discord",
       "ok": true,
-      "items": 58
+      "items": 57
     },
     {
       "name": "google-news:CyberLeek subpoena",
@@ -49,7 +49,7 @@
     {
       "name": "google-news:CyberLeek dead man switch",
       "ok": true,
-      "items": 41
+      "items": 40
     },
     {
       "name": "google-news:CyberLeek arrest",
@@ -74,18 +74,18 @@
     {
       "name": "bing-news:GTA VI leak",
       "ok": true,
-      "items": 10
+      "items": 11
     },
     {
       "name": "bing-news:GTA 6 leak",
       "ok": true,
-      "items": 10
+      "items": 11
     },
     {
       "name": "gdelt",
       "ok": false,
       "items": 0,
-      "error": "HTTP 429"
+      "error": "fetch failed"
     },
     {
       "name": "courtlistener",
@@ -94,7 +94,7 @@
       "error": "HTTP 401"
     }
   ],
-  "discovered": 2960,
+  "discovered": 2962,
   "newSinceLastRun": 2,
   "pending": 1598,
   "analysisMode": "rules-only"

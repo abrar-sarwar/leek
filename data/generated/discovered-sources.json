@@ -61870,5 +61870,44 @@
       "suggestedStatus": "unknown",
       "model": "rules-only"
     }
+  },
+  {
+    "id": "DISC-9ef0842538",
+    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE40NXNUYmJ4OGlvV1hLeXMwYW9ERzBqbmtkYmtnb3JRck1JTGU5dnpPX3g1c0NmY2gxUGllcnVWRTNUajJ4eW5zb05obUloZFFQ?oc=5",
+    "title": "CYBERLEEK CVD",
+    "publisher": "CoinGlass",
+    "publishedAt": "2026-12-17T16:25:13.000Z",
+    "discoveredAt": "2026-12-18T04:35:34.682Z",
+    "feed": "google-news",
+    "query": "CyberLeek",
+    "suggestedTier": 7,
+    "reviewStatus": "needs-analyst-review",
+    "classification": {
+      "entities": [
+        "CyberLeek"
+      ],
+      "claims": [],
+      "suggestedStatus": "unknown",
+      "model": "rules-only"
+    }
+  },
+  {
+    "id": "DISC-391595d0df",
+    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPVEMyaEtlQXI3QUNIc01pZW1tU2JpTVEyZWZGWEFnZUIzRjBYTUtTdVdVTEtnM0dfS3E3Wl9HaGxHd3l1dFhzV3lPZWRla2xfdWtCRHZDQXV3MnRVMlY5dnVWZWNMZGdmUXIwMlpZaGlvWUFHeGpDVFhrNFpQWU02eFRVZGszZU11Y183bEdDX244blNwYlpkbW5FTE5ZNlJSRTA2OWRJSElNdWhEZDRwQVljUEZxajRWemJ4dw?oc=5",
+    "title": "DualSense PC marketing rumored to launch with GTA 6 port release in Q1 2027",
+    "publisher": "Notebookcheck",
+    "publishedAt": "2026-12-18T02:16:00.000Z",
+    "discoveredAt": "2026-12-18T04:35:34.682Z",
+    "feed": "google-news",
+    "query": "GTA VI leak",
+    "suggestedTier": 7,
+    "reviewStatus": "needs-analyst-review",
+    "classification": {
+      "entities": [],
+      "claims": [],
+      "category": "misinformation",
+      "suggestedStatus": "unknown",
+      "model": "rules-only"
+    }
   }
 ]
