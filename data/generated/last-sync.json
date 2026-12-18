@@ -1,5 +1,5 @@
 {
-  "ranAt": "2026-12-18T04:35:34.682Z",
+  "ranAt": "2026-12-18T12:14:58.004Z",
   "feeds": [
     {
       "name": "google-news:CyberLeek",
@@ -34,7 +34,7 @@
     {
       "name": "google-news:CyberLeek Microsoft",
       "ok": true,
-      "items": 48
+      "items": 49
     },
     {
       "name": "google-news:CyberLeek Discord",
@@ -58,18 +58,19 @@
     },
     {
       "name": "google-news:CyberLeek $CYBERLEEK",
-      "ok": true,
-      "items": 23
+      "ok": false,
+      "items": 0,
+      "error": "HTTP 429"
     },
     {
       "name": "bing-news:CyberLeek",
       "ok": true,
-      "items": 11
+      "items": 10
     },
     {
       "name": "bing-news:Cyberleek",
       "ok": true,
-      "items": 11
+      "items": 10
     },
     {
       "name": "bing-news:GTA VI leak",
@@ -94,8 +95,8 @@
       "error": "HTTP 401"
     }
   ],
-  "discovered": 2962,
-  "newSinceLastRun": 2,
-  "pending": 1598,
+  "discovered": 2963,
+  "newSinceLastRun": 1,
+  "pending": 1599,
   "analysisMode": "rules-only"
 }

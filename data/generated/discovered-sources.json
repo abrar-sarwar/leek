@@ -61909,5 +61909,24 @@
       "suggestedStatus": "unknown",
       "model": "rules-only"
     }
+  },
+  {
+    "id": "DISC-2859e255a4",
+    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOUDFEaUVWaHVXZGNUaWVidE5RZWtPX3kyVExSSnJQbklGREdHT0lmUzZDbnR5QVBwUHFUY2h0SzhYenpjXy04U0FobFB6UEV6cUNvX3JMY3RfWHFheVdsYW1wbVQ1R3FXMXJ2czVJaGk5bFBWSVhubDh4d251SWZOUFpiRkJ1RXdfbGxj?oc=5",
+    "title": "GTA 6 leaks: Verified incidents and download risks",
+    "publisher": "NeoTeo",
+    "publishedAt": "2026-12-18T09:03:25.000Z",
+    "discoveredAt": "2026-12-18T12:14:58.004Z",
+    "feed": "google-news",
+    "query": "GTA VI leak",
+    "suggestedTier": 7,
+    "reviewStatus": "needs-analyst-review",
+    "classification": {
+      "entities": [],
+      "claims": [],
+      "category": "leak",
+      "suggestedStatus": "unknown",
+      "model": "rules-only"
+    }
   }
 ]

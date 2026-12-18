@@ -19174,5 +19174,17 @@
     "suggestedStatus": "unknown",
     "reviewStatus": "needs-analyst-review",
     "note": "Rules-only classification. Confirm the event date from the article body before promoting; the reportedAt value is the publication time, not the event time."
+  },
+  {
+    "id": "PEND-2859e255a4",
+    "title": "GTA 6 leaks: Verified incidents and download risks",
+    "reportedAt": "2026-12-18T09:03:25.000Z",
+    "category": "leak",
+    "sourceUrls": [
+      "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOUDFEaUVWaHVXZGNUaWVidE5RZWtPX3kyVExSSnJQbklGREdHT0lmUzZDbnR5QVBwUHFUY2h0SzhYenpjXy04U0FobFB6UEV6cUNvX3JMY3RfWHFheVdsYW1wbVQ1R3FXMXJ2czVJaGk5bFBWSVhubDh4d251SWZOUFpiRkJ1RXdfbGxj?oc=5"
+    ],
+    "suggestedStatus": "unknown",
+    "reviewStatus": "needs-analyst-review",
+    "note": "Rules-only classification. Confirm the event date from the article body before promoting; the reportedAt value is the publication time, not the event time."
   }
 ]
