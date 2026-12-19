@@ -62172,5 +62172,63 @@
       "suggestedStatus": "unknown",
       "model": "rules-only"
     }
+  },
+  {
+    "id": "DISC-4bb2a828ff",
+    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBMdlp0WXBqY0Z1ZVlndHQ0VDRMMVRVNm9hVkdEZmc3akNNbkd2QlVtUTJHMEh5QlUxVU8tTEUyelNCZWl1LTdWV1FZM1UxQQ?oc=5",
+    "title": "New GTA 6 Leak Shows Nudist Gathering",
+    "publisher": "IMDb",
+    "publishedAt": "2026-12-19T04:45:49.000Z",
+    "discoveredAt": "2026-12-19T16:44:01.135Z",
+    "feed": "google-news",
+    "query": "GTA 6 leak",
+    "suggestedTier": 7,
+    "reviewStatus": "needs-analyst-review",
+    "classification": {
+      "entities": [],
+      "claims": [],
+      "category": "leak",
+      "suggestedStatus": "unknown",
+      "model": "rules-only"
+    }
+  },
+  {
+    "id": "DISC-006035c80b",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b26b4552e994bf788a2528c0d6ed31d&url=https%3a%2f%2fwww.techradar.com%2fpro%2fsoftware-services%2fhow-to-generate-ai-images-locally-and-online-with-cyberlink-photodirector&c=3218340296882325632&mkt=en-us",
+    "title": "How to generate AI images locally and online with CyberLink PhotoDirector",
+    "publisher": "bing.com",
+    "publishedAt": "2026-12-15T23:35:00.000Z",
+    "discoveredAt": "2026-12-19T16:44:01.135Z",
+    "feed": "bing-news",
+    "query": "CyberLeek",
+    "suggestedTier": 7,
+    "reviewStatus": "needs-analyst-review",
+    "classification": {
+      "entities": [],
+      "claims": [
+        "LEEK-CLM-028"
+      ],
+      "category": "leak",
+      "suggestedStatus": "unknown",
+      "model": "rules-only"
+    }
+  },
+  {
+    "id": "DISC-af24a3afdf",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b26b4552e994bf788a2528c0d6ed31d&url=https%3a%2f%2fwww.msn.com%2fen-us%2ftechnology%2fcybersecurity%2fthe-7-biggest-cybersecurity-breaches-of-2026%2far-AA2jCT70&c=10138773330587014465&mkt=en-us",
+    "title": "The 7 biggest cybersecurity breaches of 2026",
+    "publisher": "bing.com",
+    "publishedAt": "2026-12-15T02:00:00.000Z",
+    "discoveredAt": "2026-12-19T16:44:01.135Z",
+    "feed": "bing-news",
+    "query": "CyberLeek",
+    "suggestedTier": 7,
+    "reviewStatus": "needs-analyst-review",
+    "classification": {
+      "entities": [],
+      "claims": [],
+      "suggestedStatus": "unknown",
+      "model": "rules-only"
+    }
   }
 ]

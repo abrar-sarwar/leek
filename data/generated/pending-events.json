@@ -19258,5 +19258,29 @@
     "suggestedStatus": "unknown",
     "reviewStatus": "needs-analyst-review",
     "note": "Rules-only classification. Confirm the event date from the article body before promoting; the reportedAt value is the publication time, not the event time."
+  },
+  {
+    "id": "PEND-4bb2a828ff",
+    "title": "New GTA 6 Leak Shows Nudist Gathering",
+    "reportedAt": "2026-12-19T04:45:49.000Z",
+    "category": "leak",
+    "sourceUrls": [
+      "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBMdlp0WXBqY0Z1ZVlndHQ0VDRMMVRVNm9hVkdEZmc3akNNbkd2QlVtUTJHMEh5QlUxVU8tTEUyelNCZWl1LTdWV1FZM1UxQQ?oc=5"
+    ],
+    "suggestedStatus": "unknown",
+    "reviewStatus": "needs-analyst-review",
+    "note": "Rules-only classification. Confirm the event date from the article body before promoting; the reportedAt value is the publication time, not the event time."
+  },
+  {
+    "id": "PEND-006035c80b",
+    "title": "How to generate AI images locally and online with CyberLink PhotoDirector",
+    "reportedAt": "2026-12-15T23:35:00.000Z",
+    "category": "leak",
+    "sourceUrls": [
+      "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b26b4552e994bf788a2528c0d6ed31d&url=https%3a%2f%2fwww.techradar.com%2fpro%2fsoftware-services%2fhow-to-generate-ai-images-locally-and-online-with-cyberlink-photodirector&c=3218340296882325632&mkt=en-us"
+    ],
+    "suggestedStatus": "unknown",
+    "reviewStatus": "needs-analyst-review",
+    "note": "Rules-only classification. Confirm the event date from the article body before promoting; the reportedAt value is the publication time, not the event time."
   }
 ]
