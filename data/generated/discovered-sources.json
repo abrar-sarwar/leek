@@ -62026,5 +62026,69 @@
       "suggestedStatus": "unknown",
       "model": "rules-only"
     }
+  },
+  {
+    "id": "DISC-72d651a55d",
+    "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE05MXdLTzktWWRldm40S0t1Q3FWQ0tDU1Z5bUltY2R3THFmTmhFUmZETkJSZ0RTdlVHTjFiN2VlR0FtUmJj?oc=5",
+    "title": "PCMag: CyberLeek releases files for alleged GTA 6 Xbox build",
+    "publisher": "Digg",
+    "publishedAt": "2026-12-04T08:00:00.000Z",
+    "discoveredAt": "2026-12-19T04:28:50.019Z",
+    "feed": "google-news",
+    "query": "CyberLeek",
+    "suggestedTier": 7,
+    "reviewStatus": "needs-analyst-review",
+    "classification": {
+      "entities": [
+        "CyberLeek"
+      ],
+      "claims": [
+        "LEEK-CLM-006"
+      ],
+      "suggestedStatus": "unknown",
+      "model": "rules-only"
+    }
+  },
+  {
+    "id": "DISC-942ce7b5ff",
+    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPVDJJSi1qLXFCek5hQWVXbjhHTktFVC1KNElUN0M2SnY5U1A2VUtHMVFWVW5kbUROR1ZId1hTbDhaLXc3NnFFakhxN3gwSzBXZnVUU2FHc0lXczVWSElDUHFIY3JhZVJPbWwxRFdFODdJbjRUOXlodXpwR013dTNCYnlkekFVcjdXdHNVd185aEk1SDcxU1lOanB3?oc=5",
+    "title": "VALORANT Project T: 1 Extraction Shooter Leak, 0 Proof",
+    "publisher": "shattered.io",
+    "publishedAt": "2026-12-14T05:51:26.000Z",
+    "discoveredAt": "2026-12-19T04:28:50.019Z",
+    "feed": "google-news",
+    "query": "GTA 6 leak",
+    "suggestedTier": 7,
+    "reviewStatus": "needs-analyst-review",
+    "classification": {
+      "entities": [],
+      "claims": [],
+      "category": "leak",
+      "suggestedStatus": "unknown",
+      "model": "rules-only"
+    }
+  },
+  {
+    "id": "DISC-5c79434cac",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b260807bf51419e83137c835fa23d38&url=https%3a%2f%2fwww.forbes.com%2fsites%2fbrianmazique%2f2026%2f12%2f16%2frockstar-said-gta-6s-map-was-built-for-the-long-term-and-fans-think-thats-a-hint-about-story-dlc%2f&c=6050699005997275504&mkt=en-us",
+    "title": "Rockstar Said GTA 6's Map Was Built For The Long Term, And Fans Think That's A Hint About Story DLC",
+    "publisher": "bing.com",
+    "publishedAt": "2026-12-15T21:00:00.000Z",
+    "discoveredAt": "2026-12-19T04:28:50.019Z",
+    "feed": "bing-news",
+    "query": "GTA 6 leak",
+    "suggestedTier": 7,
+    "reviewStatus": "needs-analyst-review",
+    "classification": {
+      "entities": [
+        "Rockstar Games"
+      ],
+      "claims": [
+        "LEEK-CLM-029"
+      ],
+      "category": "leak",
+      "suggestedStatus": "unknown",
+      "model": "rules-only"
+    }
   }
 ]
