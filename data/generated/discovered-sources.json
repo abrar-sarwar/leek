@@ -62090,5 +62090,87 @@
       "suggestedStatus": "unknown",
       "model": "rules-only"
     }
+  },
+  {
+    "id": "DISC-da1488d506",
+    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1FZkk5SXJ3QW1ZdmtJRV9qa2VuMl9IX2JINXZQNERXcXlFdUlNRmlJRjExUEJlWnpXVFVKSHc0cmZDSHVlMWhzcmN0UTR4ZERXV3pvZU8tZW5ITkptQTBlM0Fn?oc=5",
+    "title": "1 CYBERLEEK to SOL - CyberLeek to Solana Live Exchange Rate",
+    "publisher": "Bleap",
+    "publishedAt": "2026-12-19T08:20:03.000Z",
+    "discoveredAt": "2026-12-19T11:40:43.789Z",
+    "feed": "google-news",
+    "query": "CyberLeek",
+    "suggestedTier": 7,
+    "reviewStatus": "needs-analyst-review",
+    "classification": {
+      "entities": [
+        "CyberLeek",
+        "$CYBERLEEK holders"
+      ],
+      "claims": [],
+      "category": "cryptocurrency",
+      "suggestedStatus": "unknown",
+      "model": "rules-only"
+    }
+  },
+  {
+    "id": "DISC-c3b4d0e3ee",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b266d3faa7f41adae11a35f3f24352a&url=https%3a%2f%2fwww.ign.com%2farticles%2fnexus-mods-encourages-gta-6-pc-patience&c=9468572461542765679&mkt=en-us",
+    "title": "Port Vice City.",
+    "publisher": "bing.com",
+    "publishedAt": "2026-12-17T05:25:00.000Z",
+    "discoveredAt": "2026-12-19T11:40:43.789Z",
+    "feed": "bing-news",
+    "query": "CyberLeek",
+    "suggestedTier": 7,
+    "reviewStatus": "needs-analyst-review",
+    "classification": {
+      "entities": [
+        "Rockstar Games"
+      ],
+      "claims": [
+        "LEEK-CLM-004"
+      ],
+      "category": "leak",
+      "suggestedStatus": "unknown",
+      "model": "rules-only"
+    }
+  },
+  {
+    "id": "DISC-4d0de7a3e7",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b266d403efa43a5b60258493e6cc5b6&url=https%3a%2f%2fwww.msn.com%2fen-us%2fgaming%2fpc-games%2fhow-a-bootleg-console-only-version-of-gta-vi-got-running-on-pcs-thanks-in-part-to-ai%2far-AA2jUYzM&c=13701929629475965307&mkt=en-us",
+    "title": "How a bootleg console-only version of GTA VI got running on PCs, thanks in part to AI",
+    "publisher": "bing.com",
+    "publishedAt": "2026-12-19T01:46:52.000Z",
+    "discoveredAt": "2026-12-19T11:40:43.789Z",
+    "feed": "bing-news",
+    "query": "GTA VI leak",
+    "suggestedTier": 7,
+    "reviewStatus": "needs-analyst-review",
+    "classification": {
+      "entities": [],
+      "claims": [],
+      "category": "community",
+      "suggestedStatus": "unknown",
+      "model": "rules-only"
+    }
+  },
+  {
+    "id": "DISC-33d3e14876",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b266d400d454792a6bec03d1d0626de&url=https%3a%2f%2fwww.msn.com%2fen-ca%2fnews%2fother%2fgta-6-the-78-best-easter-eggs-and-secrets-found-in-leonida-so-far%2far-AA2jVvVD&c=15318653368773947456&mkt=en-us",
+    "title": "GTA 6: The 78 best Easter eggs and secrets found in Leonida so far",
+    "publisher": "bing.com",
+    "publishedAt": "2026-12-19T03:22:03.000Z",
+    "discoveredAt": "2026-12-19T11:40:43.789Z",
+    "feed": "bing-news",
+    "query": "GTA 6 leak",
+    "suggestedTier": 7,
+    "reviewStatus": "needs-analyst-review",
+    "classification": {
+      "entities": [],
+      "claims": [],
+      "suggestedStatus": "unknown",
+      "model": "rules-only"
+    }
   }
 ]

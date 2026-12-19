@@ -1,5 +1,5 @@
 {
-  "ranAt": "2026-12-19T04:28:50.019Z",
+  "ranAt": "2026-12-19T11:40:43.789Z",
   "feeds": [
     {
       "name": "google-news:CyberLeek",
@@ -34,7 +34,7 @@
     {
       "name": "google-news:CyberLeek Microsoft",
       "ok": true,
-      "items": 51
+      "items": 50
     },
     {
       "name": "google-news:CyberLeek Discord",
@@ -64,7 +64,7 @@
     {
       "name": "bing-news:CyberLeek",
       "ok": true,
-      "items": 10
+      "items": 9
     },
     {
       "name": "bing-news:Cyberleek",
@@ -85,7 +85,7 @@
       "name": "gdelt",
       "ok": false,
       "items": 0,
-      "error": "HTTP 429"
+      "error": "fetch failed"
     },
     {
       "name": "courtlistener",
@@ -94,8 +94,8 @@
       "error": "HTTP 401"
     }
   ],
-  "discovered": 2971,
-  "newSinceLastRun": 3,
-  "pending": 1604,
+  "discovered": 2975,
+  "newSinceLastRun": 4,
+  "pending": 1605,
   "analysisMode": "rules-only"
 }
