@@ -62249,5 +62249,25 @@
       "suggestedStatus": "unknown",
       "model": "rules-only"
     }
+  },
+  {
+    "id": "DISC-ed5b0093d7",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b27c0b4b34041d69e4bd60fbee22111&url=https%3a%2f%2fwww.ibtimes.com.au%2ftake-two-legal-warnings-gta-vi-pc-ports-1881145&c=14854975260003280958&mkt=en-us",
+    "title": "GTA 6 PC Port Crackdown Escalates As Take-Two Sends Cease-And-Desist Letters And Experts Warn Of Malware",
+    "publisher": "bing.com",
+    "publishedAt": "2026-12-19T17:49:00.000Z",
+    "discoveredAt": "2026-12-20T11:49:03.140Z",
+    "feed": "bing-news",
+    "query": "GTA VI leak",
+    "suggestedTier": 7,
+    "reviewStatus": "needs-analyst-review",
+    "classification": {
+      "entities": [
+        "Take-Two Interactive"
+      ],
+      "claims": [],
+      "suggestedStatus": "unknown",
+      "model": "rules-only"
+    }
   }
 ]
