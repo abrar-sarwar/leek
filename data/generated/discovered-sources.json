@@ -62230,5 +62230,24 @@
       "suggestedStatus": "unknown",
       "model": "rules-only"
     }
+  },
+  {
+    "id": "DISC-94fc79377e",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b27559174824318a2c881682cf4085e&url=https%3a%2f%2fwww.msn.com%2fen-us%2fgaming%2frockstar-games%2fgta-6-online-huge-release-leak-gta6-gta-gta6online-gaming%2fvi-AA2jX9b4&c=9180995200936999407&mkt=en-us",
+    "title": "GTA 6 online huge release leak #GTA6 #GTA #GTA6Online #Gaming",
+    "publisher": "bing.com",
+    "publishedAt": "2026-12-19T13:53:41.000Z",
+    "discoveredAt": "2026-12-20T04:11:56.089Z",
+    "feed": "bing-news",
+    "query": "GTA VI leak",
+    "suggestedTier": 7,
+    "reviewStatus": "needs-analyst-review",
+    "classification": {
+      "entities": [],
+      "claims": [],
+      "category": "leak",
+      "suggestedStatus": "unknown",
+      "model": "rules-only"
+    }
   }
 ]
