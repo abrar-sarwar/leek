@@ -1,5 +1,5 @@
 {
-  "ranAt": "2026-12-20T17:00:44.040Z",
+  "ranAt": "2026-12-20T21:15:59.006Z",
   "feeds": [
     {
       "name": "google-news:CyberLeek",
@@ -94,8 +94,8 @@
       "error": "HTTP 401"
     }
   ],
-  "discovered": 2985,
-  "newSinceLastRun": 5,
-  "pending": 1610,
+  "discovered": 2989,
+  "newSinceLastRun": 4,
+  "pending": 1613,
   "analysisMode": "rules-only"
 }
