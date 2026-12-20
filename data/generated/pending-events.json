@@ -19294,5 +19294,29 @@
     "suggestedStatus": "unknown",
     "reviewStatus": "needs-analyst-review",
     "note": "Rules-only classification. Confirm the event date from the article body before promoting; the reportedAt value is the publication time, not the event time."
+  },
+  {
+    "id": "PEND-51d0dbccaf",
+    "title": "New GTA 6 Online Details Leaked",
+    "reportedAt": "2026-12-20T15:39:24.000Z",
+    "category": "leak",
+    "sourceUrls": [
+      "https://news.google.com/rss/articles/CBMic0FVX3lxTE10cHV4a2Q2UmZlNnl2SzJwX3E4aE9mOGRvX3NXS2p2eUZxWUdCNVdXS291dEhvMXlzOTdwUTZIM2J5ck4tcEVLVnJ6eUJGbVVwYXJQamV6VTBSNkZIRHlQQ2xFRnRaQVZtWEszSmppendoamc?oc=5"
+    ],
+    "suggestedStatus": "unknown",
+    "reviewStatus": "needs-analyst-review",
+    "note": "Rules-only classification. Confirm the event date from the article body before promoting; the reportedAt value is the publication time, not the event time."
+  },
+  {
+    "id": "PEND-cf464b653d",
+    "title": "GTA 6 live: Huge new online mode details leaked online",
+    "reportedAt": "2026-12-20T08:32:18.000Z",
+    "category": "leak",
+    "sourceUrls": [
+      "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2809c147f54ee2a32774e17fc9ef0c&url=https%3a%2f%2fwww.msn.com%2fen-ca%2fnews%2fother%2fgta-6-live-huge-new-online-mode-details-leaked-online%2far-AA2jZpXH&c=16396353330784580344&mkt=en-us"
+    ],
+    "suggestedStatus": "unknown",
+    "reviewStatus": "needs-analyst-review",
+    "note": "Rules-only classification. Confirm the event date from the article body before promoting; the reportedAt value is the publication time, not the event time."
   }
 ]
