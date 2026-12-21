@@ -19390,5 +19390,113 @@
     "suggestedStatus": "unknown",
     "reviewStatus": "needs-analyst-review",
     "note": "Rules-only classification. Confirm the event date from the article body before promoting; the reportedAt value is the publication time, not the event time."
+  },
+  {
+    "id": "PEND-50c66d7579",
+    "title": "GTA 6 Online leak suggests PlayStation and Xbox players could finally play together",
+    "reportedAt": "2026-12-21T10:02:02.000Z",
+    "category": "leak",
+    "sourceUrls": [
+      "https://news.google.com/rss/articles/CBMimAFBVV95cUxNNVE1blFHQWZzUjFjNTNNaDlWWk93VVQ1VE9YWUZqaVowUmYyV1JVMFMydENTbTc3UnBxbExHV1dmdkVic0ZhZ2dFYW1DNFNUSXFRdDdmUzQyZ1ZnajBSYTQ4RkJvbHJWNGQ1OXdhREJ2SlFNLThLcjhnV1Bubk9NMEp2NHdOSlJkdUlabzZlTXhhOWdCS3l0Mw?oc=5"
+    ],
+    "suggestedStatus": "unknown",
+    "reviewStatus": "needs-analyst-review",
+    "note": "Rules-only classification. Confirm the event date from the article body before promoting; the reportedAt value is the publication time, not the event time."
+  },
+  {
+    "id": "PEND-2998bfc2b6",
+    "title": "GTA 6 Online Leak: Cross-play, co-op missions, and premium currency explained",
+    "reportedAt": "2026-12-21T07:15:00.000Z",
+    "category": "leak",
+    "sourceUrls": [
+      "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOb3RXQWNEdFlXYkxDYXl4NzN5cElSZ1pldl83WTI1Y2JDbDZkX0ItXzh6OG81V3JEQWJITkNKYnJkbThjT0hwQ01LLVVZMl9WUXJncjdLTjhUd3ktSEVCUURGSU5yRHZiRFg4T19sTWZPMnRfcUJCVkh2bU5RWnlXT3cyc2w5a2Zlc1J6cTUwYmd6S1BMbUFYX2JMSXozZnZjN0cya0dBVG5CRGo5WmlITnN6cV9wY2FsNkU4dTdPczFqRjZVLWVublV3SWhaSVFVb0Nla05QMFlxWXZyM01Bb0pQcUN0dFN1eHZJ0gHwAUFVX3lxTE1rWFktQl96amd3Y2lwZFVkUTJiZE9mNUdnU0ZfX3NXQTlTWVBKd0Vqc0llUmppMTRyYkV1VUZKQkFRZVFKV0s5WWtVbzhoaXJoZGRuTlU1amVmeDB6ZzVwOG1oR002WEptajFSaF9NOTFiRTctbDFSSXRjTmc4WF9jSnBwYjdmeVBWRTBaNnNfUVo0VmRUSmFrZUN6MWc1T2hZbzVHVlNvTVF3TFFSQVhaWXdCbWdQUVVFMVZXak90QlVxNjhnRzlPdEE5eVFMUEoxdjFkYm9saWppbkhscFQtMDhFVUFoQ1ZCYi1qVEdsNQ?oc=5"
+    ],
+    "suggestedStatus": "unknown",
+    "reviewStatus": "needs-analyst-review",
+    "note": "Rules-only classification. Confirm the event date from the article body before promoting; the reportedAt value is the publication time, not the event time."
+  },
+  {
+    "id": "PEND-f172d2b62e",
+    "title": "GTA 6 live: New leak claims to reveal online mode details",
+    "reportedAt": "2026-12-21T01:57:22.000Z",
+    "category": "leak",
+    "sourceUrls": [
+      "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b29397abe084e0f8c44ddd52de3ec5e&url=https%3a%2f%2fwww.msn.com%2fen-us%2fnews%2fother%2fgta-6-live-new-leak-claims-to-reveal-online-mode-details%2far-AA2k2B23&c=12492828301134123437&mkt=en-us"
+    ],
+    "suggestedStatus": "unknown",
+    "reviewStatus": "needs-analyst-review",
+    "note": "Rules-only classification. Confirm the event date from the article body before promoting; the reportedAt value is the publication time, not the event time."
+  },
+  {
+    "id": "PEND-b02f22a604",
+    "title": "[UPDATE] Massive GTA 6 Online Leak Reveals Cross-Play, Co-op Missions, and a New Premium Currency",
+    "reportedAt": "2026-12-20T20:21:00.000Z",
+    "category": "leak",
+    "sourceUrls": [
+      "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b29397abe084e0f8c44ddd52de3ec5e&url=https%3a%2f%2fbeebom.com%2fgta-6-online-leak-reveals-crossplay%2f&c=18301106036132014498&mkt=en-us"
+    ],
+    "suggestedStatus": "unknown",
+    "reviewStatus": "needs-analyst-review",
+    "note": "Rules-only classification. Confirm the event date from the article body before promoting; the reportedAt value is the publication time, not the event time."
+  },
+  {
+    "id": "PEND-808888494b",
+    "title": "GTA 6 Online leak debunked as insider reveals Rockstar has “hidden” everything",
+    "reportedAt": "2026-12-20T17:58:00.000Z",
+    "category": "correction",
+    "sourceUrls": [
+      "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b29397abe084e0f8c44ddd52de3ec5e&url=https%3a%2f%2fwww.dexerto.com%2fgta%2fgta-6-online-leak-debunked-as-insider-reveals-rockstar-has-hidden-everything-3438377%2f&c=11057358051200102443&mkt=en-us"
+    ],
+    "suggestedStatus": "retracted",
+    "reviewStatus": "needs-analyst-review",
+    "note": "Rules-only classification. Confirm the event date from the article body before promoting; the reportedAt value is the publication time, not the event time."
+  },
+  {
+    "id": "PEND-45f7aaf9dc",
+    "title": "New GTA 6 Online Leak Hints at Crossplay, 12 Co-Op Missions & More",
+    "reportedAt": "2026-12-20T16:00:00.000Z",
+    "category": "leak",
+    "sourceUrls": [
+      "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b29397abe084e0f8c44ddd52de3ec5e&url=https%3a%2f%2fwww.techjuice.pk%2fnew-gta-6-online-leak-hints-at-crossplay-12-co-op-missions-more%2f&c=10799776800396828523&mkt=en-us"
+    ],
+    "suggestedStatus": "unknown",
+    "reviewStatus": "needs-analyst-review",
+    "note": "Rules-only classification. Confirm the event date from the article body before promoting; the reportedAt value is the publication time, not the event time."
+  },
+  {
+    "id": "PEND-4da6699dcc",
+    "title": "GTA 6 online leak reveals cross-play and co-op missions details",
+    "reportedAt": "2026-12-21T01:21:43.000Z",
+    "category": "leak",
+    "sourceUrls": [
+      "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b29397abe084e0f8c44ddd52de3ec5e&url=https%3a%2f%2fwww.msn.com%2fen-in%2fnews%2fother%2fgta-6-online-leak-reveals-cross-play-and-co-op-missions-details%2far-AA2k2mGv&c=376493426880026550&mkt=en-us"
+    ],
+    "suggestedStatus": "unknown",
+    "reviewStatus": "needs-analyst-review",
+    "note": "Rules-only classification. Confirm the event date from the article body before promoting; the reportedAt value is the publication time, not the event time."
+  },
+  {
+    "id": "PEND-60b0d787f1",
+    "title": "GTA 6 Online leak reveals possible new multiplayer features",
+    "reportedAt": "2026-12-20T18:18:00.000Z",
+    "category": "leak",
+    "sourceUrls": [
+      "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b29397abe084e0f8c44ddd52de3ec5e&url=https%3a%2f%2fwww.samaa.tv%2f2087362632-gta-6-online-leak-reveals-possible-new-multiplayer-features&c=15003753478453590954&mkt=en-us"
+    ],
+    "suggestedStatus": "unknown",
+    "reviewStatus": "needs-analyst-review",
+    "note": "Rules-only classification. Confirm the event date from the article body before promoting; the reportedAt value is the publication time, not the event time."
+  },
+  {
+    "id": "PEND-7de4995f9c",
+    "title": "GTA 6 online leak hints at feature players have been waiting over a decade for",
+    "reportedAt": "2026-12-21T02:02:02.000Z",
+    "category": "leak",
+    "sourceUrls": [
+      "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b29397b470b4db786929ec312478fe6&url=https%3a%2f%2fwww.msn.com%2fen-gb%2fgaming%2frockstar-games%2fgta-6-online-leak-hints-at-feature-players-have-been-waiting-over-a-decade-for%2far-AA2k20au&c=2541035697118295504&mkt=en-us"
+    ],
+    "suggestedStatus": "unknown",
+    "reviewStatus": "needs-analyst-review",
+    "note": "Rules-only classification. Confirm the event date from the article body before promoting; the reportedAt value is the publication time, not the event time."
   }
 ]
