@@ -1,5 +1,5 @@
 {
-  "ranAt": "2026-12-20T21:15:59.006Z",
+  "ranAt": "2026-12-21T04:42:57.934Z",
   "feeds": [
     {
       "name": "google-news:CyberLeek",
@@ -59,7 +59,7 @@
     {
       "name": "google-news:CyberLeek $CYBERLEEK",
       "ok": true,
-      "items": 21
+      "items": 22
     },
     {
       "name": "bing-news:CyberLeek",
@@ -85,7 +85,7 @@
       "name": "gdelt",
       "ok": false,
       "items": 0,
-      "error": "fetch failed"
+      "error": "HTTP 429"
     },
     {
       "name": "courtlistener",
@@ -94,8 +94,8 @@
       "error": "HTTP 401"
     }
   ],
-  "discovered": 2989,
-  "newSinceLastRun": 4,
-  "pending": 1613,
+  "discovered": 2994,
+  "newSinceLastRun": 5,
+  "pending": 1616,
   "analysisMode": "rules-only"
 }

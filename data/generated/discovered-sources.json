@@ -62446,5 +62446,105 @@
       "suggestedStatus": "unknown",
       "model": "rules-only"
     }
+  },
+  {
+    "id": "DISC-a6ad91f690",
+    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9GenJlZFprVWJtbFZwempwTHNiUWhtWm1TV1cxRWtxWXZ6ZnFGZHZGY1U4cWtFZ25MZnBUOGFLSEpLSEdvU19FZFl4dmJpZGVpQnJFOW9taU5UbEo2c0VFMmo1NA?oc=5",
+    "title": "1 EUR to CYBERLEEK - Euro to CyberLeek Live Exchange Rate",
+    "publisher": "Bleap",
+    "publishedAt": "2026-12-20T04:11:16.000Z",
+    "discoveredAt": "2026-12-21T04:42:57.934Z",
+    "feed": "google-news",
+    "query": "CyberLeek",
+    "suggestedTier": 7,
+    "reviewStatus": "needs-analyst-review",
+    "classification": {
+      "entities": [
+        "CyberLeek"
+      ],
+      "claims": [],
+      "suggestedStatus": "unknown",
+      "model": "rules-only"
+    }
+  },
+  {
+    "id": "DISC-0fa5d6bcc4",
+    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFAxSjAwc29RNDdJV1RWZllLWWRJTzFuVXNpSXl2TVJ5LXNNcFRQQWpZUzdvam8xXzJia21EWEtsUXBsRkJ6NF9FcVp6Sjk1YkJXY1hHMU0zMVBJUnBieHloNUc2Z3pmRWlWMzlkNF93?oc=5",
+    "title": "GTA 6 Online Leak Teases Multiplayer Feature Fans Have Wanted For Years",
+    "publisher": "ScreenRant",
+    "publishedAt": "2026-12-21T01:57:00.000Z",
+    "discoveredAt": "2026-12-21T04:42:57.934Z",
+    "feed": "google-news",
+    "query": "GTA VI leak",
+    "suggestedTier": 7,
+    "reviewStatus": "needs-analyst-review",
+    "classification": {
+      "entities": [],
+      "claims": [],
+      "category": "leak",
+      "suggestedStatus": "unknown",
+      "model": "rules-only"
+    }
+  },
+  {
+    "id": "DISC-69f978644a",
+    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE96YUVKNG9OdE9vYWdxdzFhTFM4Ri13MFo3c1NrVVZmUTJRYkVpdWYtbDZGYXczZl90ZWFGR1NERmNid3ZHVTlOejdkR1c1UXNpamVxQzZHOXhoRTd3VEZ2LWNFQTI2Z9IBa0FVX3lxTFBlMWRxU2JOTkszWWdkOG5IQ1VZV1ZKTFN3M25YczlmVmc4ZmtDS28zUnY2M1lpLXAzSG9Db2hmakVVSHVkM3d4LUM2QkdrSkgxdlJqMmoxYy1EakF0c2ViX0VaTFRpd1o1WU9V?oc=5",
+    "title": "Massive GTA 6 Online Leak Reveals Cross-Play, Co-op Missions, and a New Premium Currency",
+    "publisher": "Beebom",
+    "publishedAt": "2026-12-21T04:21:28.000Z",
+    "discoveredAt": "2026-12-21T04:42:57.934Z",
+    "feed": "google-news",
+    "query": "GTA VI leak",
+    "suggestedTier": 7,
+    "reviewStatus": "needs-analyst-review",
+    "classification": {
+      "entities": [],
+      "claims": [],
+      "category": "leak",
+      "suggestedStatus": "unknown",
+      "model": "rules-only"
+    }
+  },
+  {
+    "id": "DISC-6b015196c0",
+    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPc2plMzNvMEJHczFJaWM1QnZiZEtmUWM5NEMtbjd1TmlKNEdDYTk2MlFRUzloUks5aGQxdnNNMklydmFXRFBkS0ZLZ0psbGxKTEZ0dllwVlZlUk1zOEhQYzVpeDg0UlVER2ViTXVzTEtXSEpaNUo2ak9GSkcwdjltWHczbUlJUk1QVnRYZ09sUklpLUl0TllTRGVHTHhDMWRPbzZ1dzBoSVczakdYSi05ckE3NFBMSTJ6aFh5b3ZrNA?oc=5",
+    "title": "GTA 6 cast discussed DLC at Game Awards dinner amid rumors of story expansion",
+    "publisher": "Notebookcheck",
+    "publishedAt": "2026-12-16T20:40:00.000Z",
+    "discoveredAt": "2026-12-21T04:42:57.934Z",
+    "feed": "google-news",
+    "query": "GTA VI leak",
+    "suggestedTier": 7,
+    "reviewStatus": "needs-analyst-review",
+    "classification": {
+      "entities": [],
+      "claims": [
+        "LEEK-CLM-029"
+      ],
+      "category": "misinformation",
+      "suggestedStatus": "unknown",
+      "model": "rules-only"
+    }
+  },
+  {
+    "id": "DISC-cb6e41c4fa",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b28ae57e124412db6f02040251f3851&url=https%3a%2f%2fwww.msn.com%2fen-us%2fnews%2fother%2fgta-6-fans-think-rockstar-cut-parts-of-leonida-late-in-development%2far-AA2k1fVD&c=2169741887399462890&mkt=en-us",
+    "title": "GTA 6 fans think Rockstar cut parts of Leonida late in development",
+    "publisher": "bing.com",
+    "publishedAt": "2026-12-20T19:01:05.000Z",
+    "discoveredAt": "2026-12-21T04:42:57.934Z",
+    "feed": "bing-news",
+    "query": "GTA VI leak",
+    "suggestedTier": 7,
+    "reviewStatus": "needs-analyst-review",
+    "classification": {
+      "entities": [
+        "Rockstar Games"
+      ],
+      "claims": [],
+      "category": "rockstar",
+      "suggestedStatus": "unknown",
+      "model": "rules-only"
+    }
   }
 ]
