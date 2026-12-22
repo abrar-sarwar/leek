@@ -62896,5 +62896,202 @@
       "suggestedStatus": "unknown",
       "model": "rules-only"
     }
+  },
+  {
+    "id": "DISC-1e2ba332af",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1oN0xWTkpFYlhDSW8wT3k1WjB3a1pQbkw1TThWR25TYUUwRGhEQ0U5QzdVcno5UG9zZ3B2RVBkZ1ZoTm1TR1BmZjg4MktFaG8waFlwYkNHYllrZXBCSERzZlJBMGlnNWRuRTdfcVpJWENMUjZONWc?oc=5",
+    "title": "GTA 6 Online Files Hint at 12 Co-Op Missions and 160 PvP Modes",
+    "publisher": "NoobFeed",
+    "publishedAt": "2026-12-22T07:19:45.000Z",
+    "discoveredAt": "2026-12-22T13:42:22.899Z",
+    "feed": "google-news",
+    "query": "GTA VI leak",
+    "suggestedTier": 7,
+    "reviewStatus": "needs-analyst-review",
+    "classification": {
+      "entities": [],
+      "claims": [],
+      "suggestedStatus": "unknown",
+      "model": "rules-only"
+    }
+  },
+  {
+    "id": "DISC-58ee4f20b2",
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNNVdubEFrMW5ZMVNqM0xlQ0htd2NxVmVFSXZOQ1FtbDBsNzBadmgxQVB5SUVieWtkeDJCYXM5NWlOS2RfX2NVLVlGN1lONkMxY0RhNkt3QVFlR01FNTVOR3dPcEYtUVVzajNWZG15RzFjWHpGSXVaQmZKMU56UGVjWkhGWnhPY2oyZFNDNGxLbUdzLTRzbE1hN3hjSks?oc=5",
+    "title": "Motorola Budget Smartphone Leak: 50 MP Sony LYTIA",
+    "publisher": "shattered.io",
+    "publishedAt": "2026-12-21T14:03:23.000Z",
+    "discoveredAt": "2026-12-22T13:42:22.899Z",
+    "feed": "google-news",
+    "query": "GTA VI leak",
+    "suggestedTier": 7,
+    "reviewStatus": "needs-analyst-review",
+    "classification": {
+      "entities": [],
+      "claims": [],
+      "category": "leak",
+      "suggestedStatus": "unknown",
+      "model": "rules-only"
+    }
+  },
+  {
+    "id": "DISC-74878fbd5d",
+    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5Lci1qZ2VNcE81RmV6ZG1hYTBIaHZTVk9GdWl1Q0N5M1o3cEZmWnBndFp2eHVLWXlQdU90dzBNQzIzS2NPTFBrcllFanUwdzVZQ2JKQjZfWl9FM1cxZm9uRWNFRmQwQnBNZ3N1Vnhleko?oc=5",
+    "title": "GTA 6 Dataminer Challenges Online Mode Leak Claims",
+    "publisher": "Limapagi",
+    "publishedAt": "2026-12-21T23:51:00.000Z",
+    "discoveredAt": "2026-12-22T13:42:22.899Z",
+    "feed": "google-news",
+    "query": "GTA VI leak",
+    "suggestedTier": 7,
+    "reviewStatus": "needs-analyst-review",
+    "classification": {
+      "entities": [],
+      "claims": [],
+      "category": "leak",
+      "suggestedStatus": "unknown",
+      "model": "rules-only"
+    }
+  },
+  {
+    "id": "DISC-c6ef95a2f5",
+    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPT3dKeF9hajJ0LURTb3ZReWY2dlNqM1ktZk9LWmdTeDIwT0FOUS1WSDgzYzNZYjlKVEpIRTJTNFJLRWYzOHZDdi15MTBxMnVkZC1tcWRob2pGbzlhNGcwcWRuejdZNElnVjEwQ1dqRkxfZ2NCQjNIWE10OWpOWWlDeHZR?oc=5",
+    "title": "Can your PC run GTA VI? Minimum requirements and release date estimates",
+    "publisher": "ZDNET",
+    "publishedAt": "2026-11-27T08:00:00.000Z",
+    "discoveredAt": "2026-12-22T13:42:22.899Z",
+    "feed": "google-news",
+    "query": "GTA VI leak",
+    "suggestedTier": 7,
+    "reviewStatus": "needs-analyst-review",
+    "classification": {
+      "entities": [],
+      "claims": [],
+      "suggestedStatus": "unknown",
+      "model": "rules-only"
+    }
+  },
+  {
+    "id": "DISC-4a553b8a43",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPR2Myc3A0bEJzZ0Yzam5yOG5CNzM4TXhleEZsTWpWc2p0bENPSHJYcURxRldEc05OZkJXQmRzTC1XaFNyRDd6dTFOUWE2UEc4YTBCSTlHSl9zUFhRUzhvWmpZZURjeTBqSkZrSjByUWh0YUNVQWVUUDlQeG54OGg0TTBLM1NGQXlVV0xDSnVaVFgxWElSWWljNW9waDI3a2pWdEZNMV9kY3ZMMEVKRGJWY0pIdnk?oc=5",
+    "title": "GTA 6 Online Leak: What We Know About the Crossplay and Gold Bars Claims",
+    "publisher": "Around Prague",
+    "publishedAt": "2026-12-22T09:54:41.000Z",
+    "discoveredAt": "2026-12-22T13:42:22.899Z",
+    "feed": "google-news",
+    "query": "GTA 6 leak",
+    "suggestedTier": 7,
+    "reviewStatus": "needs-analyst-review",
+    "classification": {
+      "entities": [],
+      "claims": [],
+      "category": "leak",
+      "suggestedStatus": "unknown",
+      "model": "rules-only"
+    }
+  },
+  {
+    "id": "DISC-a5a159e965",
+    "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPZWNwM19vb2QzZXhhdTNseTh6ck5FZzFlekZvLWoySEM1R1RXdkxnbmFZUk1mZ1RGMlNrREJHd2w0VUoxcUNzWVpvbXZfcW1sX090RUZjcDNtMHd4cEVzbV9qQ3JNbXpFNkEzWEZVZFhBX0p4TmJ2dHkxTENvZV8tUGhlQ1Y2X0dPNzFqVjBJNGRDQVI4MWdQSl9PWkNLcUIzTFBPNHBhUEZDUk5VUDlUUFczYk1leTZFX2F2VG0xMXBoRUlxUk83akw2TTUwSWRTaU1sMWRB?oc=5",
+    "title": "GTA 6 Online Leak Hints At PS5-Xbox Crossplay And New Currency, But Not Everyone Is Convinced",
+    "publisher": "Gizbot",
+    "publishedAt": "2026-12-22T08:20:25.000Z",
+    "discoveredAt": "2026-12-22T13:42:22.899Z",
+    "feed": "google-news",
+    "query": "GTA 6 leak",
+    "suggestedTier": 7,
+    "reviewStatus": "needs-analyst-review",
+    "classification": {
+      "entities": [],
+      "claims": [
+        "LEEK-CLM-006"
+      ],
+      "category": "leak",
+      "suggestedStatus": "unknown",
+      "model": "rules-only"
+    }
+  },
+  {
+    "id": "DISC-38e8f63324",
+    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBpMTdwVVpUMDRCcHVHSGN2SlBkbEJKczBGYWNJMjFLcTdRQ0FFbHhuMFBYQXFyUmlsd19vc1FheW0tbHBqWmxnMTl4Vy1wM3p5QmNlS2tnREs?oc=5",
+    "title": "某巨鲸/机构 4 天卖出 1312.1 枚 BTC，换仓 43275 枚 ETH",
+    "publisher": "CryptoRank",
+    "publishedAt": "2026-12-18T04:55:57.000Z",
+    "discoveredAt": "2026-12-22T13:42:22.899Z",
+    "feed": "google-news",
+    "query": "CyberLeek arrest",
+    "suggestedTier": 7,
+    "reviewStatus": "needs-analyst-review",
+    "classification": {
+      "entities": [],
+      "claims": [
+        "LEEK-CLM-015"
+      ],
+      "category": "cryptocurrency",
+      "suggestedStatus": "unknown",
+      "model": "rules-only"
+    }
+  },
+  {
+    "id": "DISC-4da680869f",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2a7e4388d24c52a35fd57dd42fa697&url=https%3a%2f%2fwww.ign.com%2farticles%2fthe-gta-6-mapping-project-is-over-but-for-the-people-behind-it-the-work-has-only-just-begun&c=6522739349158245648&mkt=en-us",
+    "title": "The GTA 6 Mapping Project Is Over, but for the People Behind It, the Work Has Only Just Begun",
+    "publisher": "bing.com",
+    "publishedAt": "2026-12-22T02:53:00.000Z",
+    "discoveredAt": "2026-12-22T13:42:22.899Z",
+    "feed": "bing-news",
+    "query": "CyberLeek",
+    "suggestedTier": 7,
+    "reviewStatus": "needs-analyst-review",
+    "classification": {
+      "entities": [],
+      "claims": [
+        "LEEK-CLM-028"
+      ],
+      "category": "leak",
+      "suggestedStatus": "unknown",
+      "model": "rules-only"
+    }
+  },
+  {
+    "id": "DISC-fa8dd1efa8",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2a7e43b28f4c49ad733b96a2b5ed64&url=https%3a%2f%2fwww.msn.com%2fen-us%2fnews%2fother%2fthat-big-gta-6-online-leak-is-fake-says-trusted-dataminer%2far-AA2k5iQ0&c=1305330350202554009&mkt=en-us",
+    "title": "That big GTA 6 online leak is fake, says trusted dataminer",
+    "publisher": "bing.com",
+    "publishedAt": "2026-12-21T17:45:29.000Z",
+    "discoveredAt": "2026-12-22T13:42:22.899Z",
+    "feed": "bing-news",
+    "query": "GTA VI leak",
+    "suggestedTier": 7,
+    "reviewStatus": "needs-analyst-review",
+    "classification": {
+      "entities": [],
+      "claims": [
+        "LEEK-CLM-004"
+      ],
+      "category": "misinformation",
+      "suggestedStatus": "unknown",
+      "model": "rules-only"
+    }
+  },
+  {
+    "id": "DISC-4085d64a34",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2a7e44f6744aca8dabd529649bc2f1&url=https%3a%2f%2fmp1st.com%2fnews%2fmandy-actress-didnt-know-working-on-gta-6&c=973876393704240413&mkt=en-us",
+    "title": "GTA 6 Actress Who Plays Mandy Didn’t Even Know She Was Working on the Game During Filming",
+    "publisher": "bing.com",
+    "publishedAt": "2026-12-21T23:44:00.000Z",
+    "discoveredAt": "2026-12-22T13:42:22.899Z",
+    "feed": "bing-news",
+    "query": "GTA 6 leak",
+    "suggestedTier": 7,
+    "reviewStatus": "needs-analyst-review",
+    "classification": {
+      "entities": [
+        "Rockstar Games"
+      ],
+      "claims": [],
+      "suggestedStatus": "unknown",
+      "model": "rules-only"
+    }
   }
 ]
