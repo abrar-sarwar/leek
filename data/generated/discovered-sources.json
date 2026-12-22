@@ -62777,5 +62777,124 @@
       "suggestedStatus": "unknown",
       "model": "rules-only"
     }
+  },
+  {
+    "id": "DISC-2790cc16a9",
+    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBKci03eEhFMlFfaTJSZjZFelZFYXBSUG8zWjNjaTY3aXprcGpNVFFhUzZZYlVoNm9aeXZlTkZNdFo5QkNlUlM1SS1yUHVEZ3BRWUN0dGE1SnRwREkzREZiV1d3?oc=5",
+    "title": "1 CYBERLEEK to ETH - CyberLeek to Ethereum Live Exchange Rate",
+    "publisher": "Bleap",
+    "publishedAt": "2026-12-14T11:59:14.000Z",
+    "discoveredAt": "2026-12-22T00:12:49.173Z",
+    "feed": "google-news",
+    "query": "Cyberleek",
+    "suggestedTier": 7,
+    "reviewStatus": "needs-analyst-review",
+    "classification": {
+      "entities": [
+        "CyberLeek"
+      ],
+      "claims": [],
+      "suggestedStatus": "unknown",
+      "model": "rules-only"
+    }
+  },
+  {
+    "id": "DISC-352290fbb8",
+    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQRmNmQzVmOXdValhVTjFDVmhSeEI2NUVOZHphVzdrU20xZjdCV0hzQzZNZWhKcTY5bGMzbFZ3U3V5RnUweHlFZjNsSjlYOW01bDUtZ3IzWDNRc3pZMGt2MEhQei1QckNoSG52NjVZeVBoQURrNm9Vb28xT3RaZ3VLdkZueXBZbnR2VE15ZlJkNnZxUlFQc1E?oc=5",
+    "title": "Rockstar Games Insider Comments on New GTA 6 Online Leak",
+    "publisher": "ComicBook.com",
+    "publishedAt": "2026-12-21T16:59:07.000Z",
+    "discoveredAt": "2026-12-22T00:12:49.173Z",
+    "feed": "google-news",
+    "query": "GTA VI leak",
+    "suggestedTier": 7,
+    "reviewStatus": "needs-analyst-review",
+    "classification": {
+      "entities": [
+        "Rockstar Games"
+      ],
+      "claims": [],
+      "category": "leak",
+      "suggestedStatus": "unknown",
+      "model": "rules-only"
+    }
+  },
+  {
+    "id": "DISC-1b571e6033",
+    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOUW95blo0Nk5xS1A4WERoUWtHZnZ4R2RHRlBOYjZvSEJVcUxnUHFTazRuUTlGWEp3UU10WkdiU0REYmQ0RXhONHF4UGVzWGlJVWFtVVFHOGlaTThkb0pFREFNVnR3eXVTOFBIQmRVSmdIanZ5a0pqNVdTNXpJMWVwYTMxZlFuMDRtamFwMGhWOXJJLTQ?oc=5",
+    "title": "A massive GTA 6 Online leak turned out to be false.",
+    "publisher": "GameGPU",
+    "publishedAt": "2026-12-21T16:07:00.000Z",
+    "discoveredAt": "2026-12-22T00:12:49.173Z",
+    "feed": "google-news",
+    "query": "GTA VI leak",
+    "suggestedTier": 7,
+    "reviewStatus": "needs-analyst-review",
+    "classification": {
+      "entities": [],
+      "claims": [],
+      "category": "leak",
+      "suggestedStatus": "unknown",
+      "model": "rules-only"
+    }
+  },
+  {
+    "id": "DISC-b72f02b8ab",
+    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOSVh4Wl9NRWE3T0Z1N0JTRXZpZ1JfUzNfbG1tMmpUbkUxYXlWSkRzUlhOVkI2YjdLeDdNTUYxaTBzek9yV3A0SnBYNTQ4bXlrRTN2OXkxWTliMHN6bUY4NS1xSVl6eElNSzAxZFcwb3lhV1dtT1ZtZU9hWXVoVlJXNDZnMjRtQQ?oc=5",
+    "title": "GTA 6 Online Leak Reveals PS5 and Xbox Crossplay, Gambling, and Subscription Plans",
+    "publisher": "Yahoo Tech",
+    "publishedAt": "2026-12-21T18:54:53.000Z",
+    "discoveredAt": "2026-12-22T00:12:49.173Z",
+    "feed": "google-news",
+    "query": "GTA 6 leak",
+    "suggestedTier": 7,
+    "reviewStatus": "needs-analyst-review",
+    "classification": {
+      "entities": [],
+      "claims": [
+        "LEEK-CLM-006"
+      ],
+      "category": "leak",
+      "suggestedStatus": "unknown",
+      "model": "rules-only"
+    }
+  },
+  {
+    "id": "DISC-fea7fbe2e6",
+    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBhYm1QOGd4UEd5aGdPU1VHWFlVMjhrQ1lPZ1hyR1pKdHVicnlOaDJMS3JlbkxfcVFzXy00ZkdzSXQyWjJScTliZ1VzNUxMcjlnOV9EREZUWGoyaS11cnlEc0lLbnVGWUItWGlpdmctWk8?oc=5",
+    "title": "GTA 6: Online Multiplayer Leaks Officially Debunked",
+    "publisher": "FandomWire",
+    "publishedAt": "2026-12-21T19:24:11.000Z",
+    "discoveredAt": "2026-12-22T00:12:49.173Z",
+    "feed": "google-news",
+    "query": "GTA 6 leak",
+    "suggestedTier": 7,
+    "reviewStatus": "needs-analyst-review",
+    "classification": {
+      "entities": [],
+      "claims": [],
+      "category": "correction",
+      "suggestedStatus": "retracted",
+      "model": "rules-only"
+    }
+  },
+  {
+    "id": "DISC-36abc3ad9d",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b29c086e74c4eb79af50c56d9a6275c&url=https%3a%2f%2fwww.msn.com%2fen-us%2fnews%2fother%2fgta-6-live-online-mode-leak-addressed-by-renowned-dataminer%2far-AA2k3PSA&c=9541375863788728124&mkt=en-us",
+    "title": "GTA 6 live: Online mode leak addressed by renowned dataminer",
+    "publisher": "bing.com",
+    "publishedAt": "2026-12-21T09:01:29.000Z",
+    "discoveredAt": "2026-12-22T00:12:49.173Z",
+    "feed": "bing-news",
+    "query": "GTA VI leak",
+    "suggestedTier": 7,
+    "reviewStatus": "needs-analyst-review",
+    "classification": {
+      "entities": [],
+      "claims": [],
+      "category": "leak",
+      "suggestedStatus": "unknown",
+      "model": "rules-only"
+    }
   }
 ]

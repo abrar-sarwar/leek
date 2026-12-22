@@ -19498,5 +19498,65 @@
     "suggestedStatus": "unknown",
     "reviewStatus": "needs-analyst-review",
     "note": "Rules-only classification. Confirm the event date from the article body before promoting; the reportedAt value is the publication time, not the event time."
+  },
+  {
+    "id": "PEND-352290fbb8",
+    "title": "Rockstar Games Insider Comments on New GTA 6 Online Leak",
+    "reportedAt": "2026-12-21T16:59:07.000Z",
+    "category": "leak",
+    "sourceUrls": [
+      "https://news.google.com/rss/articles/CBMilgFBVV95cUxQRmNmQzVmOXdValhVTjFDVmhSeEI2NUVOZHphVzdrU20xZjdCV0hzQzZNZWhKcTY5bGMzbFZ3U3V5RnUweHlFZjNsSjlYOW01bDUtZ3IzWDNRc3pZMGt2MEhQei1QckNoSG52NjVZeVBoQURrNm9Vb28xT3RaZ3VLdkZueXBZbnR2VE15ZlJkNnZxUlFQc1E?oc=5"
+    ],
+    "suggestedStatus": "unknown",
+    "reviewStatus": "needs-analyst-review",
+    "note": "Rules-only classification. Confirm the event date from the article body before promoting; the reportedAt value is the publication time, not the event time."
+  },
+  {
+    "id": "PEND-1b571e6033",
+    "title": "A massive GTA 6 Online leak turned out to be false.",
+    "reportedAt": "2026-12-21T16:07:00.000Z",
+    "category": "leak",
+    "sourceUrls": [
+      "https://news.google.com/rss/articles/CBMikwFBVV95cUxOUW95blo0Nk5xS1A4WERoUWtHZnZ4R2RHRlBOYjZvSEJVcUxnUHFTazRuUTlGWEp3UU10WkdiU0REYmQ0RXhONHF4UGVzWGlJVWFtVVFHOGlaTThkb0pFREFNVnR3eXVTOFBIQmRVSmdIanZ5a0pqNVdTNXpJMWVwYTMxZlFuMDRtamFwMGhWOXJJLTQ?oc=5"
+    ],
+    "suggestedStatus": "unknown",
+    "reviewStatus": "needs-analyst-review",
+    "note": "Rules-only classification. Confirm the event date from the article body before promoting; the reportedAt value is the publication time, not the event time."
+  },
+  {
+    "id": "PEND-b72f02b8ab",
+    "title": "GTA 6 Online Leak Reveals PS5 and Xbox Crossplay, Gambling, and Subscription Plans",
+    "reportedAt": "2026-12-21T18:54:53.000Z",
+    "category": "leak",
+    "sourceUrls": [
+      "https://news.google.com/rss/articles/CBMihgFBVV95cUxOSVh4Wl9NRWE3T0Z1N0JTRXZpZ1JfUzNfbG1tMmpUbkUxYXlWSkRzUlhOVkI2YjdLeDdNTUYxaTBzek9yV3A0SnBYNTQ4bXlrRTN2OXkxWTliMHN6bUY4NS1xSVl6eElNSzAxZFcwb3lhV1dtT1ZtZU9hWXVoVlJXNDZnMjRtQQ?oc=5"
+    ],
+    "suggestedStatus": "unknown",
+    "reviewStatus": "needs-analyst-review",
+    "note": "Rules-only classification. Confirm the event date from the article body before promoting; the reportedAt value is the publication time, not the event time."
+  },
+  {
+    "id": "PEND-fea7fbe2e6",
+    "title": "GTA 6: Online Multiplayer Leaks Officially Debunked",
+    "reportedAt": "2026-12-21T19:24:11.000Z",
+    "category": "correction",
+    "sourceUrls": [
+      "https://news.google.com/rss/articles/CBMicEFVX3lxTFBhYm1QOGd4UEd5aGdPU1VHWFlVMjhrQ1lPZ1hyR1pKdHVicnlOaDJMS3JlbkxfcVFzXy00ZkdzSXQyWjJScTliZ1VzNUxMcjlnOV9EREZUWGoyaS11cnlEc0lLbnVGWUItWGlpdmctWk8?oc=5"
+    ],
+    "suggestedStatus": "retracted",
+    "reviewStatus": "needs-analyst-review",
+    "note": "Rules-only classification. Confirm the event date from the article body before promoting; the reportedAt value is the publication time, not the event time."
+  },
+  {
+    "id": "PEND-36abc3ad9d",
+    "title": "GTA 6 live: Online mode leak addressed by renowned dataminer",
+    "reportedAt": "2026-12-21T09:01:29.000Z",
+    "category": "leak",
+    "sourceUrls": [
+      "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b29c086e74c4eb79af50c56d9a6275c&url=https%3a%2f%2fwww.msn.com%2fen-us%2fnews%2fother%2fgta-6-live-online-mode-leak-addressed-by-renowned-dataminer%2far-AA2k3PSA&c=9541375863788728124&mkt=en-us"
+    ],
+    "suggestedStatus": "unknown",
+    "reviewStatus": "needs-analyst-review",
+    "note": "Rules-only classification. Confirm the event date from the article body before promoting; the reportedAt value is the publication time, not the event time."
   }
 ]

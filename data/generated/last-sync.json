@@ -1,5 +1,5 @@
 {
-  "ranAt": "2026-12-21T14:36:37.624Z",
+  "ranAt": "2026-12-22T00:12:49.173Z",
   "feeds": [
     {
       "name": "google-news:CyberLeek",
@@ -34,7 +34,7 @@
     {
       "name": "google-news:CyberLeek Microsoft",
       "ok": true,
-      "items": 48
+      "items": 49
     },
     {
       "name": "google-news:CyberLeek Discord",
@@ -94,8 +94,8 @@
       "error": "HTTP 401"
     }
   ],
-  "discovered": 3005,
-  "newSinceLastRun": 11,
-  "pending": 1625,
+  "discovered": 3011,
+  "newSinceLastRun": 6,
+  "pending": 1630,
   "analysisMode": "rules-only"
 }
