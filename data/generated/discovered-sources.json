@@ -63093,5 +63093,47 @@
       "suggestedStatus": "unknown",
       "model": "rules-only"
     }
+  },
+  {
+    "id": "DISC-c7ca266bdc",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2aff3bbfd14c8cae682cffa5e63a50&url=https%3a%2f%2fcomicbook.com%2fgaming%2fnews%2fgta-6-leak-reveals-over-500-cut-songs-from-game%2f&c=861178639066539710&mkt=en-us",
+    "title": "GTA 6 Leak Reveals Over 500 Cut Songs From Game",
+    "publisher": "bing.com",
+    "publishedAt": "2026-12-22T06:04:00.000Z",
+    "discoveredAt": "2026-12-22T22:51:03.487Z",
+    "feed": "bing-news",
+    "query": "GTA VI leak",
+    "suggestedTier": 7,
+    "reviewStatus": "needs-analyst-review",
+    "classification": {
+      "entities": [],
+      "claims": [
+        "LEEK-CLM-028"
+      ],
+      "category": "leak",
+      "suggestedStatus": "unknown",
+      "model": "rules-only"
+    }
+  },
+  {
+    "id": "DISC-6b4258ad30",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2aff3bbfd14c8cae682cffa5e63a50&url=https%3a%2f%2fhothardware.com%2fnews%2fgta-6-online-leak-ps5-xbox-crossplay&c=4561296928935681747&mkt=en-us",
+    "title": "GTA 6 Online Leak Sparks PS5 And Xbox Crossplay Hype But There's A Catch",
+    "publisher": "bing.com",
+    "publishedAt": "2026-12-22T09:35:00.000Z",
+    "discoveredAt": "2026-12-22T22:51:03.487Z",
+    "feed": "bing-news",
+    "query": "GTA VI leak",
+    "suggestedTier": 7,
+    "reviewStatus": "needs-analyst-review",
+    "classification": {
+      "entities": [],
+      "claims": [
+        "LEEK-CLM-006"
+      ],
+      "category": "leak",
+      "suggestedStatus": "unknown",
+      "model": "rules-only"
+    }
   }
 ]

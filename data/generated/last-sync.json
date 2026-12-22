@@ -1,70 +1,82 @@
 {
-  "ranAt": "2026-12-22T13:42:22.899Z",
+  "ranAt": "2026-12-22T22:51:03.487Z",
   "feeds": [
     {
       "name": "google-news:CyberLeek",
-      "ok": true,
-      "items": 100
+      "ok": false,
+      "items": 0,
+      "error": "HTTP 503"
     },
     {
       "name": "google-news:Cyberleek",
-      "ok": true,
-      "items": 100
+      "ok": false,
+      "items": 0,
+      "error": "HTTP 503"
     },
     {
       "name": "google-news:GTA VI leak",
-      "ok": true,
-      "items": 100
+      "ok": false,
+      "items": 0,
+      "error": "HTTP 503"
     },
     {
       "name": "google-news:GTA 6 leak",
-      "ok": true,
-      "items": 100
+      "ok": false,
+      "items": 0,
+      "error": "HTTP 503"
     },
     {
       "name": "google-news:Take-Two CyberLeek",
-      "ok": true,
-      "items": 100
+      "ok": false,
+      "items": 0,
+      "error": "HTTP 503"
     },
     {
       "name": "google-news:Rockstar CyberLeek",
-      "ok": true,
-      "items": 100
+      "ok": false,
+      "items": 0,
+      "error": "HTTP 503"
     },
     {
       "name": "google-news:CyberLeek Microsoft",
-      "ok": true,
-      "items": 49
+      "ok": false,
+      "items": 0,
+      "error": "HTTP 503"
     },
     {
       "name": "google-news:CyberLeek Discord",
-      "ok": true,
-      "items": 58
+      "ok": false,
+      "items": 0,
+      "error": "HTTP 503"
     },
     {
       "name": "google-news:CyberLeek subpoena",
-      "ok": true,
-      "items": 42
+      "ok": false,
+      "items": 0,
+      "error": "HTTP 503"
     },
     {
       "name": "google-news:CyberLeek dead man switch",
-      "ok": true,
-      "items": 40
+      "ok": false,
+      "items": 0,
+      "error": "HTTP 503"
     },
     {
       "name": "google-news:CyberLeek arrest",
-      "ok": true,
-      "items": 47
+      "ok": false,
+      "items": 0,
+      "error": "HTTP 503"
     },
     {
       "name": "google-news:CyberLeek $CYBERLEEK",
-      "ok": true,
-      "items": 22
+      "ok": false,
+      "items": 0,
+      "error": "HTTP 503"
     },
     {
       "name": "bing-news:CyberLeek",
       "ok": true,
-      "items": 11
+      "items": 10
     },
     {
       "name": "bing-news:Cyberleek",
@@ -74,7 +86,7 @@
     {
       "name": "bing-news:GTA VI leak",
       "ok": true,
-      "items": 11
+      "items": 12
     },
     {
       "name": "bing-news:GTA 6 leak",
@@ -85,7 +97,7 @@
       "name": "gdelt",
       "ok": false,
       "items": 0,
-      "error": "Unexpected token 'P', \"Parenthese\"... is not valid JSON"
+      "error": "HTTP 429"
     },
     {
       "name": "courtlistener",
@@ -94,8 +106,8 @@
       "error": "HTTP 401"
     }
   ],
-  "discovered": 3021,
-  "newSinceLastRun": 10,
-  "pending": 1635,
+  "discovered": 3023,
+  "newSinceLastRun": 2,
+  "pending": 1637,
   "analysisMode": "rules-only"
 }
