@@ -1,5 +1,5 @@
 {
-  "ranAt": "2026-12-23T05:20:19.261Z",
+  "ranAt": "2026-12-23T13:20:48.960Z",
   "feeds": [
     {
       "name": "google-news:CyberLeek",
@@ -44,7 +44,7 @@
     {
       "name": "google-news:CyberLeek subpoena",
       "ok": true,
-      "items": 42
+      "items": 41
     },
     {
       "name": "google-news:CyberLeek dead man switch",
@@ -79,13 +79,13 @@
     {
       "name": "bing-news:GTA 6 leak",
       "ok": true,
-      "items": 12
+      "items": 10
     },
     {
       "name": "gdelt",
       "ok": false,
       "items": 0,
-      "error": "fetch failed"
+      "error": "Unexpected token 'P', \"Parenthese\"... is not valid JSON"
     },
     {
       "name": "courtlistener",
@@ -94,8 +94,8 @@
       "error": "HTTP 401"
     }
   ],
-  "discovered": 3027,
+  "discovered": 3031,
   "newSinceLastRun": 4,
-  "pending": 1640,
+  "pending": 1644,
   "analysisMode": "rules-only"
 }

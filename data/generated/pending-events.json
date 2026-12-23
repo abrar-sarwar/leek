@@ -19678,5 +19678,53 @@
     "suggestedStatus": "unknown",
     "reviewStatus": "needs-analyst-review",
     "note": "Rules-only classification. Confirm the event date from the article body before promoting; the reportedAt value is the publication time, not the event time."
+  },
+  {
+    "id": "PEND-c1aba4f89c",
+    "title": "GTA 6 Leaked Story Expansion Sounds Too Good To Be True",
+    "reportedAt": "2026-12-23T11:29:34.000Z",
+    "category": "leak",
+    "sourceUrls": [
+      "https://news.google.com/rss/articles/CBMikwFBVV95cUxOOFJTdzhUclhOYXFMdnMxcVhOci12ODR1VlBvOFFfX3BGcms3VS1UYlcwX09wU2RzbV9oV3EwVXR5ZENTNUtVX0R2VElqaDcxNE1qd3FUSUEzR0d1dHpRelVXVlEyOVRucnAtRk1nOVR5VDdBa1czMWFyMEZSQXR1ZkpRem9Xbno4QXRreDMxWTFYWkk?oc=5"
+    ],
+    "suggestedStatus": "unknown",
+    "reviewStatus": "needs-analyst-review",
+    "note": "Rules-only classification. Confirm the event date from the article body before promoting; the reportedAt value is the publication time, not the event time."
+  },
+  {
+    "id": "PEND-8ac093ae43",
+    "title": "GitHub Pulls Unofficial GTA 6 PC Port VODKA; Developers Move to Own Server",
+    "reportedAt": "2026-12-23T12:20:07.000Z",
+    "category": "microsoft",
+    "sourceUrls": [
+      "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOaEt2Y0dzZjI2UEVHREZLREFaUVQ4YjlXbmg2ODhEOEh1cUpleEJKQUNsSTJ6Y3Z6NFRkM2ZzT2hReGxXamlManVYV3JIazBwNVFNSWJmYjVadW04Y1NlMjV3M3ZnSlZJUXdEeFNOcHJMY1VCS2VoWnF6Q1MzLU5GSkI4Y0dyZC1IQTBqY2dpdTNSM3dUMGU3NzN4SEVNTUliSzNUQWp1d1c2Wkdlb05tYUJvR0s2SEhFOE5wR1VEYlg4QkE?oc=5"
+    ],
+    "suggestedStatus": "unknown",
+    "reviewStatus": "needs-analyst-review",
+    "note": "Rules-only classification. Confirm the event date from the article body before promoting; the reportedAt value is the publication time, not the event time."
+  },
+  {
+    "id": "PEND-8d5fe53733",
+    "title": "'Even Though the Game Is Finally Here, There's Still So Much Left to Discover' — the GTA 6 Superfans Who Spent Years Piecing Together the Map Now Have a New Mission",
+    "reportedAt": "2026-12-22T10:53:52.000Z",
+    "category": "leak",
+    "sourceUrls": [
+      "https://news.google.com/rss/articles/CBMivAFBVV95cUxNNFp0ZkNCQ1pndVIwd3JBLUh6VmNYNmYyS3RBVWpIaG1CMVhleHhzR3dKMm1qc0tTbU56dFZfRnBxdDYzTS16cG1mQjRMQjhpalhvdVZQY3VZQ3FqNkRhVTBkMG53R2dXMnVZaUtuVzlpOXJ3SG5vVzhNVXlhSWF5N1M4OGo1Z1N5clMtLTZJcF9KQWRpeWdOYmRHMm9fcjBsYWNMbkp0NzNkM2xzQmI1ZHBRMm1JbWk1bGZsNg?oc=5"
+    ],
+    "suggestedStatus": "unknown",
+    "reviewStatus": "needs-analyst-review",
+    "note": "Rules-only classification. Confirm the event date from the article body before promoting; the reportedAt value is the publication time, not the event time."
+  },
+  {
+    "id": "PEND-107585fd43",
+    "title": "GTA 6 PC Port: 1 DMCA Notice, 0 Confirmed C&D Letters",
+    "reportedAt": "2026-12-20T17:35:57.000Z",
+    "category": "legal",
+    "sourceUrls": [
+      "https://news.google.com/rss/articles/CBMiowFBVV95cUxNWXFldWRJNk1sQUpsOXlsM2ZoWDZMNU1VTjlaUDg4Rk9fLUk4VG9IR1hvSHRwY1piU1V6T1QwaUUzaGEzMUNPTXJmRU15cnY5c2RCN19zMVVPZ1l6Tk45VDFaSjNaalplMnFHaXJRV0NfbGxackZtbm52WG9fenJWYmRLY0R5OG9Jb1lCajM0aTBWOWo0M1A2RXFzeWw5Z3FhX0Q4?oc=5"
+    ],
+    "suggestedStatus": "unknown",
+    "reviewStatus": "needs-analyst-review",
+    "note": "Rules-only classification. Confirm the event date from the article body before promoting; the reportedAt value is the publication time, not the event time."
   }
 ]

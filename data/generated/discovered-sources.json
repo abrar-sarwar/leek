@@ -63216,5 +63216,89 @@
       "suggestedStatus": "unknown",
       "model": "rules-only"
     }
+  },
+  {
+    "id": "DISC-c1aba4f89c",
+    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOOFJTdzhUclhOYXFMdnMxcVhOci12ODR1VlBvOFFfX3BGcms3VS1UYlcwX09wU2RzbV9oV3EwVXR5ZENTNUtVX0R2VElqaDcxNE1qd3FUSUEzR0d1dHpRelVXVlEyOVRucnAtRk1nOVR5VDdBa1czMWFyMEZSQXR1ZkpRem9Xbno4QXRreDMxWTFYWkk?oc=5",
+    "title": "GTA 6 Leaked Story Expansion Sounds Too Good To Be True",
+    "publisher": "OpenCritic",
+    "publishedAt": "2026-12-23T11:29:34.000Z",
+    "discoveredAt": "2026-12-23T13:20:48.960Z",
+    "feed": "google-news",
+    "query": "GTA VI leak",
+    "suggestedTier": 7,
+    "reviewStatus": "needs-analyst-review",
+    "classification": {
+      "entities": [],
+      "claims": [
+        "LEEK-CLM-029"
+      ],
+      "category": "leak",
+      "suggestedStatus": "unknown",
+      "model": "rules-only"
+    }
+  },
+  {
+    "id": "DISC-8ac093ae43",
+    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOaEt2Y0dzZjI2UEVHREZLREFaUVQ4YjlXbmg2ODhEOEh1cUpleEJKQUNsSTJ6Y3Z6NFRkM2ZzT2hReGxXamlManVYV3JIazBwNVFNSWJmYjVadW04Y1NlMjV3M3ZnSlZJUXdEeFNOcHJMY1VCS2VoWnF6Q1MzLU5GSkI4Y0dyZC1IQTBqY2dpdTNSM3dUMGU3NzN4SEVNTUliSzNUQWp1d1c2Wkdlb05tYUJvR0s2SEhFOE5wR1VEYlg4QkE?oc=5",
+    "title": "GitHub Pulls Unofficial GTA 6 PC Port VODKA; Developers Move to Own Server",
+    "publisher": "Tech Times",
+    "publishedAt": "2026-12-23T12:20:07.000Z",
+    "discoveredAt": "2026-12-23T13:20:48.960Z",
+    "feed": "google-news",
+    "query": "GTA VI leak",
+    "suggestedTier": 7,
+    "reviewStatus": "needs-analyst-review",
+    "classification": {
+      "entities": [
+        "Microsoft / GitHub"
+      ],
+      "claims": [],
+      "category": "microsoft",
+      "suggestedStatus": "unknown",
+      "model": "rules-only"
+    }
+  },
+  {
+    "id": "DISC-8d5fe53733",
+    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNNFp0ZkNCQ1pndVIwd3JBLUh6VmNYNmYyS3RBVWpIaG1CMVhleHhzR3dKMm1qc0tTbU56dFZfRnBxdDYzTS16cG1mQjRMQjhpalhvdVZQY3VZQ3FqNkRhVTBkMG53R2dXMnVZaUtuVzlpOXJ3SG5vVzhNVXlhSWF5N1M4OGo1Z1N5clMtLTZJcF9KQWRpeWdOYmRHMm9fcjBsYWNMbkp0NzNkM2xzQmI1ZHBRMm1JbWk1bGZsNg?oc=5",
+    "title": "'Even Though the Game Is Finally Here, There's Still So Much Left to Discover' — the GTA 6 Superfans Who Spent Years Piecing Together the Map Now Have a New Mission",
+    "publisher": "IGN",
+    "publishedAt": "2026-12-22T10:53:52.000Z",
+    "discoveredAt": "2026-12-23T13:20:48.960Z",
+    "feed": "google-news",
+    "query": "GTA VI leak",
+    "suggestedTier": 7,
+    "reviewStatus": "needs-analyst-review",
+    "classification": {
+      "entities": [],
+      "claims": [
+        "LEEK-CLM-028"
+      ],
+      "category": "leak",
+      "suggestedStatus": "unknown",
+      "model": "rules-only"
+    }
+  },
+  {
+    "id": "DISC-107585fd43",
+    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNWXFldWRJNk1sQUpsOXlsM2ZoWDZMNU1VTjlaUDg4Rk9fLUk4VG9IR1hvSHRwY1piU1V6T1QwaUUzaGEzMUNPTXJmRU15cnY5c2RCN19zMVVPZ1l6Tk45VDFaSjNaalplMnFHaXJRV0NfbGxackZtbm52WG9fenJWYmRLY0R5OG9Jb1lCajM0aTBWOWo0M1A2RXFzeWw5Z3FhX0Q4?oc=5",
+    "title": "GTA 6 PC Port: 1 DMCA Notice, 0 Confirmed C&D Letters",
+    "publisher": "shattered.io",
+    "publishedAt": "2026-12-20T17:35:57.000Z",
+    "discoveredAt": "2026-12-23T13:20:48.960Z",
+    "feed": "google-news",
+    "query": "GTA VI leak",
+    "suggestedTier": 7,
+    "reviewStatus": "needs-analyst-review",
+    "classification": {
+      "entities": [],
+      "claims": [
+        "LEEK-CLM-023"
+      ],
+      "category": "legal",
+      "suggestedStatus": "unknown",
+      "model": "rules-only"
+    }
   }
 ]
