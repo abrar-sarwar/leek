@@ -8446,5 +8446,21 @@
     "domains": [
       "news.google.com"
     ]
+  },
+  {
+    "date": "2026-12-23",
+    "feed": "google-news:GTA VI leak",
+    "count": 4,
+    "domains": [
+      "news.google.com"
+    ]
+  },
+  {
+    "date": "2026-12-23",
+    "feed": "google-news:GTA 6 leak",
+    "count": 1,
+    "domains": [
+      "news.google.com"
+    ]
   }
 ]

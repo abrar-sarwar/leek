@@ -19726,5 +19726,29 @@
     "suggestedStatus": "unknown",
     "reviewStatus": "needs-analyst-review",
     "note": "Rules-only classification. Confirm the event date from the article body before promoting; the reportedAt value is the publication time, not the event time."
+  },
+  {
+    "id": "PEND-4263668da1",
+    "title": "GTA 6 Leak Suggests Over 500 Songs May Have Been Cut, Including 117 Potentially Missing From Vice City FM",
+    "reportedAt": "2026-12-23T13:20:26.000Z",
+    "category": "leak",
+    "sourceUrls": [
+      "https://news.google.com/rss/articles/CBMie0FVX3lxTFB0WFgySHNMel9zTFFTaU1UMzV0SG1RZEdjS2REVVRkQXFEaFlqb2RmRndhTlU4WEVneG9lWmdVcFFic2VTeWNYV0kybjI3anhrUlRDTVhpYktUaU8zTXZybEpiM2loRjM4anNFbVpRaWh3Rl8yQ05KTHVINA?oc=5"
+    ],
+    "suggestedStatus": "unknown",
+    "reviewStatus": "needs-analyst-review",
+    "note": "Rules-only classification. Confirm the event date from the article body before promoting; the reportedAt value is the publication time, not the event time."
+  },
+  {
+    "id": "PEND-d637ed1afe",
+    "title": "GTA 6 Online Leaks Point to Major Multiplayer Overhaul and 2027 Launch",
+    "reportedAt": "2026-12-21T08:00:00.000Z",
+    "category": "leak",
+    "sourceUrls": [
+      "https://news.google.com/rss/articles/CBMif0FVX3lxTFA4Slpuc2NTblRrWnljTkJRcWswWFB0dDU3cmthMzZYVGxNNU1CTGE1WmM0dlppeWhubnF1M3J3bEl2NXdYdmNsZ3JUT3UtVnBsRVk5enZJc1RQNGQzM2tsaTlyQWxudmE4REdObHR6Y1BwWkZRSkpUSUNLYnVfbUU?oc=5"
+    ],
+    "suggestedStatus": "unknown",
+    "reviewStatus": "needs-analyst-review",
+    "note": "Rules-only classification. Confirm the event date from the article body before promoting; the reportedAt value is the publication time, not the event time."
   }
 ]

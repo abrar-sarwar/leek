@@ -63300,5 +63300,103 @@
       "suggestedStatus": "unknown",
       "model": "rules-only"
     }
+  },
+  {
+    "id": "DISC-6167169e60",
+    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPQl9GQ3RXdlFWbGp4VlBlRmt5MjBBWWozZWxrVjdfQ3NWS1NTai1SLXJJWWZZV2Vad1lOOEFMRFJHeXlmZ3FBRXRZY1VSb0RlTlJaOXE5S0tpay1MN25oSDFVQWhEcHM0S2Q0ajdnRzdQR2JkajJCLXZnM3Z0MktBT1kyQmZIZVNCMWhOQWpGWkVZYTNvX3ZTVTFhSExqTFp4dWlPZk8tLUtjTTFsRmF2VFRQeFNpb1VvUHBkcmNNMlU0dnM0Tm1n?oc=5",
+    "title": "GTA 6 PC port emerges online as Rockstar Games wages war against unofficial projects",
+    "publisher": "GAMINGbible",
+    "publishedAt": "2026-12-23T20:00:02.000Z",
+    "discoveredAt": "2026-12-23T22:41:35.118Z",
+    "feed": "google-news",
+    "query": "GTA VI leak",
+    "suggestedTier": 7,
+    "reviewStatus": "needs-analyst-review",
+    "classification": {
+      "entities": [
+        "Rockstar Games"
+      ],
+      "claims": [],
+      "suggestedStatus": "unknown",
+      "model": "rules-only"
+    }
+  },
+  {
+    "id": "DISC-fa45a644ca",
+    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOYXNqeTlFcW1vcTRwNUF5MGFxa1Q2b1FJYUpIN2VPdVRSQ1NyLXZRMlFZLWVQalNoejEtQUxsekRsT0pEdUlZeUpzNFNreFliYUNBdndGby1UZG9RdHdVSmw3VUQxRERseEdST2RDUDhINEdqajd5MWFQNS1SZzU2Y1BJN0pLMF9MUHBaem8zWQ?oc=5",
+    "title": "GTA 6 on SNES: 4 MB Demo Is Fan-Made, Not the Game",
+    "publisher": "shattered.io",
+    "publishedAt": "2026-12-23T17:08:27.000Z",
+    "discoveredAt": "2026-12-23T22:41:35.118Z",
+    "feed": "google-news",
+    "query": "GTA VI leak",
+    "suggestedTier": 7,
+    "reviewStatus": "needs-analyst-review",
+    "classification": {
+      "entities": [],
+      "claims": [],
+      "suggestedStatus": "unknown",
+      "model": "rules-only"
+    }
+  },
+  {
+    "id": "DISC-0c27633f11",
+    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQNXRlVFM0cFhFZmU0NFBwLXJfOGxVQUg4eWxHa3lIOEhLMzNvVDdjQVRmY01YQ2N4eTF1MXhieGpFMWs2NEQ5YWVOeld1T3I4OXNyM2NEOUhYdnJGYnpvMlFRb1Q5WXl1Sk1rU0p4eFdEU1RBU2F6LWdMS3RkNndBWDJ3WUhMazMzRXFocFIxdnlCdTI5VmVoa3JGTQ?oc=5",
+    "title": "GTA 6 Online Datamine: 4 Claims, 0 Rockstar Quotes",
+    "publisher": "shattered.io",
+    "publishedAt": "2026-12-23T13:58:26.000Z",
+    "discoveredAt": "2026-12-23T22:41:35.118Z",
+    "feed": "google-news",
+    "query": "GTA VI leak",
+    "suggestedTier": 7,
+    "reviewStatus": "needs-analyst-review",
+    "classification": {
+      "entities": [
+        "Rockstar Games"
+      ],
+      "claims": [],
+      "suggestedStatus": "unknown",
+      "model": "rules-only"
+    }
+  },
+  {
+    "id": "DISC-4263668da1",
+    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFB0WFgySHNMel9zTFFTaU1UMzV0SG1RZEdjS2REVVRkQXFEaFlqb2RmRndhTlU4WEVneG9lWmdVcFFic2VTeWNYV0kybjI3anhrUlRDTVhpYktUaU8zTXZybEpiM2loRjM4anNFbVpRaWh3Rl8yQ05KTHVINA?oc=5",
+    "title": "GTA 6 Leak Suggests Over 500 Songs May Have Been Cut, Including 117 Potentially Missing From Vice City FM",
+    "publisher": "International Business Times UK",
+    "publishedAt": "2026-12-23T13:20:26.000Z",
+    "discoveredAt": "2026-12-23T22:41:35.118Z",
+    "feed": "google-news",
+    "query": "GTA VI leak",
+    "suggestedTier": 7,
+    "reviewStatus": "needs-analyst-review",
+    "classification": {
+      "entities": [],
+      "claims": [
+        "LEEK-CLM-028"
+      ],
+      "category": "leak",
+      "suggestedStatus": "unknown",
+      "model": "rules-only"
+    }
+  },
+  {
+    "id": "DISC-d637ed1afe",
+    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA4Slpuc2NTblRrWnljTkJRcWswWFB0dDU3cmthMzZYVGxNNU1CTGE1WmM0dlppeWhubnF1M3J3bEl2NXdYdmNsZ3JUT3UtVnBsRVk5enZJc1RQNGQzM2tsaTlyQWxudmE4REdObHR6Y1BwWkZRSkpUSUNLYnVfbUU?oc=5",
+    "title": "GTA 6 Online Leaks Point to Major Multiplayer Overhaul and 2027 Launch",
+    "publisher": "NoobFeed",
+    "publishedAt": "2026-12-21T08:00:00.000Z",
+    "discoveredAt": "2026-12-23T22:41:35.118Z",
+    "feed": "google-news",
+    "query": "GTA 6 leak",
+    "suggestedTier": 7,
+    "reviewStatus": "needs-analyst-review",
+    "classification": {
+      "entities": [],
+      "claims": [],
+      "category": "leak",
+      "suggestedStatus": "unknown",
+      "model": "rules-only"
+    }
   }
 ]
