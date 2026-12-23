@@ -63135,5 +63135,86 @@
       "suggestedStatus": "unknown",
       "model": "rules-only"
     }
+  },
+  {
+    "id": "DISC-bef62f8dc5",
+    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQWkVsMlhuaDJTNS05YVozdEhDOHFEbUNMck9uNkFEZXp3anprcEROQmMxNUprc1lUVWpBQXlVYkpvSzBZWlZ6RzRWdmVQOERBMnlSeW9mZTFEdXo2X3NhZmpxVlFSQWhPMlRJY3FJVDJYZFluUEtFdXYxT1VRUjlNNkF1MHNySmQ4a1R3Y1pWN0JwT1N6SnpJ?oc=5",
+    "title": "GTA 6 Online Crossplay Leak: 12 Co-op Setups, 1 Denial",
+    "publisher": "shattered.io",
+    "publishedAt": "2026-12-23T03:03:26.000Z",
+    "discoveredAt": "2026-12-23T05:20:19.261Z",
+    "feed": "google-news",
+    "query": "GTA VI leak",
+    "suggestedTier": 7,
+    "reviewStatus": "needs-analyst-review",
+    "classification": {
+      "entities": [],
+      "claims": [],
+      "category": "leak",
+      "suggestedStatus": "unknown",
+      "model": "rules-only"
+    }
+  },
+  {
+    "id": "DISC-728efd2a2b",
+    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNTGh4d1ZNWUE1b2E3NzZiT0xQWXRvVXVrS1hnbDRRWVcxcHdWOTB4aVRVTnpqeVlhTlMwOF9zNzhnclI2WkdPaE9Oc0N5azhFY1l4QWd5UTk5R3liNl92UXZ5akdoeG83d09yMXMwTGlGNkZTSllqZzZoUTVJRGM2eFZWQQ?oc=5",
+    "title": "GTA 6 Leak Points to Over 500 Missing Songs",
+    "publisher": "OpenCritic",
+    "publishedAt": "2026-12-23T00:19:27.000Z",
+    "discoveredAt": "2026-12-23T05:20:19.261Z",
+    "feed": "google-news",
+    "query": "GTA VI leak",
+    "suggestedTier": 7,
+    "reviewStatus": "needs-analyst-review",
+    "classification": {
+      "entities": [],
+      "claims": [
+        "LEEK-CLM-028"
+      ],
+      "category": "leak",
+      "suggestedStatus": "unknown",
+      "model": "rules-only"
+    }
+  },
+  {
+    "id": "DISC-802ffd27e2",
+    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPSTJEUGZ4WXB6N0h5Q1JYNVFobXZ1ZTVEc3Y3SlZUajRGZVVlak5lRXZnbHhrMjJTejVQRElzZDFFalRnYnFKT05OTHJ4Xzhic04yXzZ3YWxsLXRPRDVPbW51QmFueHI2VkpYQ1F6QUpWa01BMkloczlVT2xrQTctYU56ZWZrdU15OEFlSmJIM20xVk14RTBtZTZtX0NJSEV5ZTMzeUhScXZxQnAw?oc=5",
+    "title": "Is Liberty City coming to GTA 6? Rockstar hasn't said, but players found a hidden district",
+    "publisher": "Nacionale",
+    "publishedAt": "2026-12-23T02:13:29.000Z",
+    "discoveredAt": "2026-12-23T05:20:19.261Z",
+    "feed": "google-news",
+    "query": "GTA VI leak",
+    "suggestedTier": 7,
+    "reviewStatus": "needs-analyst-review",
+    "classification": {
+      "entities": [
+        "Rockstar Games"
+      ],
+      "claims": [],
+      "suggestedStatus": "unknown",
+      "model": "rules-only"
+    }
+  },
+  {
+    "id": "DISC-74d1961995",
+    "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxObmh1eEdjMlRwTEppWG5SM2t1SkVFZkRjY0VPeUREVjk1Zy0tZ0pSQlhkUS02U2VTQVg5WHhDWEg1M1JkUFBjc1NDLW5iaWZvWU1HbXBsWkJYekF1S0sxNzdnQnpFbUNoMm1pLXU0REhvLTR6emJQTDN4OWZuTVNGeHpVZGdkZDI0aU8xUEs4eXRTMHJ6T1h6YWN6dFo0M0ZhV1VCS3NJTXVtTmVPcGwyMW9VRXY5M2lxaUdZbDhTNUNoeTc1dmZZWVlCQ3VuOEM3UWlrUDdwX1BMR3NQaFHSAeMBQVVfeXFMTzVMY0RnWGswUmdSZ1UxdnR2SGJ2SHZKMzg0NkIwcXdwcEV6a25TSVlWVVc4Ni05cVAtanFJbHpKTUlMYlhISEhaM0tvQWl4Q001dzlxTjNUYzBVZHZZV1ZiWkhpNTNPTmFfTXRaZjBfODFxNUJQOVFkZTJNdmt0WlNXX0ZjbTlvSXdDMzNGdTJKdUFwLWpYd19uanpxMTFRQmhoZzhDVzQ5U2NHZ21ZT2M0ckV4QkN5MDM3bVhnX05KVUc0UXBNSXV3M1ltd0IzbkZqUDV3bURtSHpsVFBxOTNDbnc?oc=5",
+    "title": "What Does Take Two Interactive Software (TTWO) AI Leak Takedown Mean For Investors?",
+    "publisher": "Simply Wall St",
+    "publishedAt": "2026-12-22T16:10:01.000Z",
+    "discoveredAt": "2026-12-23T05:20:19.261Z",
+    "feed": "google-news",
+    "query": "GTA VI leak",
+    "suggestedTier": 7,
+    "reviewStatus": "needs-analyst-review",
+    "classification": {
+      "entities": [
+        "Take-Two Interactive"
+      ],
+      "claims": [],
+      "category": "leak",
+      "suggestedStatus": "unknown",
+      "model": "rules-only"
+    }
   }
 ]

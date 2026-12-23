@@ -19642,5 +19642,41 @@
     "suggestedStatus": "unknown",
     "reviewStatus": "needs-analyst-review",
     "note": "Rules-only classification. Confirm the event date from the article body before promoting; the reportedAt value is the publication time, not the event time."
+  },
+  {
+    "id": "PEND-bef62f8dc5",
+    "title": "GTA 6 Online Crossplay Leak: 12 Co-op Setups, 1 Denial",
+    "reportedAt": "2026-12-23T03:03:26.000Z",
+    "category": "leak",
+    "sourceUrls": [
+      "https://news.google.com/rss/articles/CBMilwFBVV95cUxQWkVsMlhuaDJTNS05YVozdEhDOHFEbUNMck9uNkFEZXp3anprcEROQmMxNUprc1lUVWpBQXlVYkpvSzBZWlZ6RzRWdmVQOERBMnlSeW9mZTFEdXo2X3NhZmpxVlFSQWhPMlRJY3FJVDJYZFluUEtFdXYxT1VRUjlNNkF1MHNySmQ4a1R3Y1pWN0JwT1N6SnpJ?oc=5"
+    ],
+    "suggestedStatus": "unknown",
+    "reviewStatus": "needs-analyst-review",
+    "note": "Rules-only classification. Confirm the event date from the article body before promoting; the reportedAt value is the publication time, not the event time."
+  },
+  {
+    "id": "PEND-728efd2a2b",
+    "title": "GTA 6 Leak Points to Over 500 Missing Songs",
+    "reportedAt": "2026-12-23T00:19:27.000Z",
+    "category": "leak",
+    "sourceUrls": [
+      "https://news.google.com/rss/articles/CBMigwFBVV95cUxNTGh4d1ZNWUE1b2E3NzZiT0xQWXRvVXVrS1hnbDRRWVcxcHdWOTB4aVRVTnpqeVlhTlMwOF9zNzhnclI2WkdPaE9Oc0N5azhFY1l4QWd5UTk5R3liNl92UXZ5akdoeG83d09yMXMwTGlGNkZTSllqZzZoUTVJRGM2eFZWQQ?oc=5"
+    ],
+    "suggestedStatus": "unknown",
+    "reviewStatus": "needs-analyst-review",
+    "note": "Rules-only classification. Confirm the event date from the article body before promoting; the reportedAt value is the publication time, not the event time."
+  },
+  {
+    "id": "PEND-74d1961995",
+    "title": "What Does Take Two Interactive Software (TTWO) AI Leak Takedown Mean For Investors?",
+    "reportedAt": "2026-12-22T16:10:01.000Z",
+    "category": "leak",
+    "sourceUrls": [
+      "https://news.google.com/rss/articles/CBMi3gFBVV95cUxObmh1eEdjMlRwTEppWG5SM2t1SkVFZkRjY0VPeUREVjk1Zy0tZ0pSQlhkUS02U2VTQVg5WHhDWEg1M1JkUFBjc1NDLW5iaWZvWU1HbXBsWkJYekF1S0sxNzdnQnpFbUNoMm1pLXU0REhvLTR6emJQTDN4OWZuTVNGeHpVZGdkZDI0aU8xUEs4eXRTMHJ6T1h6YWN6dFo0M0ZhV1VCS3NJTXVtTmVPcGwyMW9VRXY5M2lxaUdZbDhTNUNoeTc1dmZZWVlCQ3VuOEM3UWlrUDdwX1BMR3NQaFHSAeMBQVVfeXFMTzVMY0RnWGswUmdSZ1UxdnR2SGJ2SHZKMzg0NkIwcXdwcEV6a25TSVlWVVc4Ni05cVAtanFJbHpKTUlMYlhISEhaM0tvQWl4Q001dzlxTjNUYzBVZHZZV1ZiWkhpNTNPTmFfTXRaZjBfODFxNUJQOVFkZTJNdmt0WlNXX0ZjbTlvSXdDMzNGdTJKdUFwLWpYd19uanpxMTFRQmhoZzhDVzQ5U2NHZ21ZT2M0ckV4QkN5MDM3bVhnX05KVUc0UXBNSXV3M1ltd0IzbkZqUDV3bURtSHpsVFBxOTNDbnc?oc=5"
+    ],
+    "suggestedStatus": "unknown",
+    "reviewStatus": "needs-analyst-review",
+    "note": "Rules-only classification. Confirm the event date from the article body before promoting; the reportedAt value is the publication time, not the event time."
   }
 ]
