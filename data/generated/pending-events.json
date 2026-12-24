@@ -19786,5 +19786,29 @@
     "suggestedStatus": "unknown",
     "reviewStatus": "needs-analyst-review",
     "note": "Rules-only classification. Confirm the event date from the article body before promoting; the reportedAt value is the publication time, not the event time."
+  },
+  {
+    "id": "PEND-000f408880",
+    "title": "Reddit leak says GTA 6 Online has PS5 and Xbox crossplay, casino gambling and a paid tier, but a dataminer disputes it",
+    "reportedAt": "2026-12-22T05:02:24.000Z",
+    "category": "leak",
+    "sourceUrls": [
+      "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQTTNhTy0yU3Z3eXcwbzF6alY1anY1UnZLTDdDVVl6Ti1vbkxCZWJYQmZvZUhONER6cDRhUEZZbDY2QzNKU1c2bnZ5R3hWaDFNb21OaUtwb2MteHJaUmpTX09URXRObVRBSkdsN3RNLXRiQThKc0NWQmRJRGRWQ1E0TEV1VnpSby1ramlYaWgycUZ4QUpMUzFEM19maXpxRVZVYlZRZ1h4bmM5TXF6NlFMaFRqVFJHdnM1S0d5djF5WVVMQ2VENkpHZTBzclJKMktyMnc?oc=5"
+    ],
+    "suggestedStatus": "unknown",
+    "reviewStatus": "needs-analyst-review",
+    "note": "Rules-only classification. Confirm the event date from the article body before promoting; the reportedAt value is the publication time, not the event time."
+  },
+  {
+    "id": "PEND-39d8c5159a",
+    "title": "GTA 6 Leak Reveals Hundreds of Cut Vehicles",
+    "reportedAt": "2026-12-24T09:41:00.000Z",
+    "category": "leak",
+    "sourceUrls": [
+      "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2d9e7f67a540abaa819b19b6adbc45&url=https%3a%2f%2fgamerant.com%2fgta-6-leak-reveals-hundreds-cut-vehicles%2f&c=13441952546946690509&mkt=en-us"
+    ],
+    "suggestedStatus": "unknown",
+    "reviewStatus": "needs-analyst-review",
+    "note": "Rules-only classification. Confirm the event date from the article body before promoting; the reportedAt value is the publication time, not the event time."
   }
 ]

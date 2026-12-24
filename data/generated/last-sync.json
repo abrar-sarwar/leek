@@ -1,5 +1,5 @@
 {
-  "ranAt": "2026-12-24T13:30:14.275Z",
+  "ranAt": "2026-12-24T22:36:43.229Z",
   "feeds": [
     {
       "name": "google-news:CyberLeek",
@@ -44,7 +44,7 @@
     {
       "name": "google-news:CyberLeek subpoena",
       "ok": true,
-      "items": 40
+      "items": 41
     },
     {
       "name": "google-news:CyberLeek dead man switch",
@@ -64,7 +64,7 @@
     {
       "name": "bing-news:CyberLeek",
       "ok": true,
-      "items": 12
+      "items": 11
     },
     {
       "name": "bing-news:Cyberleek",
@@ -85,7 +85,7 @@
       "name": "gdelt",
       "ok": false,
       "items": 0,
-      "error": "fetch failed"
+      "error": "HTTP 429"
     },
     {
       "name": "courtlistener",
@@ -94,8 +94,8 @@
       "error": "HTTP 401"
     }
   ],
-  "discovered": 3041,
-  "newSinceLastRun": 2,
-  "pending": 1649,
+  "discovered": 3045,
+  "newSinceLastRun": 4,
+  "pending": 1651,
   "analysisMode": "rules-only"
 }
