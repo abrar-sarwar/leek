@@ -63398,5 +63398,66 @@
       "suggestedStatus": "unknown",
       "model": "rules-only"
     }
+  },
+  {
+    "id": "DISC-72cf4b0868",
+    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPRV9FUE9GdkRHeEZFekpEWk55VXIyUF9ncHNoY01ZMkk1d2d3a2haTlhlUFdrdGtTOFhwTWlLV3lDM0Z0LXdDeENxblVQTTQxYWtFQzBEUko1dUJ0RE91OER2TGF2eXNLYnpSWlVwa2xBWHBnXzIxekV0SjBjVHYzdVltb1ZxQ0tIdUZGdUhIdno4aTF6dnh3RFlVV2hUX3JHUlhB?oc=5",
+    "title": "Motorola Razr Flex 27: $1,799.99 Leak, Jan. 6 Reveal",
+    "publisher": "shattered.io",
+    "publishedAt": "2026-12-23T12:02:19.000Z",
+    "discoveredAt": "2026-12-24T05:25:57.527Z",
+    "feed": "google-news",
+    "query": "GTA 6 leak",
+    "suggestedTier": 7,
+    "reviewStatus": "needs-analyst-review",
+    "classification": {
+      "entities": [],
+      "claims": [],
+      "category": "leak",
+      "suggestedStatus": "unknown",
+      "model": "rules-only"
+    }
+  },
+  {
+    "id": "DISC-57f67f3b3a",
+    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE93bE9HckU5TjlteEMyQjJUdDVIS3A2YlN2c29jSFJTbWdLRzB0SThMTjNING1adHhRaklWd2ZUMzBCZGp1c1NXdnlCNGZRNEZhZFgtb1Nvc250RElNX3NRUjBR?oc=5",
+    "title": "Why Arion Kurtaj Was Released in the GTA 6 Leak Case",
+    "publisher": "Gridinsoft",
+    "publishedAt": "2026-12-05T08:00:00.000Z",
+    "discoveredAt": "2026-12-24T05:25:57.527Z",
+    "feed": "google-news",
+    "query": "GTA 6 leak",
+    "suggestedTier": 7,
+    "reviewStatus": "needs-analyst-review",
+    "classification": {
+      "entities": [],
+      "claims": [
+        "LEEK-CLM-018"
+      ],
+      "category": "leak",
+      "suggestedStatus": "unknown",
+      "model": "rules-only"
+    }
+  },
+  {
+    "id": "DISC-e2e789ebaf",
+    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9nVDNIUm5peVdPekJBMjNiRHAycXI2Q1hOVTVWcVlvMFMzeVB2VHFaUzdkdk9temJIU2FyOURRVlFET2NLLVJTNjRrVGFVUjBoY0FsUDY1SllJT1l6dThWYUtfSVFqN1pwczBnWHgzX3E4SWpFcl96dDhsaGI?oc=5",
+    "title": "Take-Two Shuts Down GTA 6 PC Port as Fans Find a Way To Run It on PC",
+    "publisher": "www.techtimes.co.uk",
+    "publishedAt": "2026-11-26T08:00:00.000Z",
+    "discoveredAt": "2026-12-24T05:25:57.527Z",
+    "feed": "google-news",
+    "query": "Take-Two CyberLeek",
+    "suggestedTier": 7,
+    "reviewStatus": "needs-analyst-review",
+    "classification": {
+      "entities": [
+        "Take-Two Interactive"
+      ],
+      "claims": [],
+      "category": "community",
+      "suggestedStatus": "unknown",
+      "model": "rules-only"
+    }
   }
 ]

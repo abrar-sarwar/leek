@@ -19750,5 +19750,29 @@
     "suggestedStatus": "unknown",
     "reviewStatus": "needs-analyst-review",
     "note": "Rules-only classification. Confirm the event date from the article body before promoting; the reportedAt value is the publication time, not the event time."
+  },
+  {
+    "id": "PEND-72cf4b0868",
+    "title": "Motorola Razr Flex 27: $1,799.99 Leak, Jan. 6 Reveal",
+    "reportedAt": "2026-12-23T12:02:19.000Z",
+    "category": "leak",
+    "sourceUrls": [
+      "https://news.google.com/rss/articles/CBMiowFBVV95cUxPRV9FUE9GdkRHeEZFekpEWk55VXIyUF9ncHNoY01ZMkk1d2d3a2haTlhlUFdrdGtTOFhwTWlLV3lDM0Z0LXdDeENxblVQTTQxYWtFQzBEUko1dUJ0RE91OER2TGF2eXNLYnpSWlVwa2xBWHBnXzIxekV0SjBjVHYzdVltb1ZxQ0tIdUZGdUhIdno4aTF6dnh3RFlVV2hUX3JHUlhB?oc=5"
+    ],
+    "suggestedStatus": "unknown",
+    "reviewStatus": "needs-analyst-review",
+    "note": "Rules-only classification. Confirm the event date from the article body before promoting; the reportedAt value is the publication time, not the event time."
+  },
+  {
+    "id": "PEND-57f67f3b3a",
+    "title": "Why Arion Kurtaj Was Released in the GTA 6 Leak Case",
+    "reportedAt": "2026-12-05T08:00:00.000Z",
+    "category": "leak",
+    "sourceUrls": [
+      "https://news.google.com/rss/articles/CBMiYkFVX3lxTE93bE9HckU5TjlteEMyQjJUdDVIS3A2YlN2c29jSFJTbWdLRzB0SThMTjNING1adHhRaklWd2ZUMzBCZGp1c1NXdnlCNGZRNEZhZFgtb1Nvc250RElNX3NRUjBR?oc=5"
+    ],
+    "suggestedStatus": "unknown",
+    "reviewStatus": "needs-analyst-review",
+    "note": "Rules-only classification. Confirm the event date from the article body before promoting; the reportedAt value is the publication time, not the event time."
   }
 ]
