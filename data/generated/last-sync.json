@@ -1,5 +1,5 @@
 {
-  "ranAt": "2026-12-25T05:08:45.663Z",
+  "ranAt": "2026-12-25T13:19:41.285Z",
   "feeds": [
     {
       "name": "google-news:CyberLeek",
@@ -85,7 +85,7 @@
       "name": "gdelt",
       "ok": false,
       "items": 0,
-      "error": "fetch failed"
+      "error": "HTTP 429"
     },
     {
       "name": "courtlistener",
@@ -95,7 +95,7 @@
     }
   ],
   "discovered": 3046,
-  "newSinceLastRun": 1,
+  "newSinceLastRun": 0,
   "pending": 1651,
   "analysisMode": "rules-only"
 }
