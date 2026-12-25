@@ -63574,5 +63574,27 @@
       "suggestedStatus": "unknown",
       "model": "rules-only"
     }
+  },
+  {
+    "id": "DISC-678456d705",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2dfa6235314a4089b674a2ef06bf92&url=https%3a%2f%2ftimesofindia.indiatimes.com%2fsports%2fesports%2fgta%2fgta-6-pc-release-date-update-why-rockstar-could-drop-its-massive-port-much-sooner-than-expected%2farticleshow%2f137010809.cms&c=10299473621335202654&mkt=en-us",
+    "title": "GTA 6 PC release date update: Why Rockstar could drop its massive port much sooner than expected",
+    "publisher": "bing.com",
+    "publishedAt": "2026-12-24T01:54:00.000Z",
+    "discoveredAt": "2026-12-25T05:08:45.663Z",
+    "feed": "bing-news",
+    "query": "GTA 6 leak",
+    "suggestedTier": 7,
+    "reviewStatus": "needs-analyst-review",
+    "classification": {
+      "entities": [
+        "Rockstar Games"
+      ],
+      "claims": [
+        "LEEK-CLM-014"
+      ],
+      "suggestedStatus": "unknown",
+      "model": "rules-only"
+    }
   }
 ]
