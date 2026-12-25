@@ -63596,5 +63596,43 @@
       "suggestedStatus": "unknown",
       "model": "rules-only"
     }
+  },
+  {
+    "id": "DISC-9cd2fbc606",
+    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9wVDJxTVFJQ3F2dDFYbHdzekw3ZG9Fa1UyakZJUmE4eDU5aFVOSlBLRktsUWs5UDBIckhOeFZIS1QwTHc1cDlKSlNaWml4RFUwQ3JrTEhyMmZoUjNkRm5BS3I5VEpBRE41M0VZWHN4eEp0LUJVdGo4Z3h3Nmx0QkE?oc=5",
+    "title": "GTA 6 Leak Reveals Hundreds of Vehicle Entries That May Point to Online or DLC Plans",
+    "publisher": "International Business Times UK",
+    "publishedAt": "2026-12-25T13:28:10.000Z",
+    "discoveredAt": "2026-12-25T22:36:30.867Z",
+    "feed": "google-news",
+    "query": "GTA VI leak",
+    "suggestedTier": 7,
+    "reviewStatus": "needs-analyst-review",
+    "classification": {
+      "entities": [],
+      "claims": [],
+      "category": "leak",
+      "suggestedStatus": "unknown",
+      "model": "rules-only"
+    }
+  },
+  {
+    "id": "DISC-da6bd5b5e8",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2eeff3f9e04645970336a1e6808299&url=https%3a%2f%2fwww.analyticsinsight.net%2fnews%2fgta-6-leak-reveals-a-long-list-of-cars-not-in-the-game&c=9299023832445754240&mkt=en-us",
+    "title": "GTA 6 Leak Reveals a Long List of Cars Not in the Game",
+    "publisher": "bing.com",
+    "publishedAt": "2026-12-25T05:45:00.000Z",
+    "discoveredAt": "2026-12-25T22:36:30.867Z",
+    "feed": "bing-news",
+    "query": "GTA VI leak",
+    "suggestedTier": 7,
+    "reviewStatus": "needs-analyst-review",
+    "classification": {
+      "entities": [],
+      "claims": [],
+      "category": "leak",
+      "suggestedStatus": "unknown",
+      "model": "rules-only"
+    }
   }
 ]

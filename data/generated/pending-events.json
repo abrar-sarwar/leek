@@ -19810,5 +19810,29 @@
     "suggestedStatus": "unknown",
     "reviewStatus": "needs-analyst-review",
     "note": "Rules-only classification. Confirm the event date from the article body before promoting; the reportedAt value is the publication time, not the event time."
+  },
+  {
+    "id": "PEND-9cd2fbc606",
+    "title": "GTA 6 Leak Reveals Hundreds of Vehicle Entries That May Point to Online or DLC Plans",
+    "reportedAt": "2026-12-25T13:28:10.000Z",
+    "category": "leak",
+    "sourceUrls": [
+      "https://news.google.com/rss/articles/CBMif0FVX3lxTE9wVDJxTVFJQ3F2dDFYbHdzekw3ZG9Fa1UyakZJUmE4eDU5aFVOSlBLRktsUWs5UDBIckhOeFZIS1QwTHc1cDlKSlNaWml4RFUwQ3JrTEhyMmZoUjNkRm5BS3I5VEpBRE41M0VZWHN4eEp0LUJVdGo4Z3h3Nmx0QkE?oc=5"
+    ],
+    "suggestedStatus": "unknown",
+    "reviewStatus": "needs-analyst-review",
+    "note": "Rules-only classification. Confirm the event date from the article body before promoting; the reportedAt value is the publication time, not the event time."
+  },
+  {
+    "id": "PEND-da6bd5b5e8",
+    "title": "GTA 6 Leak Reveals a Long List of Cars Not in the Game",
+    "reportedAt": "2026-12-25T05:45:00.000Z",
+    "category": "leak",
+    "sourceUrls": [
+      "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2eeff3f9e04645970336a1e6808299&url=https%3a%2f%2fwww.analyticsinsight.net%2fnews%2fgta-6-leak-reveals-a-long-list-of-cars-not-in-the-game&c=9299023832445754240&mkt=en-us"
+    ],
+    "suggestedStatus": "unknown",
+    "reviewStatus": "needs-analyst-review",
+    "note": "Rules-only classification. Confirm the event date from the article body before promoting; the reportedAt value is the publication time, not the event time."
   }
 ]
