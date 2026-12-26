@@ -63654,5 +63654,63 @@
       "suggestedStatus": "unknown",
       "model": "rules-only"
     }
+  },
+  {
+    "id": "DISC-7223e7132b",
+    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOSEtabmtVYWFsdVgyeTNwNnlKTjR4Q0xTUkVkWTBBU19CWWpld0dhUTNSd1h6ZTMzal9VWldUTEhJTDhrNmRjcVRDNTVQQms2TFBCQTF3UXVWQ2xFNjk1ZjA1Z2N4cXdBaHhKTGMwd3B4OWlrVEM1MDItcUxwR1haeTc1bDZscm1mVkU4dWtzSGg5V1Vf?oc=5",
+    "title": "Rockstar's latest trademark confirms GTA 6 Online is launching with a colossal new feature",
+    "publisher": "GAMINGbible",
+    "publishedAt": "2026-12-26T16:00:02.000Z",
+    "discoveredAt": "2026-12-26T21:32:28.043Z",
+    "feed": "google-news",
+    "query": "GTA VI leak",
+    "suggestedTier": 7,
+    "reviewStatus": "needs-analyst-review",
+    "classification": {
+      "entities": [
+        "Rockstar Games"
+      ],
+      "claims": [],
+      "suggestedStatus": "unknown",
+      "model": "rules-only"
+    }
+  },
+  {
+    "id": "DISC-0bcd39d4ce",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3032705f3b4937b240109328c5c9e2&url=https%3a%2f%2fbeebom.com%2fgta-6-unofficial-vodka-pc-port-taken-down%2f&c=14511433463490033499&mkt=en-us",
+    "title": "GTA 6’s Unofficial VODKA PC Port Taken Down Following Major Update",
+    "publisher": "bing.com",
+    "publishedAt": "2026-12-24T06:55:00.000Z",
+    "discoveredAt": "2026-12-26T21:32:28.043Z",
+    "feed": "bing-news",
+    "query": "GTA VI leak",
+    "suggestedTier": 7,
+    "reviewStatus": "needs-analyst-review",
+    "classification": {
+      "entities": [],
+      "claims": [],
+      "suggestedStatus": "unknown",
+      "model": "rules-only"
+    }
+  },
+  {
+    "id": "DISC-f35283dffe",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b303270595444ae887c15bf65972bb9&url=https%3a%2f%2fwww.dexerto.com%2fgta%2fgta-6-patch-add-long-requested-vignette-setting-but-its-hidden-from-players-3439303%2f&c=7277185574852711668&mkt=en-us",
+    "title": "GTA 6 patch finally adds vignette setting but it’s hidden from players",
+    "publisher": "bing.com",
+    "publishedAt": "2026-12-25T23:36:00.000Z",
+    "discoveredAt": "2026-12-26T21:32:28.043Z",
+    "feed": "bing-news",
+    "query": "GTA 6 leak",
+    "suggestedTier": 7,
+    "reviewStatus": "needs-analyst-review",
+    "classification": {
+      "entities": [
+        "Rockstar Games"
+      ],
+      "claims": [],
+      "suggestedStatus": "unknown",
+      "model": "rules-only"
+    }
   }
 ]
