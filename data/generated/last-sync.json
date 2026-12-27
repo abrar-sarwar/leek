@@ -1,5 +1,5 @@
 {
-  "ranAt": "2026-12-27T04:54:41.333Z",
+  "ranAt": "2026-12-27T12:52:01.885Z",
   "feeds": [
     {
       "name": "google-news:CyberLeek",
@@ -48,8 +48,9 @@
     },
     {
       "name": "google-news:CyberLeek dead man switch",
-      "ok": true,
-      "items": 40
+      "ok": false,
+      "items": 0,
+      "error": "HTTP 429"
     },
     {
       "name": "google-news:CyberLeek arrest",
@@ -85,7 +86,7 @@
       "name": "gdelt",
       "ok": false,
       "items": 0,
-      "error": "fetch failed"
+      "error": "HTTP 429"
     },
     {
       "name": "courtlistener",
