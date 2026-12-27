@@ -1,5 +1,5 @@
 {
-  "ranAt": "2026-12-26T21:32:28.043Z",
+  "ranAt": "2026-12-27T04:54:41.333Z",
   "feeds": [
     {
       "name": "google-news:CyberLeek",
@@ -69,7 +69,7 @@
     {
       "name": "bing-news:Cyberleek",
       "ok": true,
-      "items": 12
+      "items": 11
     },
     {
       "name": "bing-news:GTA VI leak",
@@ -95,7 +95,7 @@
     }
   ],
   "discovered": 3052,
-  "newSinceLastRun": 3,
+  "newSinceLastRun": 0,
   "pending": 1653,
   "analysisMode": "rules-only"
 }
