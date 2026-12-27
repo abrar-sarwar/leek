@@ -63712,5 +63712,48 @@
       "suggestedStatus": "unknown",
       "model": "rules-only"
     }
+  },
+  {
+    "id": "DISC-2770958d4e",
+    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAxS0RLajNRVnlnLURsby1ESlFiN2pOaVFzSXNKVXNSZ2R4MWh3N2RGalNkeTNKYkVHLW1vSkd6VTg5X0g3NEhLMjlGbGVaTnZQV291VWJ4cGw2S1gtVDBZXy1RUThRcGdjM3lBQW1YUURyc3pCa0xLSGlLQWZlVTA?oc=5",
+    "title": "GTA 6: Latest Leak Suggests Marketplace Feature Reserved for Online",
+    "publisher": "FandomWire",
+    "publishedAt": "2026-12-27T20:24:23.000Z",
+    "discoveredAt": "2026-12-27T21:58:57.706Z",
+    "feed": "google-news",
+    "query": "GTA 6 leak",
+    "suggestedTier": 7,
+    "reviewStatus": "needs-analyst-review",
+    "classification": {
+      "entities": [],
+      "claims": [],
+      "category": "leak",
+      "suggestedStatus": "unknown",
+      "model": "rules-only"
+    }
+  },
+  {
+    "id": "DISC-d8f0b462fa",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b318a2612f54e8cb76981c22011514c&url=https%3a%2f%2fwww.msn.com%2fen-us%2fgaming%2fgaming-pc%2fgta-6-still-isn-t-officially-on-pc-yet-a-fan-already-managed-to-play-it-on-a-pregnancy-test%2far-AA2kqrPI&c=11305135689983681680&mkt=en-us",
+    "title": "GTA 6 still isn’t officially on PC, yet a fan already managed to play it on a pregnancy test",
+    "publisher": "bing.com",
+    "publishedAt": "2026-12-27T09:33:00.000Z",
+    "discoveredAt": "2026-12-27T21:58:57.706Z",
+    "feed": "bing-news",
+    "query": "GTA VI leak",
+    "suggestedTier": 7,
+    "reviewStatus": "needs-analyst-review",
+    "classification": {
+      "entities": [
+        "Google / YouTube"
+      ],
+      "claims": [
+        "LEEK-CLM-006",
+        "LEEK-CLM-028"
+      ],
+      "category": "leak",
+      "suggestedStatus": "unknown",
+      "model": "rules-only"
+    }
   }
 ]
