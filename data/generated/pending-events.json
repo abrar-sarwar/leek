@@ -19858,5 +19858,29 @@
     "suggestedStatus": "unknown",
     "reviewStatus": "needs-analyst-review",
     "note": "Rules-only classification. Confirm the event date from the article body before promoting; the reportedAt value is the publication time, not the event time."
+  },
+  {
+    "id": "PEND-b9da1d9f5c",
+    "title": "3,007 GitHub Repos Removed After Take-Two Targets AI-Driven GTA 6 PC Port",
+    "reportedAt": "2026-12-27T16:00:00.000Z",
+    "category": "microsoft",
+    "sourceUrls": [
+      "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b31f249bda24ba989e0d69a4b780035&url=https%3a%2f%2fthecurrencyanalytics.com%2ftechnology%2ftake-two-takedowns-wipe-github-repos-gta6-ai-porting-316925&c=6100298142176974669&mkt=en-us"
+    ],
+    "suggestedStatus": "unknown",
+    "reviewStatus": "needs-analyst-review",
+    "note": "Rules-only classification. Confirm the event date from the article body before promoting; the reportedAt value is the publication time, not the event time."
+  },
+  {
+    "id": "PEND-e5c99b6f79",
+    "title": "GTA 6 Fans Reportedly Find the Exact Spot From a 2021 Leaked Screenshot",
+    "reportedAt": "2026-12-26T03:22:00.000Z",
+    "category": "leak",
+    "sourceUrls": [
+      "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b31f249d7da4e99b96feb759f4007b2&url=https%3a%2f%2fhappygamer.com%2fgta-6-2021-leak-location-found-201394%2f&c=5499765869435781028&mkt=en-us"
+    ],
+    "suggestedStatus": "unknown",
+    "reviewStatus": "needs-analyst-review",
+    "note": "Rules-only classification. Confirm the event date from the article body before promoting; the reportedAt value is the publication time, not the event time."
   }
 ]

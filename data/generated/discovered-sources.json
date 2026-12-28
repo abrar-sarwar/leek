@@ -63755,5 +63755,86 @@
       "suggestedStatus": "unknown",
       "model": "rules-only"
     }
+  },
+  {
+    "id": "DISC-2e244a733e",
+    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPU3RoZndLd3llQnV0MC1vMFNDU3NraUM5NU5OLTBlS3dZYzV1RThnMkNhUGc5SlVFVGNUU1ZXa0xkQVBVWklFWF9XTm01SUVhTVA5V1Nod25adVR6bGtZMzJXTlVLQ2NYN3l3N04yS1QzMmNEd2xBdkpmOXhNY01CVUowNzdjMU5Q?oc=5",
+    "title": "A Developer Fit a GTA 6 Tech Demo With Vocals on a Single 4MB SNES ROM",
+    "publisher": "GTA BOOM",
+    "publishedAt": "2026-12-22T19:32:31.000Z",
+    "discoveredAt": "2026-12-28T05:23:16.474Z",
+    "feed": "google-news",
+    "query": "GTA VI leak",
+    "suggestedTier": 7,
+    "reviewStatus": "needs-analyst-review",
+    "classification": {
+      "entities": [],
+      "claims": [],
+      "suggestedStatus": "unknown",
+      "model": "rules-only"
+    }
+  },
+  {
+    "id": "DISC-b9da1d9f5c",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b31f249bda24ba989e0d69a4b780035&url=https%3a%2f%2fthecurrencyanalytics.com%2ftechnology%2ftake-two-takedowns-wipe-github-repos-gta6-ai-porting-316925&c=6100298142176974669&mkt=en-us",
+    "title": "3,007 GitHub Repos Removed After Take-Two Targets AI-Driven GTA 6 PC Port",
+    "publisher": "bing.com",
+    "publishedAt": "2026-12-27T16:00:00.000Z",
+    "discoveredAt": "2026-12-28T05:23:16.474Z",
+    "feed": "bing-news",
+    "query": "CyberLeek",
+    "suggestedTier": 7,
+    "reviewStatus": "needs-analyst-review",
+    "classification": {
+      "entities": [
+        "Take-Two Interactive",
+        "Microsoft / GitHub"
+      ],
+      "claims": [],
+      "category": "microsoft",
+      "suggestedStatus": "unknown",
+      "model": "rules-only"
+    }
+  },
+  {
+    "id": "DISC-5c365aea56",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b31f249bda24ba989e0d69a4b780035&url=https%3a%2f%2fwww.msn.com%2fen-us%2fgaming%2fgaming-platforms%2fgta-6-might-soon-let-you-reduce-infamous-dark-border%2far-AA2kreeX&c=1798596259917615704&mkt=en-us",
+    "title": "GTA 6 might soon let you reduce infamous dark border",
+    "publisher": "bing.com",
+    "publishedAt": "2026-12-27T02:51:05.000Z",
+    "discoveredAt": "2026-12-28T05:23:16.474Z",
+    "feed": "bing-news",
+    "query": "CyberLeek",
+    "suggestedTier": 7,
+    "reviewStatus": "needs-analyst-review",
+    "classification": {
+      "entities": [
+        "Rockstar Games"
+      ],
+      "claims": [],
+      "suggestedStatus": "unknown",
+      "model": "rules-only"
+    }
+  },
+  {
+    "id": "DISC-e5c99b6f79",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b31f249d7da4e99b96feb759f4007b2&url=https%3a%2f%2fhappygamer.com%2fgta-6-2021-leak-location-found-201394%2f&c=5499765869435781028&mkt=en-us",
+    "title": "GTA 6 Fans Reportedly Find the Exact Spot From a 2021 Leaked Screenshot",
+    "publisher": "bing.com",
+    "publishedAt": "2026-12-26T03:22:00.000Z",
+    "discoveredAt": "2026-12-28T05:23:16.474Z",
+    "feed": "bing-news",
+    "query": "GTA 6 leak",
+    "suggestedTier": 7,
+    "reviewStatus": "needs-analyst-review",
+    "classification": {
+      "entities": [],
+      "claims": [
+        "LEEK-CLM-029"
+      ],
+      "category": "leak",
+      "suggestedStatus": "unknown",
+      "model": "rules-only"
+    }
   }
 ]
