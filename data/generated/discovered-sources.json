@@ -63836,5 +63836,26 @@
       "suggestedStatus": "unknown",
       "model": "rules-only"
     }
+  },
+  {
+    "id": "DISC-8a0b6d4029",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b32861336be4e429161d25d9ca50577&url=https%3a%2f%2fwww.msn.com%2fen-za%2fgaming%2frockstar-games%2fgta-6-reported-patch-leaks-and-potential-content-updates%2fvi-AA2kqPQl&c=2371289337026170524&mkt=en-us",
+    "title": "GTA 6 reported patch leaks and potential content updates",
+    "publisher": "bing.com",
+    "publishedAt": "2026-12-27T16:49:52.000Z",
+    "discoveredAt": "2026-12-28T15:53:50.677Z",
+    "feed": "bing-news",
+    "query": "GTA 6 leak",
+    "suggestedTier": 7,
+    "reviewStatus": "needs-analyst-review",
+    "classification": {
+      "entities": [
+        "Rockstar Games"
+      ],
+      "claims": [],
+      "category": "leak",
+      "suggestedStatus": "unknown",
+      "model": "rules-only"
+    }
   }
 ]
