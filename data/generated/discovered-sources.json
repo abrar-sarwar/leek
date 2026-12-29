@@ -63877,5 +63877,90 @@
       "suggestedStatus": "unknown",
       "model": "rules-only"
     }
+  },
+  {
+    "id": "DISC-2f8f993e7d",
+    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9oMDRQcDVGcHU2ejNPVlZURVZkR0NlaVpMdE5LYjJ3Vmw3emxEYzRRV2NNVHJfSE9FcTAyRWFZZmpmZ0lPeDgybUdkY0VHMERrR3lGeDBEZXBQaWhwUmJJQlRab0F4RzcwVVdaMENYZUI1WG44Wlc4OVNhaWU?oc=5",
+    "title": "GTA 6 Update Leak Reveals Two New Graphics Settings and Features",
+    "publisher": "VICE",
+    "publishedAt": "2026-12-29T13:35:41.000Z",
+    "discoveredAt": "2026-12-29T14:44:38.198Z",
+    "feed": "google-news",
+    "query": "GTA VI leak",
+    "suggestedTier": 7,
+    "reviewStatus": "needs-analyst-review",
+    "classification": {
+      "entities": [],
+      "claims": [],
+      "category": "leak",
+      "suggestedStatus": "unknown",
+      "model": "rules-only"
+    }
+  },
+  {
+    "id": "DISC-182b98c5a5",
+    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPNGE0SE5GamFCeHA1U2tBY0tGamhQYS02MGlZNThNTTRSQURFdENzUzdVVlgtY0N3RjJQa1NYZFFzYmY0cVU2WEItRUF6MHkzaUNQSlVCYThsVG1fVU01SEs0SFcxNGtES0IzODZPQ05QREJQZkZKOC0tNk5HdV83WHJqdUNXd3plTXNRQ1l1cnJQTHNYWHc?oc=5",
+    "title": "New GTA 6 update leaks ahead of time and addresses most-hated feature",
+    "publisher": "GAMINGbible",
+    "publishedAt": "2026-12-29T10:00:02.000Z",
+    "discoveredAt": "2026-12-29T14:44:38.198Z",
+    "feed": "google-news",
+    "query": "GTA VI leak",
+    "suggestedTier": 7,
+    "reviewStatus": "needs-analyst-review",
+    "classification": {
+      "entities": [],
+      "claims": [],
+      "category": "leak",
+      "suggestedStatus": "unknown",
+      "model": "rules-only"
+    }
+  },
+  {
+    "id": "DISC-5abfcdf24b",
+    "url": "https://news.google.com/rss/articles/CBMirwJBVV95cUxQdmdkUGdoN3FMLWRjNTJiQ25ULVJpbXdWUjFNYm91eEljM1NVOGVWVzMyWlRvOWdleTRXSEZzMWlCUmQwbGVvcHF2Y2lrME9DZUFwVWJuakJEdG9IMHNkRDZvUFJzdmxwLTUzRW1kYXhKVjVmOWtaY3ViNFA5MWJrY0Fvak1ZSnZEOFVpV0tZck9sSTNPWVNJMmdaRzJZTFdiUDJhaWNELW5QVTZQY19UXy14dThQMzloZ0szb3FLOW1TMWlQVWNWYm5PMXhqVEN1Y1dNV05pcHp0VnAzdmF3YVRGandqcjBJZ2hiWTYyT3lTRll2MDgxd3UwZGtrUWR2WnJRcUxiejZGNzljWWJvRGZfNnVtMjdQc1hEd2ZCRmhmLTRQUVBrQTVjNVBhOGs?oc=5",
+    "title": "The GTA VI “CyberLeek” leaks keep coming. Despite Rockstar and Microsoft’s push to find the source, the GTA VI leaks continue to flow. #Essential3Things",
+    "publisher": "NewsBreak: Local News & Alerts",
+    "publishedAt": "2026-12-27T13:46:38.000Z",
+    "discoveredAt": "2026-12-29T14:44:38.198Z",
+    "feed": "google-news",
+    "query": "CyberLeek Microsoft",
+    "suggestedTier": 7,
+    "reviewStatus": "needs-analyst-review",
+    "classification": {
+      "entities": [
+        "CyberLeek",
+        "Rockstar Games",
+        "Microsoft / GitHub"
+      ],
+      "claims": [],
+      "category": "microsoft",
+      "suggestedStatus": "unknown",
+      "model": "rules-only",
+      "matchedEventId": "LEEK-EVT-026"
+    }
+  },
+  {
+    "id": "DISC-a4b5bb132c",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOdzg0YW1NNFNiZERiVUlrMktCcllDRkhUaFYwNjByR0JOOTE2bEV5X0JKazhFSnFsVmswa2RDMzJsZjlCQXc4VEZ2el91UlgyTE9HZUpYMkJLSWVwejlyRGFDd3dxRGZGNGstZHFwY1Z3S1cxVmpIbzlaN2IxVkNYWFRQS1ptdHoxVDBnUllBQzZXTHBZUFFkZm1lM0NNd2d5OE9EM0hhMDZpVnBBUUUwS3BwZXA?oc=5",
+    "title": "GTA 6 Leaker Promises No More Leaks Unless Rockstar Activiates \"Dead Man's Switch\"",
+    "publisher": "OpenCritic",
+    "publishedAt": "2026-10-14T07:00:00.000Z",
+    "discoveredAt": "2026-12-29T14:44:38.198Z",
+    "feed": "google-news",
+    "query": "CyberLeek dead man switch",
+    "suggestedTier": 7,
+    "reviewStatus": "needs-analyst-review",
+    "classification": {
+      "entities": [
+        "Rockstar Games"
+      ],
+      "claims": [
+        "LEEK-CLM-012"
+      ],
+      "category": "leak",
+      "suggestedStatus": "unknown",
+      "model": "rules-only"
+    }
   }
 ]

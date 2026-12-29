@@ -19894,5 +19894,41 @@
     "suggestedStatus": "unknown",
     "reviewStatus": "needs-analyst-review",
     "note": "Rules-only classification. Confirm the event date from the article body before promoting; the reportedAt value is the publication time, not the event time."
+  },
+  {
+    "id": "PEND-2f8f993e7d",
+    "title": "GTA 6 Update Leak Reveals Two New Graphics Settings and Features",
+    "reportedAt": "2026-12-29T13:35:41.000Z",
+    "category": "leak",
+    "sourceUrls": [
+      "https://news.google.com/rss/articles/CBMifEFVX3lxTE9oMDRQcDVGcHU2ejNPVlZURVZkR0NlaVpMdE5LYjJ3Vmw3emxEYzRRV2NNVHJfSE9FcTAyRWFZZmpmZ0lPeDgybUdkY0VHMERrR3lGeDBEZXBQaWhwUmJJQlRab0F4RzcwVVdaMENYZUI1WG44Wlc4OVNhaWU?oc=5"
+    ],
+    "suggestedStatus": "unknown",
+    "reviewStatus": "needs-analyst-review",
+    "note": "Rules-only classification. Confirm the event date from the article body before promoting; the reportedAt value is the publication time, not the event time."
+  },
+  {
+    "id": "PEND-182b98c5a5",
+    "title": "New GTA 6 update leaks ahead of time and addresses most-hated feature",
+    "reportedAt": "2026-12-29T10:00:02.000Z",
+    "category": "leak",
+    "sourceUrls": [
+      "https://news.google.com/rss/articles/CBMilgFBVV95cUxPNGE0SE5GamFCeHA1U2tBY0tGamhQYS02MGlZNThNTTRSQURFdENzUzdVVlgtY0N3RjJQa1NYZFFzYmY0cVU2WEItRUF6MHkzaUNQSlVCYThsVG1fVU01SEs0SFcxNGtES0IzODZPQ05QREJQZkZKOC0tNk5HdV83WHJqdUNXd3plTXNRQ1l1cnJQTHNYWHc?oc=5"
+    ],
+    "suggestedStatus": "unknown",
+    "reviewStatus": "needs-analyst-review",
+    "note": "Rules-only classification. Confirm the event date from the article body before promoting; the reportedAt value is the publication time, not the event time."
+  },
+  {
+    "id": "PEND-a4b5bb132c",
+    "title": "GTA 6 Leaker Promises No More Leaks Unless Rockstar Activiates \"Dead Man's Switch\"",
+    "reportedAt": "2026-10-14T07:00:00.000Z",
+    "category": "leak",
+    "sourceUrls": [
+      "https://news.google.com/rss/articles/CBMitAFBVV95cUxOdzg0YW1NNFNiZERiVUlrMktCcllDRkhUaFYwNjByR0JOOTE2bEV5X0JKazhFSnFsVmswa2RDMzJsZjlCQXc4VEZ2el91UlgyTE9HZUpYMkJLSWVwejlyRGFDd3dxRGZGNGstZHFwY1Z3S1cxVmpIbzlaN2IxVkNYWFRQS1ptdHoxVDBnUllBQzZXTHBZUFFkZm1lM0NNd2d5OE9EM0hhMDZpVnBBUUUwS3BwZXA?oc=5"
+    ],
+    "suggestedStatus": "unknown",
+    "reviewStatus": "needs-analyst-review",
+    "note": "Rules-only classification. Confirm the event date from the article body before promoting; the reportedAt value is the publication time, not the event time."
   }
 ]
