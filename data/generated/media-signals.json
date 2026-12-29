@@ -8606,5 +8606,13 @@
     "domains": [
       "bing.com"
     ]
+  },
+  {
+    "date": "2026-12-29",
+    "feed": "bing-news:GTA VI leak",
+    "count": 1,
+    "domains": [
+      "bing.com"
+    ]
   }
 ]

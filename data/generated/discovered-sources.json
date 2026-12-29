@@ -63857,5 +63857,25 @@
       "suggestedStatus": "unknown",
       "model": "rules-only"
     }
+  },
+  {
+    "id": "DISC-51f75685a1",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b330e965b8a403483969e03b712189f&url=https%3a%2f%2fwww.gizmochina.com%2f2026%2f12%2f28%2fgta-vi-pc-port-hits-major-milestone-developer-recompiles-entire-game-into-c-bypassing-translation-layers%2f&c=14066551847252448917&mkt=en-us",
+    "title": "GTA VI PC port hits major milestone: developer recompiles entire game into C, bypassing translation layers",
+    "publisher": "bing.com",
+    "publishedAt": "2026-12-28T15:44:00.000Z",
+    "discoveredAt": "2026-12-29T01:36:17.337Z",
+    "feed": "bing-news",
+    "query": "GTA VI leak",
+    "suggestedTier": 7,
+    "reviewStatus": "needs-analyst-review",
+    "classification": {
+      "entities": [],
+      "claims": [
+        "LEEK-CLM-002"
+      ],
+      "suggestedStatus": "unknown",
+      "model": "rules-only"
+    }
   }
 ]
