@@ -64140,5 +64140,24 @@
       "suggestedStatus": "unknown",
       "model": "rules-only"
     }
+  },
+  {
+    "id": "DISC-0835a7ef05",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b350ca286194fdabe2dd62dbee137cd&url=https%3a%2f%2fwww.ign.com%2farticles%2fgta-6-players-are-making-maps-and-studying-cut-content-to-predict-potential-single-player-dlc&c=2752006967201969522&mkt=en-us",
+    "title": "GTA 6 Players Are Making Maps and Studying Cut Content to Predict Potential Single-Player DLC",
+    "publisher": "bing.com",
+    "publishedAt": "2026-12-30T01:36:00.000Z",
+    "discoveredAt": "2026-12-30T13:52:29.086Z",
+    "feed": "bing-news",
+    "query": "GTA 6 leak",
+    "suggestedTier": 7,
+    "reviewStatus": "needs-analyst-review",
+    "classification": {
+      "entities": [],
+      "claims": [],
+      "category": "leak",
+      "suggestedStatus": "unknown",
+      "model": "rules-only"
+    }
   }
 ]
