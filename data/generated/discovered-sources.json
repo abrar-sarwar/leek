@@ -64120,5 +64120,25 @@
       "suggestedStatus": "unknown",
       "model": "rules-only"
     }
+  },
+  {
+    "id": "DISC-852116543c",
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPMUpkQTFxT3FKY2ROSTI1ZG1aWDdEQ3hMbW10TElfWjFPdkM4ZjZxN0NNUXFpTkUteEc1MFNvRVhmWUhtRkxTSW90Uk1zLWVxYWdtZHVNSW1na1NLd1JCdU9iMWM5YVF4UlFaY0hGOV9wUkk5NnI2ZDd4QVZzNTJPY1ZseHRPOTFHQWNxc1BTQVZVZFgwSi1uSzhOWjA4aHhkamc?oc=5",
+    "title": "GTA 6 players uncover 12 weird and wonderful secrets you probably walked straight past",
+    "publisher": "GAMINGbible",
+    "publishedAt": "2026-12-23T22:00:02.000Z",
+    "discoveredAt": "2026-12-30T05:33:37.582Z",
+    "feed": "google-news",
+    "query": "GTA VI leak",
+    "suggestedTier": 7,
+    "reviewStatus": "needs-analyst-review",
+    "classification": {
+      "entities": [],
+      "claims": [
+        "LEEK-CLM-028"
+      ],
+      "suggestedStatus": "unknown",
+      "model": "rules-only"
+    }
   }
 ]
