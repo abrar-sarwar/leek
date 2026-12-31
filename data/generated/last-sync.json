@@ -1,5 +1,5 @@
 {
-  "ranAt": "2026-12-30T23:39:46.516Z",
+  "ranAt": "2026-12-31T05:35:11.579Z",
   "feeds": [
     {
       "name": "google-news:CyberLeek",
@@ -34,7 +34,7 @@
     {
       "name": "google-news:CyberLeek Microsoft",
       "ok": true,
-      "items": 47
+      "items": 48
     },
     {
       "name": "google-news:CyberLeek Discord",
@@ -85,7 +85,7 @@
       "name": "gdelt",
       "ok": false,
       "items": 0,
-      "error": "HTTP 429"
+      "error": "fetch failed"
     },
     {
       "name": "courtlistener",
@@ -95,7 +95,7 @@
     }
   ],
   "discovered": 3079,
-  "newSinceLastRun": 5,
+  "newSinceLastRun": 0,
   "pending": 1675,
   "analysisMode": "rules-only"
 }
