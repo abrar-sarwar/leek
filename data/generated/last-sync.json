@@ -1,5 +1,5 @@
 {
-  "ranAt": "2027-01-01T05:55:24.826Z",
+  "ranAt": "2027-01-01T14:43:43.521Z",
   "feeds": [
     {
       "name": "google-news:CyberLeek",
@@ -49,7 +49,7 @@
     {
       "name": "google-news:CyberLeek dead man switch",
       "ok": true,
-      "items": 42
+      "items": 41
     },
     {
       "name": "google-news:CyberLeek arrest",
@@ -64,12 +64,12 @@
     {
       "name": "bing-news:CyberLeek",
       "ok": true,
-      "items": 9
+      "items": 8
     },
     {
       "name": "bing-news:Cyberleek",
       "ok": true,
-      "items": 9
+      "items": 8
     },
     {
       "name": "bing-news:GTA VI leak",
@@ -94,8 +94,8 @@
       "error": "HTTP 401"
     }
   ],
-  "discovered": 3080,
-  "newSinceLastRun": 1,
-  "pending": 1676,
+  "discovered": 3083,
+  "newSinceLastRun": 3,
+  "pending": 1679,
   "analysisMode": "rules-only"
 }

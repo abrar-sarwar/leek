@@ -8710,5 +8710,21 @@
     "domains": [
       "bing.com"
     ]
+  },
+  {
+    "date": "2027-01-01",
+    "feed": "google-news:CyberLeek",
+    "count": 1,
+    "domains": [
+      "news.google.com"
+    ]
+  },
+  {
+    "date": "2027-01-01",
+    "feed": "google-news:GTA VI leak",
+    "count": 2,
+    "domains": [
+      "news.google.com"
+    ]
   }
 ]
