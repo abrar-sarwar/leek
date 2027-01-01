@@ -20146,5 +20146,17 @@
     "suggestedStatus": "unknown",
     "reviewStatus": "needs-analyst-review",
     "note": "Rules-only classification. Confirm the event date from the article body before promoting; the reportedAt value is the publication time, not the event time."
+  },
+  {
+    "id": "PEND-0d9a5ce1cc",
+    "title": "Does gaming finally have its own DB Cooper? GTA 6 leaker Cyberleek remains anonymous and at large",
+    "reportedAt": "2027-01-01T06:00:00.000Z",
+    "category": "leak",
+    "sourceUrls": [
+      "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3835980c6343058ea223ce7c5255f5&url=https%3a%2f%2fwww.msn.com%2fen-us%2fgaming%2fpc-games%2fdoes-gaming-finally-have-its-own-db-cooper-gta-6-leaker-cyberleek-remains-anonymous-and-at-large%2far-AA2kK9Ow&c=16233253049409542479&mkt=en-us"
+    ],
+    "suggestedStatus": "unknown",
+    "reviewStatus": "needs-analyst-review",
+    "note": "Rules-only classification. Confirm the event date from the article body before promoting; the reportedAt value is the publication time, not the event time."
   }
 ]

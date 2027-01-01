@@ -64338,5 +64338,48 @@
       "suggestedStatus": "unknown",
       "model": "rules-only"
     }
+  },
+  {
+    "id": "DISC-b7e79a5247",
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNSlJRem5YWEo1OTAwV1QzUEVVb2JfVEdrMzMtRnZHZGlxT0xXNzRELUhZa3pRUUZ0YXNtQmpocmhmMFpEb2FFc2g3bFA0WEJaeXMwU1JVeFRGNnVtLXpiVVlGQUtlY0pjdDJUVXl3VTFvLUt3djNySHJONEtObWI5bTZaNEM3SWk1U0dFS0FxUURyb1gwRWhPbQ?oc=5",
+    "title": "Cyberleek releases missing GTA 6 Xbox executable file for PC modding teams",
+    "publisher": "ARYnews.tv",
+    "publishedAt": "2026-11-24T08:00:00.000Z",
+    "discoveredAt": "2027-01-01T23:24:03.896Z",
+    "feed": "google-news",
+    "query": "CyberLeek arrest",
+    "suggestedTier": 7,
+    "reviewStatus": "needs-analyst-review",
+    "classification": {
+      "entities": [
+        "CyberLeek"
+      ],
+      "claims": [
+        "LEEK-CLM-006"
+      ],
+      "suggestedStatus": "unknown",
+      "model": "rules-only"
+    }
+  },
+  {
+    "id": "DISC-0d9a5ce1cc",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3835980c6343058ea223ce7c5255f5&url=https%3a%2f%2fwww.msn.com%2fen-us%2fgaming%2fpc-games%2fdoes-gaming-finally-have-its-own-db-cooper-gta-6-leaker-cyberleek-remains-anonymous-and-at-large%2far-AA2kK9Ow&c=16233253049409542479&mkt=en-us",
+    "title": "Does gaming finally have its own DB Cooper? GTA 6 leaker Cyberleek remains anonymous and at large",
+    "publisher": "bing.com",
+    "publishedAt": "2027-01-01T06:00:00.000Z",
+    "discoveredAt": "2027-01-01T23:24:03.896Z",
+    "feed": "bing-news",
+    "query": "CyberLeek",
+    "suggestedTier": 7,
+    "reviewStatus": "needs-analyst-review",
+    "classification": {
+      "entities": [
+        "CyberLeek"
+      ],
+      "claims": [],
+      "category": "leak",
+      "suggestedStatus": "unknown",
+      "model": "rules-only"
+    }
   }
 ]
