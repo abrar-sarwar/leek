@@ -8702,5 +8702,13 @@
     "domains": [
       "bing.com"
     ]
+  },
+  {
+    "date": "2027-01-01",
+    "feed": "bing-news:CyberLeek",
+    "count": 1,
+    "domains": [
+      "bing.com"
+    ]
   }
 ]

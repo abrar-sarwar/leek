@@ -1,5 +1,5 @@
 {
-  "ranAt": "2026-12-31T23:17:22.630Z",
+  "ranAt": "2027-01-01T05:55:24.826Z",
   "feeds": [
     {
       "name": "google-news:CyberLeek",
@@ -13,9 +13,8 @@
     },
     {
       "name": "google-news:GTA VI leak",
-      "ok": false,
-      "items": 0,
-      "error": "HTTP 429"
+      "ok": true,
+      "items": 100
     },
     {
       "name": "google-news:GTA 6 leak",
@@ -24,9 +23,8 @@
     },
     {
       "name": "google-news:Take-Two CyberLeek",
-      "ok": false,
-      "items": 0,
-      "error": "HTTP 429"
+      "ok": true,
+      "items": 100
     },
     {
       "name": "google-news:Rockstar CyberLeek",
@@ -96,8 +94,8 @@
       "error": "HTTP 401"
     }
   ],
-  "discovered": 3079,
-  "newSinceLastRun": 0,
-  "pending": 1675,
+  "discovered": 3080,
+  "newSinceLastRun": 1,
+  "pending": 1676,
   "analysisMode": "rules-only"
 }

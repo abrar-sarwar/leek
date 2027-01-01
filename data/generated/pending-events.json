@@ -20098,5 +20098,17 @@
     "suggestedStatus": "unknown",
     "reviewStatus": "needs-analyst-review",
     "note": "Rules-only classification. Confirm the event date from the article body before promoting; the reportedAt value is the publication time, not the event time."
+  },
+  {
+    "id": "PEND-1e5009122d",
+    "title": "How to create a SMB promotional video with Cyberlink PowerDirector’s AI assistant Agentic Editor",
+    "reportedAt": "2026-12-28T05:44:00.000Z",
+    "category": "leak",
+    "sourceUrls": [
+      "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b373fd18235476699a2485294a2b42d&url=https%3a%2f%2fwww.techradar.com%2fpro%2fsoftware-services%2fhow-to-create-a-smb-promotional-video-with-cyberlink-powerdirectors-ai-assistant-agentic-editor&c=10661072078845064268&mkt=en-us"
+    ],
+    "suggestedStatus": "unknown",
+    "reviewStatus": "needs-analyst-review",
+    "note": "Rules-only classification. Confirm the event date from the article body before promoting; the reportedAt value is the publication time, not the event time."
   }
 ]
