@@ -20158,5 +20158,17 @@
     "suggestedStatus": "unknown",
     "reviewStatus": "needs-analyst-review",
     "note": "Rules-only classification. Confirm the event date from the article body before promoting; the reportedAt value is the publication time, not the event time."
+  },
+  {
+    "id": "PEND-d8de268390",
+    "title": "GTA 6 Leaker Cyberleek Still Hasn't Been Caught",
+    "reportedAt": "2027-01-02T03:18:33.000Z",
+    "category": "leak",
+    "sourceUrls": [
+      "https://news.google.com/rss/articles/CBMihwFBVV95cUxONWp3SXdXMm55MmViWFdlcUx5SjJOREhDT01aYmZFejNjaVBpMTZqOF9ITW1BLWI3ZG8zRG5LRldtX3Nnd2tPSXBmaDBHU2RZY3BjcEV3Zms0Y0ptSTNhQ2kzcmZQaHRfcjU5LWJISlM1VW9jMmp1R1dzamhHQ2ZlS0w2YmxJbVU?oc=5"
+    ],
+    "suggestedStatus": "unknown",
+    "reviewStatus": "needs-analyst-review",
+    "note": "Rules-only classification. Confirm the event date from the article body before promoting; the reportedAt value is the publication time, not the event time."
   }
 ]

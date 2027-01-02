@@ -64381,5 +64381,47 @@
       "suggestedStatus": "unknown",
       "model": "rules-only"
     }
+  },
+  {
+    "id": "DISC-8b66743c66",
+    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOMlQtbGJvamJyRTBwNUJyY2pERzg3OXhtQk5NUHZqVXVxMUIyR0swRTNvSThUSVZKMTl6eXRDbGRkWk9sWGIxQjB2U3F6NmZRcG0za3ZsOTBqeW41RHJCeW5SajIzcWhSeTNia3BRNVg4U1lOWU5vVHZmM0ZwVTNoLWRBVXdMZw?oc=5",
+    "title": "GTA 6 Fans Discover Hidden Clues That Could Hint at Major Single-Player DLC",
+    "publisher": "www.techtimes.co.uk",
+    "publishedAt": "2027-01-01T18:43:09.000Z",
+    "discoveredAt": "2027-01-02T05:24:54.234Z",
+    "feed": "google-news",
+    "query": "GTA 6 leak",
+    "suggestedTier": 7,
+    "reviewStatus": "needs-analyst-review",
+    "classification": {
+      "entities": [],
+      "claims": [
+        "LEEK-CLM-028"
+      ],
+      "category": "community",
+      "suggestedStatus": "unknown",
+      "model": "rules-only"
+    }
+  },
+  {
+    "id": "DISC-d8de268390",
+    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxONWp3SXdXMm55MmViWFdlcUx5SjJOREhDT01aYmZFejNjaVBpMTZqOF9ITW1BLWI3ZG8zRG5LRldtX3Nnd2tPSXBmaDBHU2RZY3BjcEV3Zms0Y0ptSTNhQ2kzcmZQaHRfcjU5LWJISlM1VW9jMmp1R1dzamhHQ2ZlS0w2YmxJbVU?oc=5",
+    "title": "GTA 6 Leaker Cyberleek Still Hasn't Been Caught",
+    "publisher": "OpenCritic",
+    "publishedAt": "2027-01-02T03:18:33.000Z",
+    "discoveredAt": "2027-01-02T05:24:54.234Z",
+    "feed": "google-news",
+    "query": "Take-Two CyberLeek",
+    "suggestedTier": 7,
+    "reviewStatus": "needs-analyst-review",
+    "classification": {
+      "entities": [
+        "CyberLeek"
+      ],
+      "claims": [],
+      "category": "leak",
+      "suggestedStatus": "unknown",
+      "model": "rules-only"
+    }
   }
 ]
